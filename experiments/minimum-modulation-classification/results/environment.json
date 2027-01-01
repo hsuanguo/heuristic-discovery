@@ -1,0 +1,14 @@
+{
+  "host": "Windows-11-10.0.26300-SP0",
+  "cpu": "Intel(R) Core(TM) Ultra 7 265KF",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "openblas_threads": "1",
+  "sha256": {
+    "python.exe": "6978056b764c5764c079555bfed352141c49af6273bc879165040019f12c6841",
+    "_multiarray_umath.cp312-win_amd64.pyd": "bf66958c6cab7e5ca2c09e97029eb51faf6070b5c0089333a52df132ffbc5030",
+    "_pocketfft_umath.cp312-win_amd64.pyd": "993e58d6074f1c9b65fbd92f8c8d2f6f4cdb8f9344b59863d4fb3476289acc5e",
+    "_generator.cp312-win_amd64.pyd": "47296f066bbe45dd4ce46fffa7a444956e83ab2bd0a5d410c340a07f9d52104c",
+    "__init__.py": "a1792c20af1146952a6dfce4c0daeb197b2832b23d27434a97544544c497742d"
+  }
+}

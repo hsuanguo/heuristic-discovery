@@ -1,0 +1,15 @@
+{
+  "files": [
+    {
+      "path": "CONTRACT.md",
+      "sha256": "5ec74ea249845ceaa77a625b7ed37ef6356c16418d52dffd2d1840637a00b880",
+      "size": 2110
+    },
+    {
+      "path": "benchmark.py",
+      "sha256": "d6d2cb13a8006aa76bd4a8e167a6c9da5b1f8bbea2e3403c1e403e4429715ee4",
+      "size": 4447
+    }
+  ],
+  "schema": 1
+}

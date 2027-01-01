@@ -1,0 +1,7 @@
+# Voice record field audit
+
+`voice` is a descriptive check on previously exposed data. During aggregation, `voice.py` first wrote the `bound` produced by the segmented fit and then `.update(val)` overwrote it with a same-named lower bound from the real-time correction. The original summary consequently mixed two algorithms and two different scoring start points. All original records are retained. The original summary's `false`, `single`, `hits`, `typical`, and `overshoot` are invalid. Metrics calculated directly from cumulative error, including `bad`, `worse`, and `guard`, did not use these fields.
+
+This audit only reconciles the same run, saving the output of the original `single` call separately. Replay each input using the original random seeds, requiring exact agreement with all 36 old records and the original summary. On aggregation, restore only that column, verify that all other metrics remain unchanged on the same data, and check that the fitted lower bounds for two short synthetic responses do not exceed the true errors. Reject the column if any check fails. No candidates, samples, tuning, or decisions were added. This correction is post-hoc accounting and cannot raise the evidence level. The original exclusions and reconciliation logic also apply when replaying the archive.
+
+Run `python -B -X utf8 audit_voice.py`. The script writes the [audit record](results/voice.accounting.json) only on its first run; subsequent runs perform read-only assertions.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Heuristic Discovery"
+  short_description: "Design algorithms, prove bounds and test tradeoffs"
+  default_prompt: "Use $heuristic-discovery to design an algorithm, check its limits and compare the strongest relevant alternatives in REPORT.md and REPORT.pdf."

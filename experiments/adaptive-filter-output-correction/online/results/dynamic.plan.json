@@ -1,0 +1,28 @@
+{
+  "id": "dynamic",
+  "files": [
+    "LOCK.md",
+    "dynamic.py",
+    "track.mjs",
+    "paired.py",
+    "history.py",
+    "bridge.py",
+    "folds.py",
+    "direction.py",
+    "stack.py",
+    "switches.py",
+    "frontier.py",
+    "variation.py",
+    "delay.py"
+  ],
+  "command": "python -B -X utf8 dynamic.py",
+  "groups": 512,
+  "hypothesis": "With a real bound on coefficient variation, the delayed direction search certifies and repairs realized tracking errors beyond simple disjoint witnesses. Test the unrestricted challenger separately.",
+  "mechanism": "Locked main motion and five independent transfer streams, 64 iterations, all clocks. See LOCK.md and CONTRACT.md.",
+  "prediction": "TV Wilson lower >= .70, paired lower vs 256 cells >=.30 and all applicable inequalities. Separately the original general method must beat its gates.",
+  "falsifier": "Any TV floor missed or observed inequality failure refutes adoption for the TV case. Do not use it to promote the less restricted case.",
+  "adoption": "Decide TV and unrestricted checks separately using the precommitted contract. No replacement or retuning.",
+  "seed": "FRESH",
+  "units": "0..511 with 6 fresh streams, including 8 windows on motion",
+  "split": "independent synthetic groups after lock"
+}

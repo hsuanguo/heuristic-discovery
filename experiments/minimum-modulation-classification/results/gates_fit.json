@@ -1,0 +1,2368 @@
+{
+  "chosen": {
+    "early": {
+      "gate": "std(r)",
+      "power": 1,
+      "cutoff": 0.253,
+      "threshold": 0.33,
+      "proxy_hits": 10693,
+      "size": 252,
+      "code": "from numpy import*\ndef f(x):\n r=abs(x);r=r/sqrt(mean(r*r))\n h=lambda k:abs(fft.fft(exp(1j*k*angle(x))*r,512)).max()/len(x)\n if h(2)>.46:return 0\n if std(r)<.253:return 1+(h(4)<.33)\n return 3 if mean(cos(10*r-.8))<-.13 else 5-(mean(cos(20*r-.65))<-.07)\n",
+      "trees": 5700
+    },
+    "gate": {
+      "gate": "mean(r<.5)",
+      "power": 1,
+      "cutoff": 0.091,
+      "threshold": 0.28,
+      "proxy_hits": 10893,
+      "size": 256,
+      "code": "from numpy import*\ndef f(x):\n r=abs(x);r=r/sqrt(mean(r*r))\n h=lambda k:abs(fft.fft(exp(1j*k*angle(x))*r,512)).max()/len(x)\n if h(2)>.46:return 0\n if mean(r<.5)<.091:return 1+(h(4)<.28)\n return 3 if mean(cos(10*r-.8))<-.13 else 5-(mean(cos(20*r-.65))<-.07)\n",
+      "trees": 5700
+    }
+  },
+  "trees": 1181040,
+  "leaders": [
+    {
+      "gate": "3.75*std(r)-mean(r**4)",
+      "power": 2,
+      "cutoff": -0.177,
+      "threshold": 0.3,
+      "proxy_hits": 11001,
+      "size": 271,
+      "trees": 5700
+    },
+    {
+      "gate": "3.5*std(r)-mean(r**4)",
+      "power": 2,
+      "cutoff": -0.261,
+      "threshold": 0.3,
+      "proxy_hits": 11000,
+      "size": 270,
+      "trees": 5700
+    },
+    {
+      "gate": "3.75*std(r)-mean(r**4)",
+      "power": 3,
+      "cutoff": -0.177,
+      "threshold": 0.38,
+      "proxy_hits": 10986,
+      "size": 272,
+      "trees": 5700
+    },
+    {
+      "gate": "3.5*std(r)-mean(r**4)",
+      "power": 3,
+      "cutoff": -0.261,
+      "threshold": 0.38,
+      "proxy_hits": 10985,
+      "size": 271,
+      "trees": 5700
+    },
+    {
+      "gate": "4*std(r)-mean(r**4)",
+      "power": 2,
+      "cutoff": -0.097,
+      "threshold": 0.3,
+      "proxy_hits": 10970,
+      "size": 268,
+      "trees": 5700
+    },
+    {
+      "gate": "3.25*std(r)-mean(r**4)",
+      "power": 2,
+      "cutoff": -0.338,
+      "threshold": 0.29,
+      "proxy_hits": 10969,
+      "size": 272,
+      "trees": 5700
+    },
+    {
+      "gate": "3.5*std(r)-mean(r**4)",
+      "power": 1,
+      "cutoff": -0.261,
+      "threshold": 0.28,
+      "proxy_hits": 10963,
+      "size": 268,
+      "trees": 5700
+    },
+    {
+      "gate": "3.75*std(r)-mean(r**4)",
+      "power": 1,
+      "cutoff": -0.177,
+      "threshold": 0.28,
+      "proxy_hits": 10963,
+      "size": 269,
+      "trees": 5700
+    },
+    {
+      "gate": "3.75*std(r)-mean(r**4)",
+      "power": 4,
+      "cutoff": -0.177,
+      "threshold": 0.47,
+      "proxy_hits": 10961,
+      "size": 272,
+      "trees": 5700
+    },
+    {
+      "gate": "3.5*std(r)-mean(r**4)",
+      "power": 4,
+      "cutoff": -0.261,
+      "threshold": 0.47,
+      "proxy_hits": 10960,
+      "size": 271,
+      "trees": 5700
+    },
+    {
+      "gate": "4*std(r)-mean(r**4)",
+      "power": 3,
+      "cutoff": -0.097,
+      "threshold": 0.38,
+      "proxy_hits": 10957,
+      "size": 269,
+      "trees": 5700
+    },
+    {
+      "gate": "3.25*std(r)-mean(r**4)",
+      "power": 3,
+      "cutoff": -0.338,
+      "threshold": 0.38,
+      "proxy_hits": 10952,
+      "size": 272,
+      "trees": 5700
+    },
+    {
+      "gate": "4*std(r)-mean(r**4)",
+      "power": 4,
+      "cutoff": -0.097,
+      "threshold": 0.47,
+      "proxy_hits": 10935,
+      "size": 269,
+      "trees": 5700
+    },
+    {
+      "gate": "4*std(r)-mean(r**4)",
+      "power": 1,
+      "cutoff": -0.097,
+      "threshold": 0.28,
+      "proxy_hits": 10933,
+      "size": 266,
+      "trees": 5700
+    },
+    {
+      "gate": "3.75*std(r)-mean(r**4)",
+      "power": 0,
+      "cutoff": -0.177,
+      "threshold": 0.27,
+      "proxy_hits": 10928,
+      "size": 267,
+      "trees": 5700
+    },
+    {
+      "gate": "3.25*std(r)-mean(r**4)",
+      "power": 1,
+      "cutoff": -0.342,
+      "threshold": 0.28,
+      "proxy_hits": 10928,
+      "size": 269,
+      "trees": 5700
+    },
+    {
+      "gate": "3.5*std(r)-mean(r**4)",
+      "power": 0,
+      "cutoff": -0.261,
+      "threshold": 0.27,
+      "proxy_hits": 10927,
+      "size": 266,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.5)",
+      "power": 2,
+      "cutoff": 0.091,
+      "threshold": 0.3,
+      "proxy_hits": 10926,
+      "size": 258,
+      "trees": 5700
+    },
+    {
+      "gate": "3.25*std(r)-mean(r**4)",
+      "power": 4,
+      "cutoff": -0.342,
+      "threshold": 0.47,
+      "proxy_hits": 10922,
+      "size": 272,
+      "trees": 5700
+    },
+    {
+      "gate": "4.25*std(r)-mean(r**4)",
+      "power": 2,
+      "cutoff": -0.011,
+      "threshold": 0.3,
+      "proxy_hits": 10921,
+      "size": 271,
+      "trees": 5700
+    },
+    {
+      "gate": "3*std(r)-mean(r**4)",
+      "power": 2,
+      "cutoff": -0.409,
+      "threshold": 0.29,
+      "proxy_hits": 10918,
+      "size": 269,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.5)",
+      "power": 3,
+      "cutoff": 0.091,
+      "threshold": 0.38,
+      "proxy_hits": 10917,
+      "size": 259,
+      "trees": 5700
+    },
+    {
+      "gate": "4.25*std(r)-mean(r**4)",
+      "power": 3,
+      "cutoff": -0.011,
+      "threshold": 0.38,
+      "proxy_hits": 10908,
+      "size": 272,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.5)",
+      "power": 4,
+      "cutoff": 0.091,
+      "threshold": 0.47,
+      "proxy_hits": 10902,
+      "size": 259,
+      "trees": 5700
+    },
+    {
+      "gate": "4*std(r)-mean(r**4)",
+      "power": 0,
+      "cutoff": -0.097,
+      "threshold": 0.27,
+      "proxy_hits": 10902,
+      "size": 264,
+      "trees": 5700
+    },
+    {
+      "gate": "3*std(r)-mean(r**4)",
+      "power": 3,
+      "cutoff": -0.409,
+      "threshold": 0.38,
+      "proxy_hits": 10899,
+      "size": 269,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.5)",
+      "power": 1,
+      "cutoff": 0.091,
+      "threshold": 0.28,
+      "proxy_hits": 10893,
+      "size": 256,
+      "trees": 5700
+    },
+    {
+      "gate": "3.25*std(r)-mean(r**4)",
+      "power": 0,
+      "cutoff": -0.342,
+      "threshold": 0.27,
+      "proxy_hits": 10890,
+      "size": 267,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.55)",
+      "power": 2,
+      "cutoff": 0.123,
+      "threshold": 0.3,
+      "proxy_hits": 10889,
+      "size": 259,
+      "trees": 5700
+    },
+    {
+      "gate": "4.25*std(r)-mean(r**4)",
+      "power": 4,
+      "cutoff": -0.017,
+      "threshold": 0.47,
+      "proxy_hits": 10885,
+      "size": 272,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.55)",
+      "power": 3,
+      "cutoff": 0.123,
+      "threshold": 0.38,
+      "proxy_hits": 10882,
+      "size": 260,
+      "trees": 5700
+    },
+    {
+      "gate": "4.25*std(r)-mean(r**4)",
+      "power": 1,
+      "cutoff": -0.011,
+      "threshold": 0.28,
+      "proxy_hits": 10881,
+      "size": 269,
+      "trees": 5700
+    },
+    {
+      "gate": "4.5*std(r)-mean(r**4)",
+      "power": 2,
+      "cutoff": 0.064,
+      "threshold": 0.3,
+      "proxy_hits": 10875,
+      "size": 269,
+      "trees": 5700
+    },
+    {
+      "gate": "3*std(r)-mean(r**4)",
+      "power": 1,
+      "cutoff": -0.409,
+      "threshold": 0.26,
+      "proxy_hits": 10872,
+      "size": 266,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.5)",
+      "power": 0,
+      "cutoff": 0.091,
+      "threshold": 0.27,
+      "proxy_hits": 10867,
+      "size": 254,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.55)",
+      "power": 4,
+      "cutoff": 0.123,
+      "threshold": 0.47,
+      "proxy_hits": 10867,
+      "size": 260,
+      "trees": 5700
+    },
+    {
+      "gate": "4.5*std(r)-mean(r**4)",
+      "power": 3,
+      "cutoff": 0.064,
+      "threshold": 0.38,
+      "proxy_hits": 10866,
+      "size": 270,
+      "trees": 5700
+    },
+    {
+      "gate": "3*std(r)-mean(r**4)",
+      "power": 4,
+      "cutoff": -0.415,
+      "threshold": 0.47,
+      "proxy_hits": 10864,
+      "size": 269,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.55)",
+      "power": 1,
+      "cutoff": 0.123,
+      "threshold": 0.28,
+      "proxy_hits": 10855,
+      "size": 257,
+      "trees": 5700
+    },
+    {
+      "gate": "4.25*std(r)-mean(r**4)",
+      "power": 0,
+      "cutoff": -0.011,
+      "threshold": 0.27,
+      "proxy_hits": 10850,
+      "size": 267,
+      "trees": 5700
+    },
+    {
+      "gate": "4.5*std(r)-mean(r**4)",
+      "power": 4,
+      "cutoff": 0.057,
+      "threshold": 0.47,
+      "proxy_hits": 10848,
+      "size": 270,
+      "trees": 5700
+    },
+    {
+      "gate": "2.75*std(r)-mean(r**4)",
+      "power": 2,
+      "cutoff": -0.499,
+      "threshold": 0.29,
+      "proxy_hits": 10841,
+      "size": 272,
+      "trees": 5700
+    },
+    {
+      "gate": "4.5*std(r)-mean(r**4)",
+      "power": 1,
+      "cutoff": 0.064,
+      "threshold": 0.28,
+      "proxy_hits": 10839,
+      "size": 267,
+      "trees": 5700
+    },
+    {
+      "gate": "4.75*std(r)-mean(r**4)",
+      "power": 2,
+      "cutoff": 0.137,
+      "threshold": 0.3,
+      "proxy_hits": 10832,
+      "size": 270,
+      "trees": 5700
+    },
+    {
+      "gate": "3*std(r)-mean(r**4)",
+      "power": 0,
+      "cutoff": -0.424,
+      "threshold": 0.27,
+      "proxy_hits": 10829,
+      "size": 264,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.6)",
+      "power": 2,
+      "cutoff": 0.145,
+      "threshold": 0.3,
+      "proxy_hits": 10827,
+      "size": 258,
+      "trees": 5700
+    },
+    {
+      "gate": "4.75*std(r)-mean(r**4)",
+      "power": 3,
+      "cutoff": 0.137,
+      "threshold": 0.38,
+      "proxy_hits": 10827,
+      "size": 271,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.6)",
+      "power": 3,
+      "cutoff": 0.145,
+      "threshold": 0.38,
+      "proxy_hits": 10824,
+      "size": 259,
+      "trees": 5700
+    },
+    {
+      "gate": "2.75*std(r)-mean(r**4)",
+      "power": 3,
+      "cutoff": -0.499,
+      "threshold": 0.37,
+      "proxy_hits": 10824,
+      "size": 272,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.55)",
+      "power": 0,
+      "cutoff": 0.123,
+      "threshold": 0.27,
+      "proxy_hits": 10823,
+      "size": 255,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.6)",
+      "power": 4,
+      "cutoff": 0.145,
+      "threshold": 0.48,
+      "proxy_hits": 10815,
+      "size": 259,
+      "trees": 5700
+    },
+    {
+      "gate": "4.75*std(r)-mean(r**4)",
+      "power": 4,
+      "cutoff": 0.137,
+      "threshold": 0.47,
+      "proxy_hits": 10813,
+      "size": 271,
+      "trees": 5700
+    },
+    {
+      "gate": "4.5*std(r)-mean(r**4)",
+      "power": 0,
+      "cutoff": 0.064,
+      "threshold": 0.27,
+      "proxy_hits": 10812,
+      "size": 265,
+      "trees": 5700
+    },
+    {
+      "gate": "4.75*std(r)-mean(r**4)",
+      "power": 1,
+      "cutoff": 0.137,
+      "threshold": 0.28,
+      "proxy_hits": 10803,
+      "size": 268,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.6)",
+      "power": 1,
+      "cutoff": 0.145,
+      "threshold": 0.28,
+      "proxy_hits": 10801,
+      "size": 256,
+      "trees": 5700
+    },
+    {
+      "gate": "2.75*std(r)-mean(r**4)",
+      "power": 1,
+      "cutoff": -0.499,
+      "threshold": 0.26,
+      "proxy_hits": 10798,
+      "size": 269,
+      "trees": 5700
+    },
+    {
+      "gate": "5*std(r)-mean(r**4)",
+      "power": 2,
+      "cutoff": 0.21,
+      "threshold": 0.3,
+      "proxy_hits": 10789,
+      "size": 266,
+      "trees": 5700
+    },
+    {
+      "gate": "2.75*std(r)-mean(r**4)",
+      "power": 4,
+      "cutoff": -0.499,
+      "threshold": 0.47,
+      "proxy_hits": 10789,
+      "size": 272,
+      "trees": 5700
+    },
+    {
+      "gate": "5*std(r)-mean(r**4)",
+      "power": 3,
+      "cutoff": 0.21,
+      "threshold": 0.38,
+      "proxy_hits": 10786,
+      "size": 267,
+      "trees": 5700
+    },
+    {
+      "gate": "4.75*std(r)-mean(r**4)",
+      "power": 0,
+      "cutoff": 0.137,
+      "threshold": 0.27,
+      "proxy_hits": 10782,
+      "size": 266,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.6)",
+      "power": 0,
+      "cutoff": 0.145,
+      "threshold": 0.27,
+      "proxy_hits": 10780,
+      "size": 254,
+      "trees": 5700
+    },
+    {
+      "gate": "5*std(r)-mean(r**4)",
+      "power": 4,
+      "cutoff": 0.21,
+      "threshold": 0.47,
+      "proxy_hits": 10775,
+      "size": 267,
+      "trees": 5700
+    },
+    {
+      "gate": "5*std(r)-mean(r**4)",
+      "power": 1,
+      "cutoff": 0.21,
+      "threshold": 0.28,
+      "proxy_hits": 10763,
+      "size": 264,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.45)",
+      "power": 2,
+      "cutoff": 0.059,
+      "threshold": 0.3,
+      "proxy_hits": 10762,
+      "size": 259,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.45)",
+      "power": 3,
+      "cutoff": 0.059,
+      "threshold": 0.38,
+      "proxy_hits": 10757,
+      "size": 260,
+      "trees": 5700
+    },
+    {
+      "gate": "2.75*std(r)-mean(r**4)",
+      "power": 0,
+      "cutoff": -0.501,
+      "threshold": 0.27,
+      "proxy_hits": 10755,
+      "size": 267,
+      "trees": 5700
+    },
+    {
+      "gate": "2.5*std(r)-mean(r**4)",
+      "power": 2,
+      "cutoff": -0.579,
+      "threshold": 0.29,
+      "proxy_hits": 10750,
+      "size": 271,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.45)",
+      "power": 4,
+      "cutoff": 0.059,
+      "threshold": 0.47,
+      "proxy_hits": 10748,
+      "size": 260,
+      "trees": 5700
+    },
+    {
+      "gate": "5*std(r)-mean(r**4)",
+      "power": 0,
+      "cutoff": 0.21,
+      "threshold": 0.27,
+      "proxy_hits": 10746,
+      "size": 262,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.45)",
+      "power": 1,
+      "cutoff": 0.059,
+      "threshold": 0.28,
+      "proxy_hits": 10741,
+      "size": 257,
+      "trees": 5700
+    },
+    {
+      "gate": "2.5*std(r)-mean(r**4)",
+      "power": 3,
+      "cutoff": -0.588,
+      "threshold": 0.38,
+      "proxy_hits": 10733,
+      "size": 271,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.45)",
+      "power": 0,
+      "cutoff": 0.059,
+      "threshold": 0.27,
+      "proxy_hits": 10725,
+      "size": 255,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.65)",
+      "power": 3,
+      "cutoff": 0.168,
+      "threshold": 0.38,
+      "proxy_hits": 10724,
+      "size": 260,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.65)",
+      "power": 2,
+      "cutoff": 0.168,
+      "threshold": 0.32,
+      "proxy_hits": 10721,
+      "size": 260,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.65)",
+      "power": 4,
+      "cutoff": 0.168,
+      "threshold": 0.48,
+      "proxy_hits": 10720,
+      "size": 260,
+      "trees": 5700
+    },
+    {
+      "gate": "std(log(r+1e-9))",
+      "power": 4,
+      "cutoff": 0.351,
+      "threshold": 0.52,
+      "proxy_hits": 10710,
+      "size": 265,
+      "trees": 5700
+    },
+    {
+      "gate": "std(log(r+1e-9))",
+      "power": 2,
+      "cutoff": 0.351,
+      "threshold": 0.33,
+      "proxy_hits": 10709,
+      "size": 265,
+      "trees": 5700
+    },
+    {
+      "gate": "std(log(r+1e-9))",
+      "power": 3,
+      "cutoff": 0.351,
+      "threshold": 0.38,
+      "proxy_hits": 10709,
+      "size": 265,
+      "trees": 5700
+    },
+    {
+      "gate": "2.5*std(r)-mean(r**4)",
+      "power": 1,
+      "cutoff": -0.588,
+      "threshold": 0.28,
+      "proxy_hits": 10709,
+      "size": 268,
+      "trees": 5700
+    },
+    {
+      "gate": "std(log(r+1e-9))",
+      "power": 1,
+      "cutoff": 0.351,
+      "threshold": 0.33,
+      "proxy_hits": 10708,
+      "size": 262,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.65)",
+      "power": 1,
+      "cutoff": 0.168,
+      "threshold": 0.28,
+      "proxy_hits": 10707,
+      "size": 257,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**.1)",
+      "power": 4,
+      "cutoff": 0.034,
+      "threshold": 0.52,
+      "proxy_hits": 10707,
+      "size": 259,
+      "trees": 1995
+    },
+    {
+      "gate": "std(log(r+1e-9))",
+      "power": 0,
+      "cutoff": 0.351,
+      "threshold": 0.33,
+      "proxy_hits": 10707,
+      "size": 260,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**.1)",
+      "power": 2,
+      "cutoff": 0.034,
+      "threshold": 0.33,
+      "proxy_hits": 10706,
+      "size": 259,
+      "trees": 1995
+    },
+    {
+      "gate": "std(r**.1)",
+      "power": 3,
+      "cutoff": 0.034,
+      "threshold": 0.38,
+      "proxy_hits": 10706,
+      "size": 259,
+      "trees": 1995
+    },
+    {
+      "gate": "std(r**.1)",
+      "power": 1,
+      "cutoff": 0.034,
+      "threshold": 0.33,
+      "proxy_hits": 10705,
+      "size": 256,
+      "trees": 1995
+    },
+    {
+      "gate": "std(r**.1)",
+      "power": 0,
+      "cutoff": 0.034,
+      "threshold": 0.33,
+      "proxy_hits": 10704,
+      "size": 254,
+      "trees": 1995
+    },
+    {
+      "gate": "std(r**.25)",
+      "power": 4,
+      "cutoff": 0.082,
+      "threshold": 0.52,
+      "proxy_hits": 10704,
+      "size": 260,
+      "trees": 4503
+    },
+    {
+      "gate": "std(r**.25)",
+      "power": 2,
+      "cutoff": 0.082,
+      "threshold": 0.33,
+      "proxy_hits": 10703,
+      "size": 260,
+      "trees": 4503
+    },
+    {
+      "gate": "std(r**.25)",
+      "power": 3,
+      "cutoff": 0.082,
+      "threshold": 0.38,
+      "proxy_hits": 10703,
+      "size": 260,
+      "trees": 4503
+    },
+    {
+      "gate": "std(r**.25)",
+      "power": 1,
+      "cutoff": 0.082,
+      "threshold": 0.33,
+      "proxy_hits": 10702,
+      "size": 257,
+      "trees": 4503
+    },
+    {
+      "gate": "std(r**.25)",
+      "power": 0,
+      "cutoff": 0.082,
+      "threshold": 0.33,
+      "proxy_hits": 10701,
+      "size": 255,
+      "trees": 4503
+    },
+    {
+      "gate": "mean(r<.65)",
+      "power": 0,
+      "cutoff": 0.141,
+      "threshold": 0.33,
+      "proxy_hits": 10699,
+      "size": 255,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**.4)",
+      "power": 4,
+      "cutoff": 0.125,
+      "threshold": 0.52,
+      "proxy_hits": 10699,
+      "size": 259,
+      "trees": 5700
+    },
+    {
+      "gate": "2.5*std(r)-mean(r**4)",
+      "power": 4,
+      "cutoff": -0.588,
+      "threshold": 0.47,
+      "proxy_hits": 10699,
+      "size": 271,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**.4)",
+      "power": 0,
+      "cutoff": 0.125,
+      "threshold": 0.33,
+      "proxy_hits": 10698,
+      "size": 254,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**.4)",
+      "power": 1,
+      "cutoff": 0.125,
+      "threshold": 0.33,
+      "proxy_hits": 10698,
+      "size": 256,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**.4)",
+      "power": 2,
+      "cutoff": 0.125,
+      "threshold": 0.37,
+      "proxy_hits": 10698,
+      "size": 259,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**.4)",
+      "power": 3,
+      "cutoff": 0.125,
+      "threshold": 0.42,
+      "proxy_hits": 10698,
+      "size": 259,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**.5)",
+      "power": 4,
+      "cutoff": 0.152,
+      "threshold": 0.52,
+      "proxy_hits": 10696,
+      "size": 259,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**.5)",
+      "power": 0,
+      "cutoff": 0.152,
+      "threshold": 0.33,
+      "proxy_hits": 10695,
+      "size": 254,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**.5)",
+      "power": 1,
+      "cutoff": 0.152,
+      "threshold": 0.33,
+      "proxy_hits": 10695,
+      "size": 256,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**.5)",
+      "power": 2,
+      "cutoff": 0.152,
+      "threshold": 0.37,
+      "proxy_hits": 10695,
+      "size": 259,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**.5)",
+      "power": 3,
+      "cutoff": 0.152,
+      "threshold": 0.42,
+      "proxy_hits": 10695,
+      "size": 259,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**.75)",
+      "power": 0,
+      "cutoff": 0.2,
+      "threshold": 0.33,
+      "proxy_hits": 10694,
+      "size": 253,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**.6)",
+      "power": 0,
+      "cutoff": 0.164,
+      "threshold": 0.33,
+      "proxy_hits": 10694,
+      "size": 254,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**.75)",
+      "power": 1,
+      "cutoff": 0.2,
+      "threshold": 0.33,
+      "proxy_hits": 10694,
+      "size": 255,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**.6)",
+      "power": 1,
+      "cutoff": 0.164,
+      "threshold": 0.33,
+      "proxy_hits": 10694,
+      "size": 256,
+      "trees": 5700
+    },
+    {
+      "gate": "-mean(r**.6)",
+      "power": 0,
+      "cutoff": -0.97,
+      "threshold": 0.33,
+      "proxy_hits": 10694,
+      "size": 256,
+      "trees": 3135
+    },
+    {
+      "gate": "-mean(r**.4)",
+      "power": 0,
+      "cutoff": -0.976,
+      "threshold": 0.33,
+      "proxy_hits": 10694,
+      "size": 257,
+      "trees": 2451
+    },
+    {
+      "gate": "-mean(r**.5)",
+      "power": 0,
+      "cutoff": -0.972,
+      "threshold": 0.33,
+      "proxy_hits": 10694,
+      "size": 257,
+      "trees": 2793
+    },
+    {
+      "gate": "-mean(r**.25)",
+      "power": 0,
+      "cutoff": -0.983,
+      "threshold": 0.33,
+      "proxy_hits": 10694,
+      "size": 258,
+      "trees": 1824
+    },
+    {
+      "gate": "-mean(r**.6)",
+      "power": 1,
+      "cutoff": -0.97,
+      "threshold": 0.33,
+      "proxy_hits": 10694,
+      "size": 258,
+      "trees": 3135
+    },
+    {
+      "gate": "std(r**.75)",
+      "power": 2,
+      "cutoff": 0.2,
+      "threshold": 0.37,
+      "proxy_hits": 10694,
+      "size": 258,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**.75)",
+      "power": 3,
+      "cutoff": 0.2,
+      "threshold": 0.42,
+      "proxy_hits": 10694,
+      "size": 258,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**.75)",
+      "power": 4,
+      "cutoff": 0.2,
+      "threshold": 0.49,
+      "proxy_hits": 10694,
+      "size": 258,
+      "trees": 5700
+    },
+    {
+      "gate": "-mean(r**.4)",
+      "power": 1,
+      "cutoff": -0.976,
+      "threshold": 0.33,
+      "proxy_hits": 10694,
+      "size": 259,
+      "trees": 2451
+    },
+    {
+      "gate": "-mean(r**.5)",
+      "power": 1,
+      "cutoff": -0.972,
+      "threshold": 0.33,
+      "proxy_hits": 10694,
+      "size": 259,
+      "trees": 2793
+    },
+    {
+      "gate": "std(r**.6)",
+      "power": 2,
+      "cutoff": 0.164,
+      "threshold": 0.37,
+      "proxy_hits": 10694,
+      "size": 259,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**.6)",
+      "power": 3,
+      "cutoff": 0.164,
+      "threshold": 0.42,
+      "proxy_hits": 10694,
+      "size": 259,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**.6)",
+      "power": 4,
+      "cutoff": 0.164,
+      "threshold": 0.49,
+      "proxy_hits": 10694,
+      "size": 259,
+      "trees": 5700
+    },
+    {
+      "gate": "-mean(r**.25)",
+      "power": 1,
+      "cutoff": -0.983,
+      "threshold": 0.33,
+      "proxy_hits": 10694,
+      "size": 260,
+      "trees": 1824
+    },
+    {
+      "gate": "-mean(r**.6)",
+      "power": 2,
+      "cutoff": -0.97,
+      "threshold": 0.37,
+      "proxy_hits": 10694,
+      "size": 261,
+      "trees": 3135
+    },
+    {
+      "gate": "-mean(r**.6)",
+      "power": 3,
+      "cutoff": -0.97,
+      "threshold": 0.42,
+      "proxy_hits": 10694,
+      "size": 261,
+      "trees": 3135
+    },
+    {
+      "gate": "-mean(r**.6)",
+      "power": 4,
+      "cutoff": -0.97,
+      "threshold": 0.49,
+      "proxy_hits": 10694,
+      "size": 261,
+      "trees": 3135
+    },
+    {
+      "gate": "-mean(r**.4)",
+      "power": 2,
+      "cutoff": -0.976,
+      "threshold": 0.37,
+      "proxy_hits": 10694,
+      "size": 262,
+      "trees": 2451
+    },
+    {
+      "gate": "-mean(r**.4)",
+      "power": 3,
+      "cutoff": -0.976,
+      "threshold": 0.42,
+      "proxy_hits": 10694,
+      "size": 262,
+      "trees": 2451
+    },
+    {
+      "gate": "-mean(r**.4)",
+      "power": 4,
+      "cutoff": -0.976,
+      "threshold": 0.49,
+      "proxy_hits": 10694,
+      "size": 262,
+      "trees": 2451
+    },
+    {
+      "gate": "-mean(r**.5)",
+      "power": 2,
+      "cutoff": -0.972,
+      "threshold": 0.37,
+      "proxy_hits": 10694,
+      "size": 262,
+      "trees": 2793
+    },
+    {
+      "gate": "-mean(r**.5)",
+      "power": 3,
+      "cutoff": -0.972,
+      "threshold": 0.42,
+      "proxy_hits": 10694,
+      "size": 262,
+      "trees": 2793
+    },
+    {
+      "gate": "-mean(r**.5)",
+      "power": 4,
+      "cutoff": -0.972,
+      "threshold": 0.49,
+      "proxy_hits": 10694,
+      "size": 262,
+      "trees": 2793
+    },
+    {
+      "gate": "-mean(r**.25)",
+      "power": 2,
+      "cutoff": -0.983,
+      "threshold": 0.37,
+      "proxy_hits": 10694,
+      "size": 263,
+      "trees": 1824
+    },
+    {
+      "gate": "-mean(r**.25)",
+      "power": 3,
+      "cutoff": -0.983,
+      "threshold": 0.42,
+      "proxy_hits": 10694,
+      "size": 263,
+      "trees": 1824
+    },
+    {
+      "gate": "-mean(r**.25)",
+      "power": 4,
+      "cutoff": -0.983,
+      "threshold": 0.49,
+      "proxy_hits": 10694,
+      "size": 263,
+      "trees": 1824
+    },
+    {
+      "gate": "std(r)",
+      "power": 0,
+      "cutoff": 0.253,
+      "threshold": 0.33,
+      "proxy_hits": 10693,
+      "size": 250,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r)",
+      "power": 1,
+      "cutoff": 0.253,
+      "threshold": 0.33,
+      "proxy_hits": 10693,
+      "size": 252,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r)",
+      "power": 2,
+      "cutoff": 0.253,
+      "threshold": 0.37,
+      "proxy_hits": 10693,
+      "size": 255,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r)",
+      "power": 3,
+      "cutoff": 0.253,
+      "threshold": 0.42,
+      "proxy_hits": 10693,
+      "size": 255,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r)",
+      "power": 4,
+      "cutoff": 0.253,
+      "threshold": 0.49,
+      "proxy_hits": 10693,
+      "size": 255,
+      "trees": 5700
+    },
+    {
+      "gate": "-mean(r**.1)",
+      "power": 0,
+      "cutoff": -0.993,
+      "threshold": 0.33,
+      "proxy_hits": 10693,
+      "size": 257,
+      "trees": 855
+    },
+    {
+      "gate": "-mean(r**.75)",
+      "power": 0,
+      "cutoff": -0.969,
+      "threshold": 0.33,
+      "proxy_hits": 10693,
+      "size": 258,
+      "trees": 3306
+    },
+    {
+      "gate": "-mean(r**1.5)",
+      "power": 0,
+      "cutoff": -0.976,
+      "threshold": 0.33,
+      "proxy_hits": 10693,
+      "size": 258,
+      "trees": 2280
+    },
+    {
+      "gate": "-mean(r**.1)",
+      "power": 1,
+      "cutoff": -0.993,
+      "threshold": 0.33,
+      "proxy_hits": 10693,
+      "size": 259,
+      "trees": 855
+    },
+    {
+      "gate": "-mean(r**.75)",
+      "power": 1,
+      "cutoff": -0.969,
+      "threshold": 0.33,
+      "proxy_hits": 10693,
+      "size": 260,
+      "trees": 3306
+    },
+    {
+      "gate": "-mean(r**1.5)",
+      "power": 1,
+      "cutoff": -0.976,
+      "threshold": 0.33,
+      "proxy_hits": 10693,
+      "size": 260,
+      "trees": 2280
+    },
+    {
+      "gate": "-mean(r**.1)",
+      "power": 2,
+      "cutoff": -0.993,
+      "threshold": 0.37,
+      "proxy_hits": 10693,
+      "size": 262,
+      "trees": 855
+    },
+    {
+      "gate": "-mean(r**.1)",
+      "power": 3,
+      "cutoff": -0.993,
+      "threshold": 0.42,
+      "proxy_hits": 10693,
+      "size": 262,
+      "trees": 855
+    },
+    {
+      "gate": "-mean(r**.1)",
+      "power": 4,
+      "cutoff": -0.993,
+      "threshold": 0.49,
+      "proxy_hits": 10693,
+      "size": 262,
+      "trees": 855
+    },
+    {
+      "gate": "-mean(r**.75)",
+      "power": 2,
+      "cutoff": -0.969,
+      "threshold": 0.37,
+      "proxy_hits": 10693,
+      "size": 263,
+      "trees": 3306
+    },
+    {
+      "gate": "-mean(r**.75)",
+      "power": 3,
+      "cutoff": -0.969,
+      "threshold": 0.42,
+      "proxy_hits": 10693,
+      "size": 263,
+      "trees": 3306
+    },
+    {
+      "gate": "-mean(r**.75)",
+      "power": 4,
+      "cutoff": -0.969,
+      "threshold": 0.49,
+      "proxy_hits": 10693,
+      "size": 263,
+      "trees": 3306
+    },
+    {
+      "gate": "-mean(r**1.5)",
+      "power": 2,
+      "cutoff": -0.976,
+      "threshold": 0.37,
+      "proxy_hits": 10693,
+      "size": 263,
+      "trees": 2280
+    },
+    {
+      "gate": "-mean(r**1.5)",
+      "power": 3,
+      "cutoff": -0.976,
+      "threshold": 0.42,
+      "proxy_hits": 10693,
+      "size": 263,
+      "trees": 2280
+    },
+    {
+      "gate": "-mean(r**1.5)",
+      "power": 4,
+      "cutoff": -0.976,
+      "threshold": 0.49,
+      "proxy_hits": 10693,
+      "size": 263,
+      "trees": 2280
+    },
+    {
+      "gate": "std(r**1.5)",
+      "power": 0,
+      "cutoff": 0.375,
+      "threshold": 0.33,
+      "proxy_hits": 10689,
+      "size": 255,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**1.5)",
+      "power": 1,
+      "cutoff": 0.375,
+      "threshold": 0.33,
+      "proxy_hits": 10689,
+      "size": 257,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**1.5)",
+      "power": 2,
+      "cutoff": 0.375,
+      "threshold": 0.37,
+      "proxy_hits": 10689,
+      "size": 260,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**1.5)",
+      "power": 3,
+      "cutoff": 0.375,
+      "threshold": 0.42,
+      "proxy_hits": 10689,
+      "size": 260,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**1.5)",
+      "power": 4,
+      "cutoff": 0.375,
+      "threshold": 0.49,
+      "proxy_hits": 10689,
+      "size": 260,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.7)",
+      "power": 0,
+      "cutoff": 0.151,
+      "threshold": 0.33,
+      "proxy_hits": 10685,
+      "size": 254,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.7)",
+      "power": 1,
+      "cutoff": 0.151,
+      "threshold": 0.33,
+      "proxy_hits": 10685,
+      "size": 256,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.7)",
+      "power": 2,
+      "cutoff": 0.151,
+      "threshold": 0.37,
+      "proxy_hits": 10685,
+      "size": 259,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.7)",
+      "power": 3,
+      "cutoff": 0.151,
+      "threshold": 0.42,
+      "proxy_hits": 10685,
+      "size": 259,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.7)",
+      "power": 4,
+      "cutoff": 0.151,
+      "threshold": 0.49,
+      "proxy_hits": 10685,
+      "size": 259,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r**3)",
+      "power": 0,
+      "cutoff": 1.092,
+      "threshold": 0.33,
+      "proxy_hits": 10684,
+      "size": 255,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r**3)",
+      "power": 1,
+      "cutoff": 1.092,
+      "threshold": 0.33,
+      "proxy_hits": 10684,
+      "size": 257,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r**3)",
+      "power": 2,
+      "cutoff": 1.092,
+      "threshold": 0.37,
+      "proxy_hits": 10684,
+      "size": 260,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r**3)",
+      "power": 3,
+      "cutoff": 1.092,
+      "threshold": 0.42,
+      "proxy_hits": 10684,
+      "size": 260,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r**3)",
+      "power": 4,
+      "cutoff": 1.092,
+      "threshold": 0.49,
+      "proxy_hits": 10684,
+      "size": 260,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**2)",
+      "power": 0,
+      "cutoff": 0.488,
+      "threshold": 0.33,
+      "proxy_hits": 10671,
+      "size": 253,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**2)",
+      "power": 1,
+      "cutoff": 0.488,
+      "threshold": 0.33,
+      "proxy_hits": 10671,
+      "size": 255,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**2)",
+      "power": 2,
+      "cutoff": 0.488,
+      "threshold": 0.37,
+      "proxy_hits": 10671,
+      "size": 258,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**2)",
+      "power": 3,
+      "cutoff": 0.488,
+      "threshold": 0.42,
+      "proxy_hits": 10671,
+      "size": 258,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**2)",
+      "power": 4,
+      "cutoff": 0.488,
+      "threshold": 0.49,
+      "proxy_hits": 10671,
+      "size": 258,
+      "trees": 5700
+    },
+    {
+      "gate": "2.25*std(r)-mean(r**4)",
+      "power": 2,
+      "cutoff": -0.665,
+      "threshold": 0.29,
+      "proxy_hits": 10671,
+      "size": 272,
+      "trees": 5700
+    },
+    {
+      "gate": "2.5*std(r)-mean(r**4)",
+      "power": 0,
+      "cutoff": -0.588,
+      "threshold": 0.27,
+      "proxy_hits": 10668,
+      "size": 266,
+      "trees": 5700
+    },
+    {
+      "gate": "2.25*std(r)-mean(r**4)",
+      "power": 3,
+      "cutoff": -0.665,
+      "threshold": 0.38,
+      "proxy_hits": 10655,
+      "size": 272,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.75)",
+      "power": 0,
+      "cutoff": 0.19,
+      "threshold": 0.33,
+      "proxy_hits": 10629,
+      "size": 254,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.75)",
+      "power": 1,
+      "cutoff": 0.19,
+      "threshold": 0.33,
+      "proxy_hits": 10629,
+      "size": 256,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.75)",
+      "power": 2,
+      "cutoff": 0.19,
+      "threshold": 0.37,
+      "proxy_hits": 10629,
+      "size": 259,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.75)",
+      "power": 3,
+      "cutoff": 0.19,
+      "threshold": 0.42,
+      "proxy_hits": 10629,
+      "size": 259,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.75)",
+      "power": 4,
+      "cutoff": 0.19,
+      "threshold": 0.49,
+      "proxy_hits": 10629,
+      "size": 259,
+      "trees": 5700
+    },
+    {
+      "gate": "2.25*std(r)-mean(r**4)",
+      "power": 1,
+      "cutoff": -0.665,
+      "threshold": 0.26,
+      "proxy_hits": 10629,
+      "size": 269,
+      "trees": 5700
+    },
+    {
+      "gate": "2.25*std(r)-mean(r**4)",
+      "power": 4,
+      "cutoff": -0.665,
+      "threshold": 0.47,
+      "proxy_hits": 10615,
+      "size": 272,
+      "trees": 5700
+    },
+    {
+      "gate": "2.25*std(r)-mean(r**4)",
+      "power": 0,
+      "cutoff": -0.67,
+      "threshold": 0.27,
+      "proxy_hits": 10583,
+      "size": 266,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**3)",
+      "power": 0,
+      "cutoff": 0.746,
+      "threshold": 0.33,
+      "proxy_hits": 10580,
+      "size": 253,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**3)",
+      "power": 1,
+      "cutoff": 0.746,
+      "threshold": 0.33,
+      "proxy_hits": 10580,
+      "size": 255,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**3)",
+      "power": 2,
+      "cutoff": 0.746,
+      "threshold": 0.37,
+      "proxy_hits": 10580,
+      "size": 258,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**3)",
+      "power": 3,
+      "cutoff": 0.746,
+      "threshold": 0.42,
+      "proxy_hits": 10580,
+      "size": 258,
+      "trees": 5700
+    },
+    {
+      "gate": "std(r**3)",
+      "power": 4,
+      "cutoff": 0.746,
+      "threshold": 0.49,
+      "proxy_hits": 10580,
+      "size": 258,
+      "trees": 5700
+    },
+    {
+      "gate": "2*std(r)-mean(r**4)",
+      "power": 2,
+      "cutoff": -0.74,
+      "threshold": 0.29,
+      "proxy_hits": 10479,
+      "size": 268,
+      "trees": 5700
+    },
+    {
+      "gate": "2*std(r)-mean(r**4)",
+      "power": 3,
+      "cutoff": -0.74,
+      "threshold": 0.38,
+      "proxy_hits": 10460,
+      "size": 268,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.4)",
+      "power": 0,
+      "cutoff": 0.008,
+      "threshold": 0.33,
+      "proxy_hits": 10435,
+      "size": 254,
+      "trees": 4959
+    },
+    {
+      "gate": "mean(r<.4)",
+      "power": 1,
+      "cutoff": 0.008,
+      "threshold": 0.33,
+      "proxy_hits": 10435,
+      "size": 256,
+      "trees": 4959
+    },
+    {
+      "gate": "mean(r<.4)",
+      "power": 2,
+      "cutoff": 0.008,
+      "threshold": 0.37,
+      "proxy_hits": 10435,
+      "size": 259,
+      "trees": 4959
+    },
+    {
+      "gate": "mean(r<.4)",
+      "power": 3,
+      "cutoff": 0.008,
+      "threshold": 0.42,
+      "proxy_hits": 10435,
+      "size": 259,
+      "trees": 4959
+    },
+    {
+      "gate": "mean(r<.4)",
+      "power": 4,
+      "cutoff": 0.008,
+      "threshold": 0.46,
+      "proxy_hits": 10435,
+      "size": 259,
+      "trees": 4959
+    },
+    {
+      "gate": "2*std(r)-mean(r**4)",
+      "power": 1,
+      "cutoff": -0.74,
+      "threshold": 0.26,
+      "proxy_hits": 10435,
+      "size": 265,
+      "trees": 5700
+    },
+    {
+      "gate": "2*std(r)-mean(r**4)",
+      "power": 4,
+      "cutoff": -0.74,
+      "threshold": 0.47,
+      "proxy_hits": 10420,
+      "size": 268,
+      "trees": 5700
+    },
+    {
+      "gate": "2*std(r)-mean(r**4)",
+      "power": 0,
+      "cutoff": -0.74,
+      "threshold": 0.26,
+      "proxy_hits": 10379,
+      "size": 263,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.8)",
+      "power": 0,
+      "cutoff": 0.219,
+      "threshold": 0.33,
+      "proxy_hits": 10284,
+      "size": 254,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.8)",
+      "power": 1,
+      "cutoff": 0.219,
+      "threshold": 0.33,
+      "proxy_hits": 10284,
+      "size": 256,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.8)",
+      "power": 2,
+      "cutoff": 0.219,
+      "threshold": 0.37,
+      "proxy_hits": 10284,
+      "size": 259,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.8)",
+      "power": 3,
+      "cutoff": 0.219,
+      "threshold": 0.42,
+      "proxy_hits": 10284,
+      "size": 259,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.8)",
+      "power": 4,
+      "cutoff": 0.219,
+      "threshold": 0.49,
+      "proxy_hits": 10284,
+      "size": 259,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.35)",
+      "power": 0,
+      "cutoff": 0.004,
+      "threshold": 0.33,
+      "proxy_hits": 10064,
+      "size": 255,
+      "trees": 3819
+    },
+    {
+      "gate": "mean(r<.35)",
+      "power": 1,
+      "cutoff": 0.004,
+      "threshold": 0.33,
+      "proxy_hits": 10064,
+      "size": 257,
+      "trees": 3819
+    },
+    {
+      "gate": "mean(r<.35)",
+      "power": 2,
+      "cutoff": 0.004,
+      "threshold": 0.37,
+      "proxy_hits": 10064,
+      "size": 260,
+      "trees": 3819
+    },
+    {
+      "gate": "mean(r<.35)",
+      "power": 3,
+      "cutoff": 0.004,
+      "threshold": 0.42,
+      "proxy_hits": 10064,
+      "size": 260,
+      "trees": 3819
+    },
+    {
+      "gate": "mean(r<.35)",
+      "power": 4,
+      "cutoff": 0.004,
+      "threshold": 0.49,
+      "proxy_hits": 10064,
+      "size": 260,
+      "trees": 3819
+    },
+    {
+      "gate": "mean(r<.85)",
+      "power": 0,
+      "cutoff": 0.189,
+      "threshold": 0.33,
+      "proxy_hits": 9842,
+      "size": 255,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.85)",
+      "power": 1,
+      "cutoff": 0.189,
+      "threshold": 0.33,
+      "proxy_hits": 9842,
+      "size": 257,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.85)",
+      "power": 2,
+      "cutoff": 0.189,
+      "threshold": 0.33,
+      "proxy_hits": 9842,
+      "size": 260,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.85)",
+      "power": 3,
+      "cutoff": 0.189,
+      "threshold": 0.34,
+      "proxy_hits": 9842,
+      "size": 260,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.85)",
+      "power": 4,
+      "cutoff": 0.189,
+      "threshold": 0.36,
+      "proxy_hits": 9842,
+      "size": 260,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.3)",
+      "power": 4,
+      "cutoff": 0.001,
+      "threshold": 0.49,
+      "proxy_hits": 9789,
+      "size": 259,
+      "trees": 2964
+    },
+    {
+      "gate": "mean(r<.3)",
+      "power": 3,
+      "cutoff": 0.001,
+      "threshold": 0.37,
+      "proxy_hits": 9788,
+      "size": 259,
+      "trees": 2964
+    },
+    {
+      "gate": "mean(r<.3)",
+      "power": 2,
+      "cutoff": 0.001,
+      "threshold": 0.33,
+      "proxy_hits": 9787,
+      "size": 259,
+      "trees": 2964
+    },
+    {
+      "gate": "mean(r<.3)",
+      "power": 1,
+      "cutoff": 0.001,
+      "threshold": 0.33,
+      "proxy_hits": 9786,
+      "size": 256,
+      "trees": 2964
+    },
+    {
+      "gate": "mean(r<.3)",
+      "power": 0,
+      "cutoff": 0.001,
+      "threshold": 0.33,
+      "proxy_hits": 9785,
+      "size": 254,
+      "trees": 2964
+    },
+    {
+      "gate": "1.75*std(r)-mean(r**4)",
+      "power": 2,
+      "cutoff": -0.802,
+      "threshold": 0.29,
+      "proxy_hits": 9771,
+      "size": 272,
+      "trees": 5415
+    },
+    {
+      "gate": "1.75*std(r)-mean(r**4)",
+      "power": 3,
+      "cutoff": -0.802,
+      "threshold": 0.38,
+      "proxy_hits": 9750,
+      "size": 272,
+      "trees": 5415
+    },
+    {
+      "gate": "1.75*std(r)-mean(r**4)",
+      "power": 1,
+      "cutoff": -0.802,
+      "threshold": 0.26,
+      "proxy_hits": 9726,
+      "size": 269,
+      "trees": 5415
+    },
+    {
+      "gate": "1.75*std(r)-mean(r**4)",
+      "power": 4,
+      "cutoff": -0.802,
+      "threshold": 0.47,
+      "proxy_hits": 9706,
+      "size": 272,
+      "trees": 5415
+    },
+    {
+      "gate": "1.75*std(r)-mean(r**4)",
+      "power": 0,
+      "cutoff": -0.802,
+      "threshold": 0.26,
+      "proxy_hits": 9662,
+      "size": 267,
+      "trees": 5415
+    },
+    {
+      "gate": "mean(r<.25)",
+      "power": 3,
+      "cutoff": 0.001,
+      "threshold": 0.38,
+      "proxy_hits": 9604,
+      "size": 260,
+      "trees": 2052
+    },
+    {
+      "gate": "mean(r<.25)",
+      "power": 2,
+      "cutoff": 0.001,
+      "threshold": 0.31,
+      "proxy_hits": 9603,
+      "size": 260,
+      "trees": 2052
+    },
+    {
+      "gate": "mean(r<.25)",
+      "power": 4,
+      "cutoff": 0.001,
+      "threshold": 0.56,
+      "proxy_hits": 9600,
+      "size": 260,
+      "trees": 2052
+    },
+    {
+      "gate": "mean(r<.25)",
+      "power": 1,
+      "cutoff": 0.001,
+      "threshold": 0.29,
+      "proxy_hits": 9597,
+      "size": 257,
+      "trees": 2052
+    },
+    {
+      "gate": "mean(r<.25)",
+      "power": 0,
+      "cutoff": 0.001,
+      "threshold": 0.32,
+      "proxy_hits": 9591,
+      "size": 255,
+      "trees": 2052
+    },
+    {
+      "gate": "mean(r<.2)",
+      "power": 2,
+      "cutoff": 0.001,
+      "threshold": 0.31,
+      "proxy_hits": 9387,
+      "size": 259,
+      "trees": 1197
+    },
+    {
+      "gate": "mean(r<.2)",
+      "power": 3,
+      "cutoff": 0.001,
+      "threshold": 0.38,
+      "proxy_hits": 9385,
+      "size": 259,
+      "trees": 1197
+    },
+    {
+      "gate": "mean(r<.2)",
+      "power": 1,
+      "cutoff": 0.001,
+      "threshold": 0.29,
+      "proxy_hits": 9377,
+      "size": 256,
+      "trees": 1197
+    },
+    {
+      "gate": "mean(r<.2)",
+      "power": 4,
+      "cutoff": 0.001,
+      "threshold": 0.56,
+      "proxy_hits": 9376,
+      "size": 259,
+      "trees": 1197
+    },
+    {
+      "gate": "mean(r<.2)",
+      "power": 0,
+      "cutoff": 0.001,
+      "threshold": 0.28,
+      "proxy_hits": 9364,
+      "size": 254,
+      "trees": 1197
+    },
+    {
+      "gate": "mean(r<.9)",
+      "power": 0,
+      "cutoff": 0.251,
+      "threshold": 0.33,
+      "proxy_hits": 9362,
+      "size": 254,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.9)",
+      "power": 1,
+      "cutoff": 0.251,
+      "threshold": 0.33,
+      "proxy_hits": 9362,
+      "size": 256,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.9)",
+      "power": 2,
+      "cutoff": 0.251,
+      "threshold": 0.33,
+      "proxy_hits": 9362,
+      "size": 259,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.9)",
+      "power": 3,
+      "cutoff": 0.251,
+      "threshold": 0.34,
+      "proxy_hits": 9362,
+      "size": 259,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.9)",
+      "power": 4,
+      "cutoff": 0.251,
+      "threshold": 0.36,
+      "proxy_hits": 9362,
+      "size": 259,
+      "trees": 5700
+    },
+    {
+      "gate": "mean(r<.15)",
+      "power": 2,
+      "cutoff": 0.001,
+      "threshold": 0.31,
+      "proxy_hits": 8825,
+      "size": 260,
+      "trees": 513
+    },
+    {
+      "gate": "mean(r<.15)",
+      "power": 3,
+      "cutoff": 0.001,
+      "threshold": 0.38,
+      "proxy_hits": 8818,
+      "size": 260,
+      "trees": 513
+    },
+    {
+      "gate": "mean(r<.15)",
+      "power": 1,
+      "cutoff": 0.001,
+      "threshold": 0.28,
+      "proxy_hits": 8804,
+      "size": 257,
+      "trees": 513
+    },
+    {
+      "gate": "mean(r<.15)",
+      "power": 4,
+      "cutoff": 0.001,
+      "threshold": 0.51,
+      "proxy_hits": 8797,
+      "size": 260,
+      "trees": 513
+    },
+    {
+      "gate": "mean(r<.15)",
+      "power": 0,
+      "cutoff": 0.001,
+      "threshold": 0.27,
+      "proxy_hits": 8777,
+      "size": 255,
+      "trees": 513
+    },
+    {
+      "gate": "1.5*std(r)-mean(r**4)",
+      "power": 2,
+      "cutoff": -0.899,
+      "threshold": 0.29,
+      "proxy_hits": 8358,
+      "size": 271,
+      "trees": 3705
+    },
+    {
+      "gate": "1.5*std(r)-mean(r**4)",
+      "power": 3,
+      "cutoff": -0.899,
+      "threshold": 0.38,
+      "proxy_hits": 8329,
+      "size": 271,
+      "trees": 3705
+    },
+    {
+      "gate": "1.5*std(r)-mean(r**4)",
+      "power": 1,
+      "cutoff": -0.899,
+      "threshold": 0.25,
+      "proxy_hits": 8324,
+      "size": 268,
+      "trees": 3705
+    },
+    {
+      "gate": "1.5*std(r)-mean(r**4)",
+      "power": 4,
+      "cutoff": -0.899,
+      "threshold": 0.47,
+      "proxy_hits": 8287,
+      "size": 271,
+      "trees": 3705
+    },
+    {
+      "gate": "1.5*std(r)-mean(r**4)",
+      "power": 0,
+      "cutoff": -0.899,
+      "threshold": 0.25,
+      "proxy_hits": 8270,
+      "size": 266,
+      "trees": 3705
+    },
+    {
+      "gate": "mean(r<.1)",
+      "power": 2,
+      "cutoff": 0.001,
+      "threshold": 0.29,
+      "proxy_hits": 8093,
+      "size": 259,
+      "trees": 285
+    },
+    {
+      "gate": "mean(r<.1)",
+      "power": 3,
+      "cutoff": 0.001,
+      "threshold": 0.38,
+      "proxy_hits": 8084,
+      "size": 259,
+      "trees": 285
+    },
+    {
+      "gate": "mean(r<.1)",
+      "power": 1,
+      "cutoff": 0.001,
+      "threshold": 0.28,
+      "proxy_hits": 8058,
+      "size": 256,
+      "trees": 285
+    },
+    {
+      "gate": "mean(r<.1)",
+      "power": 4,
+      "cutoff": 0.001,
+      "threshold": 0.47,
+      "proxy_hits": 8054,
+      "size": 259,
+      "trees": 285
+    },
+    {
+      "gate": "mean(r<.1)",
+      "power": 0,
+      "cutoff": 0.001,
+      "threshold": 0.27,
+      "proxy_hits": 8023,
+      "size": 254,
+      "trees": 285
+    },
+    {
+      "gate": "mean(r<.05)",
+      "power": 0,
+      "cutoff": 0.0,
+      "threshold": 0.16,
+      "proxy_hits": 6854,
+      "size": 252,
+      "trees": 57
+    },
+    {
+      "gate": "mean(r<.05)",
+      "power": 1,
+      "cutoff": 0.0,
+      "threshold": 0.16,
+      "proxy_hits": 6854,
+      "size": 254,
+      "trees": 57
+    },
+    {
+      "gate": "mean(r<.05)",
+      "power": 2,
+      "cutoff": 0.0,
+      "threshold": 0.16,
+      "proxy_hits": 6854,
+      "size": 257,
+      "trees": 57
+    },
+    {
+      "gate": "mean(r<.05)",
+      "power": 3,
+      "cutoff": 0.0,
+      "threshold": 0.16,
+      "proxy_hits": 6854,
+      "size": 257,
+      "trees": 57
+    },
+    {
+      "gate": "mean(r<.05)",
+      "power": 4,
+      "cutoff": 0.0,
+      "threshold": 0.16,
+      "proxy_hits": 6854,
+      "size": 257,
+      "trees": 57
+    }
+  ],
+  "seconds": 9.483
+}

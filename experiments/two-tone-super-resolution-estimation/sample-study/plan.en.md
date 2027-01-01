@@ -1,0 +1,7 @@
+# Confirmation protocol for blind estimation with 48 points
+
+English translation of the [frozen original protocol](plan.md). The original bytes and hash remain authoritative.
+
+Use the previous round's generator and scoring procedure. The input contains only one complex waveform. The target is a mean probability of at least 99% that both errors are strictly below 100 kHz for 48 points and a 200 kHz gap, and to establish the shortest passing length within the scan range. The new algorithm is diskq.estimate; the previous comparison method is proposed.estimate. Development sets including N=48 and 200 kHz were consulted during optimization. The algorithm does not receive the true frequencies or gap and does not use absolute gain.
+
+Fix the sample counts and new seeds in study.py, and report all primary results after the full run. The primary panel includes 36 through 57 points and 64 points, for 23 groups. Apply Bonferroni adjustment to two-sided Clopper–Pearson intervals for the new method, using 0.05/(2×23) per tail. If the upper endpoint is below 99%, mark as failed; if the lower endpoint is at least 99%, mark as passed; otherwise, mark unresolved. Report other gaps, fixed center, and difficult operating conditions separately. The old method, stricter tolerance, and paired improvement counts are auxiliary comparisons only. Report any calibration tests separately; do not pool them with the blind test.

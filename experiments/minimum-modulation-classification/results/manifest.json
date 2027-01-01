@@ -1,0 +1,150 @@
+{
+  "files": [
+    {
+      "path": "CONTRACT.md",
+      "sha256": "454676857ff3b254b094f74bf33dd52bd03eca4c4e3b84a20618978c2b44fa29",
+      "size": 6665
+    },
+    {
+      "path": "results/check.json",
+      "sha256": "c29b017cabce30c96d0f4500e393ad05491524d99c11bfb9371f4d197a6326be",
+      "size": 101955
+    },
+    {
+      "path": "results/decision.json",
+      "sha256": "09cdbe8624b891aa9f9de626cb774cfc602dbe6ae222c8c3320fdf9ec996ced6",
+      "size": 954
+    },
+    {
+      "path": "results/environment.json",
+      "sha256": "b5a49553a7facc5d088d2d15360ec8055c0cc46621d48ebd46df6b5b4e578c2a",
+      "size": 736
+    },
+    {
+      "path": "results/protocol.json",
+      "sha256": "abec8a5b2b31aed2a3a9ce7b762c4e1b9d4730efcccdff7b57e0c046b1e4693e",
+      "size": 477
+    },
+    {
+      "path": "results/shortlist.json",
+      "sha256": "fcf5f099ce7df96472a5af015eaf5238d597ab4c48987aea84ec82ea58384ab2",
+      "size": 2079
+    },
+    {
+      "path": "src/ablate.py",
+      "sha256": "5d7534e616c679024691843f3fe677cebbb5af1dd22ad38dc87bd896c42ba547",
+      "size": 702
+    },
+    {
+      "path": "src/avgn.py",
+      "sha256": "41d609a211d6aa1c63826cad377a8a52a925a8bded0b20124ad50732410607e8",
+      "size": 255
+    },
+    {
+      "path": "src/balanced.py",
+      "sha256": "819f5c4e7531c9f1a1af5d221edf5b4b6d19cf83d379b15bf499b376f595f9c4",
+      "size": 251
+    },
+    {
+      "path": "src/channel.py",
+      "sha256": "1d3fdb2ac89d2c3017f89fcbbb1361e1e69e7e131c58acf6e1d98d7338306a4c",
+      "size": 3532
+    },
+    {
+      "path": "src/common.py",
+      "sha256": "d8fcca255a40b958c2254915dc051677bfc9e01e307ef7127709bfae558b2cdd",
+      "size": 1540
+    },
+    {
+      "path": "src/controls.py",
+      "sha256": "a83e26dd07d840ce3e0139bf2a190b0ec19fe567d949b0f44a43d946b02b4fb7",
+      "size": 3139
+    },
+    {
+      "path": "src/dc.py",
+      "sha256": "d0f868737c1ebbda6a6ee5f69738f2253a48f51d2867c1774cd4bba802ceccae",
+      "size": 242
+    },
+    {
+      "path": "src/environment.py",
+      "sha256": "9de689ad7cf4453f793b03c5e20d42d893ac5873fda0c8e7c658b0a39b7805b8",
+      "size": 916
+    },
+    {
+      "path": "src/evaluate.py",
+      "sha256": "d873b6c44aa70fc34487752e32e575f4cf8f97bedbb926e665a75310749f0c2f",
+      "size": 3641
+    },
+    {
+      "path": "src/final.py",
+      "sha256": "b5f3adfb6a4d07e0f9adb5e39ed76f52aa6560546f7ec2af694693e259ccb9bf",
+      "size": 3332
+    },
+    {
+      "path": "src/fixed.py",
+      "sha256": "d16832209241395266d87ba098139926ad55c53a12efb7380688828b08b5d136",
+      "size": 253
+    },
+    {
+      "path": "src/lag.py",
+      "sha256": "97b773f791a431c434cd15361bbb14000f7806e50a543aff5f01b254ec8e7ebc",
+      "size": 211
+    },
+    {
+      "path": "src/moment.py",
+      "sha256": "46cbb1dba36d6f48050acabe34e39e19ae5307d23d67d0361632c96ade2c8030",
+      "size": 227
+    },
+    {
+      "path": "src/radial.py",
+      "sha256": "112a76e2203fb8ef0d14eb785bac4c9daec88d602c950f10d303c99fffd35cad",
+      "size": 248
+    },
+    {
+      "path": "src/readable.py",
+      "sha256": "630071b6029a4d3372439aab4fc6922a4383af776793e283eb3e132acca435e3",
+      "size": 1698
+    },
+    {
+      "path": "src/rings.py",
+      "sha256": "e7065b98b407895144c8515e4b94fdb409412f7df03b2ad7a3d31024d10c37ea",
+      "size": 255
+    },
+    {
+      "path": "src/rmsfix.py",
+      "sha256": "63d4b07425a9c97aadff024a5e7a12181ecb494289961591d9207c94e786fd6e",
+      "size": 256
+    },
+    {
+      "path": "src/rmsn.py",
+      "sha256": "8768e091ad3f8dcfefbe5bfc6b80a89635d93f9813f147f79af30e3a6cd5a9ef",
+      "size": 256
+    },
+    {
+      "path": "src/select_model.py",
+      "sha256": "9df9c7eaf787cd4b5117a911c5b9609562db8089fb12f453f4cdac211660ebbb",
+      "size": 732
+    },
+    {
+      "path": "src/sinc.py",
+      "sha256": "213da5e8400dd8c0c1da771279df36daa15b45d089e003ea077e371d808ba976",
+      "size": 254
+    },
+    {
+      "path": "src/sine.py",
+      "sha256": "1b4985791fb000d90724ff22b7aa75fec5070676169b0e18dcec42ae5d9e2ca1",
+      "size": 247
+    },
+    {
+      "path": "src/spread.py",
+      "sha256": "0d8ed08858d4797b67a19eeaa3552b825543f0e7a330d77407428cb29dc16901",
+      "size": 242
+    },
+    {
+      "path": "src/tiny.py",
+      "sha256": "0ddd46dd7acee32255f926851e47d2af5bf5d7ad87cc1f0d74bd5f04c4dbcae8",
+      "size": 154
+    }
+  ],
+  "schema": 1
+}

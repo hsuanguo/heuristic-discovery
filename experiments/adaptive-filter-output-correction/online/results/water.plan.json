@@ -1,0 +1,20 @@
+{
+  "id": "water",
+  "files": [
+    "delay.py",
+    "delay_dev.py",
+    "switches.py",
+    "probe.py",
+    "bench.mjs"
+  ],
+  "command": "python -B -X utf8 delay_dev.py",
+  "groups": 48,
+  "hypothesis": "An orthogonality witness per disjoint cell and a common coefficient-variation budget certify and repair LMS tracking without the desired signal or calibration.",
+  "mechanism": "Weighted l1 projection over cells, causal maximum step at block boundaries, and a baseline charging the entire variation in every cell. TV=2, no switch times.",
+  "prediction": "At least one shared schedule reaches .65, adds .01 mean lower bound over separate charges and meets all correction-energy assertions.",
+  "falsifier": "Any assertion or no such schedule.",
+  "adoption": "Keep as a delayed diagnostic for the explicit variation model if all checks pass and a schedule gives at least .5 power. Does not replace the unconditional output test.",
+  "seed": "audit-dev-jan-47",
+  "units": "groups 0..47",
+  "split": "development only"
+}

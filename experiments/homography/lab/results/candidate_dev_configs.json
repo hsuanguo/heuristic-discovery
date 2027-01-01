@@ -1,0 +1,98 @@
+[
+  {
+    "name": "graph@2.5",
+    "mode": "candidate",
+    "params": {
+      "variant": "graph",
+      "scale": 2.5
+    }
+  },
+  {
+    "name": "graph@4",
+    "mode": "candidate",
+    "params": {
+      "variant": "graph",
+      "scale": 4
+    }
+  },
+  {
+    "name": "graph@6",
+    "mode": "candidate",
+    "params": {
+      "variant": "graph",
+      "scale": 6
+    }
+  },
+  {
+    "name": "graph@10",
+    "mode": "candidate",
+    "params": {
+      "variant": "graph",
+      "scale": 10
+    }
+  },
+  {
+    "name": "graph-only@2.5",
+    "mode": "candidate",
+    "params": {
+      "variant": "graph-only",
+      "scale": 2.5
+    }
+  },
+  {
+    "name": "graph-only@4",
+    "mode": "candidate",
+    "params": {
+      "variant": "graph-only",
+      "scale": 4
+    }
+  },
+  {
+    "name": "graph-only@6",
+    "mode": "candidate",
+    "params": {
+      "variant": "graph-only",
+      "scale": 6
+    }
+  },
+  {
+    "name": "graph-only@10",
+    "mode": "candidate",
+    "params": {
+      "variant": "graph-only",
+      "scale": 10
+    }
+  },
+  {
+    "name": "no-graph@2.5",
+    "mode": "candidate",
+    "params": {
+      "variant": "no-graph",
+      "scale": 2.5
+    }
+  },
+  {
+    "name": "no-graph@4",
+    "mode": "candidate",
+    "params": {
+      "variant": "no-graph",
+      "scale": 4
+    }
+  },
+  {
+    "name": "no-graph@6",
+    "mode": "candidate",
+    "params": {
+      "variant": "no-graph",
+      "scale": 6
+    }
+  },
+  {
+    "name": "no-graph@10",
+    "mode": "candidate",
+    "params": {
+      "variant": "no-graph",
+      "scale": 10
+    }
+  }
+]

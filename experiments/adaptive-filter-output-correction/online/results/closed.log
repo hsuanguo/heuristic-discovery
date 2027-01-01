@@ -1,0 +1,4 @@
+  File "<experiment>\online\closed_dev.py", line 3
+    16 |  … ing]::UTF8; Get-Content -Encoding utf8 -Raw -LiteralPath 'two_dev.py' …
+          ^
+SyntaxError: invalid character '…' (U+2026)

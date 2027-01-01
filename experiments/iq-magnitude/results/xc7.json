@@ -1,0 +1,111 @@
+[
+  {
+    "input_bits": 12,
+    "formula": "book",
+    "style": "direct",
+    "lut1_to_lut6": 438,
+    "carry4": 33,
+    "dsp48e1": 0,
+    "cells": {
+      "CARRY4": 33,
+      "INV": 24,
+      "LUT2": 57,
+      "LUT3": 160,
+      "LUT4": 53,
+      "LUT5": 101,
+      "LUT6": 67
+    }
+  },
+  {
+    "input_bits": 12,
+    "formula": "opt",
+    "style": "direct",
+    "lut1_to_lut6": 410,
+    "carry4": 31,
+    "dsp48e1": 0,
+    "cells": {
+      "CARRY4": 31,
+      "INV": 24,
+      "LUT2": 69,
+      "LUT3": 156,
+      "LUT4": 37,
+      "LUT5": 95,
+      "LUT6": 53,
+      "MUXF7": 2,
+      "MUXF8": 1
+    }
+  },
+  {
+    "input_bits": 12,
+    "formula": "book",
+    "style": "hinge",
+    "lut1_to_lut6": 254,
+    "carry4": 24,
+    "dsp48e1": 0,
+    "cells": {
+      "CARRY4": 24,
+      "INV": 26,
+      "LUT2": 57,
+      "LUT3": 86,
+      "LUT4": 38,
+      "LUT5": 38,
+      "LUT6": 35
+    }
+  },
+  {
+    "input_bits": 12,
+    "formula": "opt",
+    "style": "hinge",
+    "lut1_to_lut6": 266,
+    "carry4": 29,
+    "dsp48e1": 0,
+    "cells": {
+      "CARRY4": 29,
+      "INV": 26,
+      "LUT2": 43,
+      "LUT3": 89,
+      "LUT4": 53,
+      "LUT5": 38,
+      "LUT6": 43,
+      "MUXF7": 3,
+      "MUXF8": 1
+    }
+  },
+  {
+    "input_bits": 12,
+    "formula": "book",
+    "style": "shared",
+    "lut1_to_lut6": 253,
+    "carry4": 44,
+    "dsp48e1": 0,
+    "cells": {
+      "CARRY4": 44,
+      "INV": 30,
+      "LUT2": 104,
+      "LUT3": 84,
+      "LUT4": 19,
+      "LUT5": 31,
+      "LUT6": 15,
+      "MUXF7": 2
+    }
+  },
+  {
+    "input_bits": 12,
+    "formula": "opt",
+    "style": "shared",
+    "lut1_to_lut6": 261,
+    "carry4": 43,
+    "dsp48e1": 0,
+    "cells": {
+      "CARRY4": 43,
+      "INV": 34,
+      "LUT2": 78,
+      "LUT3": 103,
+      "LUT4": 20,
+      "LUT5": 35,
+      "LUT6": 25,
+      "MUXF7": 2,
+      "MUXF8": 1
+    }
+  }
+]

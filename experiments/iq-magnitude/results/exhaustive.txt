@@ -1,0 +1,3 @@
+PASS   16777216 IQ pairs x 6 RTL implementations, including (0,0)
+book  worst=0.5224975437%  at (-1104,-276)  rms=0.2252421092%  signed_mean=0.0581165132%  nonzero=16777215
+opt   worst=0.3320901821%  at (-1764,-1494)  rms=0.1986356646%  signed_mean=0.1030666147%  nonzero=16777215

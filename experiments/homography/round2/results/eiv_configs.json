@@ -1,0 +1,47 @@
+[
+  {
+    "name": "eiv-pose-nestedTrue-balance0",
+    "mode": "eiv",
+    "params": {
+      "mode": "pose",
+      "nested": true,
+      "balance": 0
+    }
+  },
+  {
+    "name": "eiv-pose-nestedTrue-balance0.5",
+    "mode": "eiv",
+    "params": {
+      "mode": "pose",
+      "nested": true,
+      "balance": 0.5
+    }
+  },
+  {
+    "name": "eiv-pose-nestedFalse-balance0",
+    "mode": "eiv",
+    "params": {
+      "mode": "pose",
+      "nested": false,
+      "balance": 0
+    }
+  },
+  {
+    "name": "eiv-fast-nestedTrue-balance0",
+    "mode": "eiv",
+    "params": {
+      "mode": "fast",
+      "nested": true,
+      "balance": 0
+    }
+  },
+  {
+    "name": "eiv-hybrid-nestedTrue-balance0",
+    "mode": "eiv",
+    "params": {
+      "mode": "hybrid",
+      "nested": true,
+      "balance": 0
+    }
+  }
+]

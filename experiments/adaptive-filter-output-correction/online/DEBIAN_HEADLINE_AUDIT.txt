@@ -1,0 +1,176 @@
+Verified 26 closed plans, including the archived failed loader.
+Portable primary replay: (absolute, relative) default=(1e-12, 1e-11) D=(1e-10, 1e-10) D_gain_dB=(2e-09, 0.0) MSE=(1e-14, 1e-11)
+HEADLINE ONLY: exit status covers algebra, D, ordinary P and shared safety gates.
+Full portable failures are reported separately. All row indices are zero-based.
+Running algebra (1 groups) in an empty output directory
+{"matrixGap": 9.65252821049395e-16, "envelopeExcess": 0.0, "enclosures": 144, "queryGap": 3.483946673659103e-15, "queryExcess": 0.0, "queryChecks": 1200, "ticks": 2880, "prefixCases": 16, "jsNegatives": 8, "pythonJsGap": 4.0703752078023516e-16, "supportExcess": 1.1368683772161603e-13, "integerChecks": 3072, "maximalInteger": 1404, "changedInteger": 2951, "ellipsoidRatio": 0.9998319275342955, "pythonNegatives": 12}
+algebra individual gates {'matrix': True, 'envelope': True, 'query': True, 'query_excess': True, 'languages': True, 'support': True, 'ellipsoid': True}
+algebra.summary: scalars=23 floats=7 changed=3 max_abs=2.84217094304e-14 at .metrics.supportExcess max_rel=0.281861066006 at .metrics.pythonJsGap failures=0
+Running dynamic (512 groups) in an empty output directory
+Completed 64 of 512
+Completed 128 of 512
+Completed 192 of 512
+Completed 256 of 512
+Completed 320 of 512
+Completed 384 of 512
+Completed 448 of 512
+Completed 512 of 512
+{"general": 0.10546875, "general_lo": 0.0817381468957351, "general_diff_lo": 0.080078125, "general_bad": 0.0, "tv": 0.90234375, "tv_lo": 0.8735560090639636, "tv_diff_lo": 0.853515625, "tv_bad": 0.0, "one": 1.0, "k4": 0.982421875, "action_db": 1.8677899192727487}
+dynamic individual gates {'general_bad': True, 'general_lo': False, 'general_diff': False, 'tv_bad': True, 'tv_lo': True, 'tv_diff': True}
+dynamic.summary: scalars=617 floats=428 changed=161 max_abs=3.77387010531e-12 at .panel.motion.gain.low max_rel=0.0573055924872 at .panel.zero.gap.high failures=0
+dynamic groups 512
+dynamic.rows: scalars=81408 floats=40960 changed=22177 max_abs=1.10725117963e-09 at [382].motion.gain max_rel=0.548199672079 at [80].zero.gap failures=0
+Running prefix-final (512 groups) in an empty output directory
+Completed 64 of 512
+Completed 128 of 512
+Completed 192 of 512
+Completed 256 of 512
+Completed 320 of 512
+Completed 384 of 512
+Completed 448 of 512
+Completed 512 of 512
+{"bad": 0.0, "gain": 16.57343320527067, "gain_lcb": 16.507379090367298, "clip_lcb": 14.349370699700998, "cap_lcb": 4.280657181520952, "maximum": 0.050000000000000266, "oracle": 0, "quiet": 2.869422989820558e-06, "failure": 1.0, "report_hit": 1.0}
+FAIL prefix-final.summary.panel.full.coupled.new_mse.mean: 0.0004733013754472284 -> 0.00047330132423866616, abs=5.12085622e-11 limit=1.00473301e-12
+FAIL prefix-final.summary.panel.full.coupled.new_mse.low: 0.00046578497545909947 -> 0.00046578487433690747, abs=1.01122192e-10 limit=1.00465785e-12
+FAIL prefix-final.summary.panel.full.coupled.new_mse.high: 0.0004811167209524904 -> 0.0004811166183303143, abs=1.02622176e-10 limit=1.00481117e-12
+FAIL prefix-final.summary.panel.full.coupled.new_rms.mean: 0.021661188208921472 -> 0.021661187131588468, abs=1.077333e-09 limit=1.21661188e-12
+FAIL prefix-final.summary.panel.full.coupled.new_rms.low: 0.0214882724666687 -> 0.021488272456398026, abs=1.02706732e-11 limit=1.21488272e-12
+FAIL prefix-final.summary.panel.full.coupled.new_rms.high: 0.021839325304832277 -> 0.02183932423728037, abs=1.06755191e-09 limit=1.21839325e-12
+FAIL prefix-final.summary.panel.full.coupled.guard.mean: 23.374219586805616 -> 23.374219980498758, abs=3.93693142e-07 limit=2.34742196e-10
+FAIL prefix-final.summary.panel.full.coupled.guard.low: 23.304689974963075 -> 23.304689991279762, abs=1.63166867e-08 limit=2.340469e-10
+FAIL prefix-final.summary.panel.full.coupled.guard.high: 23.442666941055958 -> 23.442667341000195, abs=3.99944238e-07 limit=2.35426669e-10
+FAIL prefix-final.summary.panel.full.coupled.vs_clip.mean: 13.836429606707355 -> 13.836430000400505, abs=3.93693149e-07 limit=1.39364296e-10
+FAIL prefix-final.summary.panel.full.coupled.vs_clip.low: 13.780138878854574 -> 13.780139302939164, abs=4.2408459e-07 limit=1.38801389e-10
+FAIL prefix-final.summary.panel.full.coupled.vs_clip.high: 13.892002805704053 -> 13.892002815368322, abs=9.66426938e-09 limit=1.39920028e-10
+FAIL prefix-final.summary.panel.full.coupled.vs_center.mean: -6.925980067225716 -> -6.925979673532564, abs=3.93693152e-07 limit=7.02598007e-11
+FAIL prefix-final.summary.panel.full.coupled.vs_center.low: -7.033141630244282 -> -7.03314006789919, abs=1.56234509e-06 limit=7.13314163e-11
+FAIL prefix-final.summary.panel.full.coupled.vs_center.high: -6.818603097878478 -> -6.81860231678848, abs=7.81089998e-07 limit=6.9186031e-11
+FAIL prefix-final.summary.panel.full.coupled.bound.mean: 0.2998234883583027 -> 0.299823488370713, abs=1.2410295e-11 limit=3.99823488e-12
+FAIL prefix-final.summary.panel.full.coupled.bound.high: 0.3003638103145497 -> 0.30036381032695675, abs=1.24070754e-11 limit=4.0036381e-12
+FAIL prefix-final.summary.panel.full.coupled.effort.mean: 0.08993312969821501 -> 0.08993312970657916, abs=8.36414271e-12 limit=1.8993313e-12
+FAIL prefix-final.summary.panel.full.coupled.effort.high: 0.09025719609227614 -> 0.09025719610871653, abs=1.64403907e-11 limit=1.90257196e-12
+FAIL prefix-final.summary.panel.extra.leak.new_rms.mean: 0.021697320891297837 -> 0.0216973208933237, abs=2.02586212e-12 limit=1.21697321e-12
+FAIL prefix-final.summary.panel.extra.leak.new_rms.low: 0.021525043775239765 -> 0.021525043778089045, abs=2.84927984e-12 limit=1.21525044e-12
+FAIL prefix-final.summary.panel.extra.leak.guard.mean: 23.364766916279123 -> 23.364766915439297, abs=8.39825987e-10 limit=2.34647669e-10
+FAIL prefix-final.summary.panel.extra.leak.guard.low: 23.295089497258644 -> 23.295089496163058, abs=1.09558584e-09 limit=2.33950895e-10
+FAIL prefix-final.summary.panel.extra.leak.guard.high: 23.433746722562606 -> 23.43374672090461, abs=1.65799463e-09 limit=2.35337467e-10
+FAIL prefix-final.summary.panel.extra.leak.vs_clip.mean: 13.82573630601535 -> 13.825736305175539, abs=8.39811776e-10 limit=1.39257363e-10
+FAIL prefix-final.summary.panel.extra.leak.vs_clip.low: 13.768803203289005 -> 13.76880320305438, abs=2.34624764e-10 limit=1.38688032e-10
+FAIL prefix-final.summary.panel.extra.leak.vs_clip.high: 13.881705397784778 -> 13.881705396147874, abs=1.63690395e-09 limit=1.39817054e-10
+FAIL prefix-final.summary.panel.extra.leak.vs_center.mean: -6.927229266768436 -> -6.927229267608248, abs=8.39811776e-10 limit=7.02722927e-11
+FAIL prefix-final.summary.panel.extra.leak.vs_center.low: -7.032375974807772 -> -7.0323759750391375, abs=2.31365149e-10 limit=7.13237597e-11
+FAIL prefix-final.summary.panel.extra.leak.vs_center.high: -6.8203873697264195 -> -6.820387370187139, abs=4.60719463e-10 limit=6.92038737e-11
+FAIL prefix-final.summary.panel.extra.dcs.new_mse.mean: 0.00023462898511159534 -> 0.00023462898103022883, abs=4.08136651e-12 limit=1.00234629e-12
+FAIL prefix-final.summary.panel.extra.dcs.new_mse.low: 0.0002308304185080536 -> 0.0002308304168660217, abs=1.64203192e-12 limit=1.0023083e-12
+FAIL prefix-final.summary.panel.extra.dcs.new_mse.high: 0.00023839062395146742 -> 0.00023839061294955152, abs=1.10019159e-11 limit=1.00238391e-12
+FAIL prefix-final.summary.panel.extra.dcs.new_rms.mean: 0.015251108323622004 -> 0.015251108212738798, abs=1.10883205e-10 limit=1.15251108e-12
+FAIL prefix-final.summary.panel.extra.dcs.new_rms.low: 0.015127898532558678 -> 0.015127898424960153, abs=1.07598526e-10 limit=1.15127899e-12
+FAIL prefix-final.summary.panel.extra.dcs.new_rms.high: 0.015373100193507468 -> 0.015373100191618883, abs=1.88858477e-12 limit=1.153731e-12
+FAIL prefix-final.summary.panel.extra.dcs.guard.mean: 16.89205349804434 -> 16.89205354693381, abs=4.88894685e-08 limit=1.69920535e-10
+FAIL prefix-final.summary.panel.extra.dcs.guard.low: 16.79039821746621 -> 16.79039820592413, abs=1.15420775e-08 limit=1.68903982e-10
+FAIL prefix-final.summary.panel.extra.dcs.guard.high: 16.99623735542549 -> 16.99623727673647, abs=7.86890197e-08 limit=1.70962374e-10
+FAIL prefix-final.summary.panel.extra.dcs.hostile.mean: 5.677643189266227 -> 5.677643190239474, abs=9.73246372e-10 limit=5.77764319e-11
+FAIL prefix-final.summary.panel.extra.dcs.hostile.low: 5.638100514469525 -> 5.638100516715786, abs=2.24626096e-09 limit=5.73810051e-11
+FAIL prefix-final.summary.panel.extra.dcs.vs_clip.mean: 11.928258458981071 -> 11.928258507870549, abs=4.88894774e-08 limit=1.20282585e-10
+FAIL prefix-final.summary.panel.extra.dcs.vs_clip.low: 11.866390341467952 -> 11.866390135269222, abs=2.06198729e-07 limit=1.19663903e-10
+FAIL prefix-final.summary.panel.extra.dcs.vs_clip.high: 11.990670157472241 -> 11.990670273490528, abs=1.16018287e-07 limit=1.20906702e-10
+FAIL prefix-final.summary.panel.extra.dcs.vs_center.mean: -4.358825539497801 -> -4.358825490608324, abs=4.88894765e-08 limit=4.45882554e-11
+FAIL prefix-final.summary.panel.extra.dcs.vs_center.low: -4.4677159362151295 -> -4.467715691776369, abs=2.44438761e-07 limit=4.56771594e-11
+FAIL prefix-final.summary.panel.extra.dcs.vs_center.high: -4.249934619391346 -> -4.249934374608893, abs=2.44782453e-07 limit=4.34993462e-11
+FAIL prefix-final.summary.panel.extra.dcs.rate.mean: 0.9883623123168945 -> 0.9883651733398438, abs=2.86102295e-06 limit=1.08836231e-11
+FAIL prefix-final.summary.panel.extra.dcs.rate.low: 0.988032341003418 -> 0.9880332708358764, abs=9.29832458e-07 limit=1.08803234e-11
+FAIL prefix-final.summary.panel.extra.dcs.rate.high: 0.9886970758438111 -> 0.9886999130249023, abs=2.83718109e-06 limit=1.08869708e-11
+FAIL prefix-final.summary.panel.extra.dcs.extra.mean: 0.8027420043945312 -> 0.8027448654174805, abs=2.86102295e-06 limit=9.02742004e-12
+FAIL prefix-final.summary.panel.extra.dcs.extra.low: 0.8006868124008178 -> 0.8006915807723999, abs=4.76837158e-06 limit=9.00686812e-12
+FAIL prefix-final.summary.panel.extra.dcs.extra.high: 0.8048429965972901 -> 0.8048458337783814, abs=2.83718109e-06 limit=9.04842997e-12
+FAIL prefix-final.summary.panel.extra.dcs.worse.mean: 0.07716751098632812 -> 0.07716846466064453, abs=9.53674316e-07 limit=1.77167511e-12
+FAIL prefix-final.summary.panel.extra.dcs.worse.low: 0.07584378719329835 -> 0.07584476470947266, abs=9.77516174e-07 limit=1.75843787e-12
+FAIL prefix-final.summary.panel.extra.dcs.worse.high: 0.07853331565856933 -> 0.07853424549102783, abs=9.29832459e-07 limit=1.78533316e-12
+prefix-final.summary: scalars=1553 floats=1095 changed=478 max_abs=4.76837158203e-06 at .panel.extra.dcs.extra.low max_rel=1.28883803392e-05 at .panel.extra.dcs.worse.low failures=56
+prefix-final groups 512
+FAIL prefix-final.rows[29].extra.dcs.mse[2]: 0.00025003013355938663 -> 0.000250030168966161, abs=3.54067744e-11 limit=1.25003013e-14
+FAIL prefix-final.rows[78].extra.dcs.mse[2]: 0.00025708685881239735 -> 0.00025708686643681434, abs=7.62441699e-12 limit=1.25708686e-14
+FAIL prefix-final.rows[78].extra.dcs.rate: 0.982421875 -> 0.98193359375, abs=0.00048828125 limit=1.08242187e-11
+FAIL prefix-final.rows[78].extra.dcs.certain: 0.007210093562510973 -> 0.007210093564044436, abs=1.53346346e-12 limit=1.07210094e-12
+FAIL prefix-final.rows[78].extra.dcs.edit: 0.007210093530865298 -> 0.007210093532118878, abs=1.25358057e-12 limit=1.07210094e-12
+FAIL prefix-final.rows[78].extra.dcs.finalBound: 0.08491226979954647 -> 0.08491226980857618, abs=9.02970754e-12 limit=1.8491227e-12
+FAIL prefix-final.rows[78].extra.dcs.extra: 0.8115234375 -> 0.81103515625, abs=0.00048828125 limit=9.11523437e-12
+FAIL prefix-final.rows[78].extra.dcs.interior: 0.53369140625 -> 0.533203125, abs=0.00048828125 limit=6.33691406e-12
+FAIL prefix-final.rows[163].extra.dcs.mse[2]: 0.00021397616924720327 -> 0.00021397637459415422, abs=2.05346951e-10 limit=1.21397617e-14
+FAIL prefix-final.rows[163].extra.dcs.rate: 0.9892578125 -> 0.98974609375, abs=0.00048828125 limit=1.08925781e-11
+FAIL prefix-final.rows[163].extra.dcs.certain: 0.01263091227745944 -> 0.012630912001907257, abs=2.75552184e-10 limit=1.12630912e-12
+FAIL prefix-final.rows[163].extra.dcs.edit: 0.012630587885418506 -> 0.012630587623358704, abs=2.62059803e-10 limit=1.12630588e-12
+FAIL prefix-final.rows[163].extra.dcs.finalBound: 0.11238733149044106 -> 0.11238733026453616, abs=1.22590489e-09 limit=2.12387331e-12
+FAIL prefix-final.rows[163].extra.dcs.extra: 0.78466796875 -> 0.78515625, abs=0.00048828125 limit=8.84667969e-12
+FAIL prefix-final.rows[163].extra.dcs.worse: 0.0732421875 -> 0.07373046875, abs=0.00048828125 limit=1.73242187e-12
+FAIL prefix-final.rows[163].extra.dcs.interior: 0.48583984375 -> 0.486328125, abs=0.00048828125 limit=5.85839844e-12
+FAIL prefix-final.rows[203].extra.dcs.mse[4]: 0.002089561241251448 -> 0.002089561279121425, abs=3.78699771e-11 limit=3.08956124e-14
+FAIL prefix-final.rows[209].extra.leak.mse[2]: 0.0005058707110798216 -> 0.0005058707112789988, abs=1.99177155e-13 limit=1.50587071e-14
+FAIL prefix-final.rows[219].extra.dcs.mse[2]: 0.00017074945966432615 -> 0.0001707507843712698, abs=1.32470694e-09 limit=1.17074946e-14
+FAIL prefix-final.rows[219].extra.dcs.rate: 0.9921875 -> 0.99365234375, abs=0.00146484375 limit=1.0921875e-11
+FAIL prefix-final.rows[219].extra.dcs.certain: 0.011230887695465416 -> 0.011230886997347058, abs=6.98118358e-10 limit=1.11230888e-12
+FAIL prefix-final.rows[219].extra.dcs.edit: 0.011230863731665933 -> 0.011230863038723206, abs=6.92942728e-10 limit=1.11230864e-12
+FAIL prefix-final.rows[219].extra.dcs.finalBound: 0.10597588261240477 -> 0.10597587931864416, abs=3.29376061e-09 limit=2.05975883e-12
+FAIL prefix-final.rows[219].extra.dcs.extra: 0.81201171875 -> 0.8134765625, abs=0.00146484375 limit=9.12011719e-12
+FAIL prefix-final.rows[219].extra.dcs.interior: 0.48486328125 -> 0.486328125, abs=0.00146484375 limit=5.84863281e-12
+FAIL prefix-final.rows[224].full.coupled.mse[4]: 0.0005420580604917058 -> 0.0005420580721633878, abs=1.1671682e-11 limit=1.54205806e-14
+FAIL prefix-final.rows[244].extra.dcs.mse[2]: 0.0002493092149569287 -> 0.00024930545375173086, abs=3.7612052e-09 limit=1.24930921e-14
+FAIL prefix-final.rows[244].extra.dcs.rate: 0.9853515625 -> 0.98486328125, abs=0.00048828125 limit=1.08535156e-11
+FAIL prefix-final.rows[244].extra.dcs.certain: 0.011130324457609357 -> 0.011130324686751167, abs=2.2914181e-10 limit=1.11130324e-12
+FAIL prefix-final.rows[244].extra.dcs.edit: 0.011129607101654346 -> 0.011129607318789777, abs=2.17135431e-10 limit=1.11129607e-12
+FAIL prefix-final.rows[244].extra.dcs.finalBound: 0.10550035293385801 -> 0.10550035401983637, abs=1.08597836e-09 limit=2.05500353e-12
+FAIL prefix-final.rows[244].extra.dcs.extra: 0.818359375 -> 0.81787109375, abs=0.00048828125 limit=9.18359375e-12
+FAIL prefix-final.rows[244].extra.dcs.interior: 0.49365234375 -> 0.4931640625, abs=0.00048828125 limit=5.93652344e-12
+FAIL prefix-final.rows[252].extra.dcs.mse[2]: 0.00022695827078539533 -> 0.00022695836924576925, abs=9.84603739e-11 limit=1.22695827e-14
+FAIL prefix-final.rows[252].extra.dcs.rate: 0.99169921875 -> 0.9921875, abs=0.00048828125 limit=1.09169922e-11
+FAIL prefix-final.rows[252].extra.dcs.certain: 0.009757268598789259 -> 0.009757268606980552, abs=8.19129313e-12 limit=1.09757269e-12
+FAIL prefix-final.rows[252].extra.dcs.edit: 0.009757262235406945 -> 0.009757262243976517, abs=8.56957214e-12 limit=1.09757262e-12
+FAIL prefix-final.rows[252].extra.dcs.finalBound: 0.09877888741421569 -> 0.09877888745567845, abs=4.14627638e-11 limit=1.98778887e-12
+FAIL prefix-final.rows[252].extra.dcs.extra: 0.771484375 -> 0.77197265625, abs=0.00048828125 limit=8.71484375e-12
+FAIL prefix-final.rows[252].extra.dcs.interior: 0.556640625 -> 0.55712890625, abs=0.00048828125 limit=6.56640625e-12
+FAIL prefix-final.rows[261].extra.leak.mse[2]: 0.0004288505021072024 -> 0.0004288505327001379, abs=3.05929355e-11 limit=1.4288505e-14
+FAIL prefix-final.rows[261].extra.leak.certain: 0.08734074206443679 -> 0.08734074206725528, abs=2.81849544e-12 limit=1.87340742e-12
+FAIL prefix-final.rows[261].extra.leak.edit: 0.0873407407507862 -> 0.08734074075281603, abs=2.02983463e-12 limit=1.87340741e-12
+FAIL prefix-final.rows[261].extra.leak.energyMax: 0.2960408667010758 -> 0.29604086670536833, abs=4.29251079e-12 limit=3.96040867e-12
+FAIL prefix-final.rows[261].extra.leak.finalBound: 0.29553467150985313 -> 0.29553467151462165, abs=4.76851891e-12 limit=3.95534672e-12
+FAIL prefix-final.rows[341].full.coupled.mse[4]: 0.0005634837279614526 -> 0.000563457113364168, abs=2.66145973e-08 limit=1.56348373e-14
+FAIL prefix-final.rows[341].full.coupled.bound: 0.2985987822736717 -> 0.29859878856460487, abs=6.29093316e-09 limit=3.98598782e-12
+FAIL prefix-final.rows[341].full.coupled.effort: 0.08916123020257001 -> 0.08916123444466954, abs=4.24209953e-09 limit=1.8916123e-12
+FAIL prefix-final.rows[341].full.coupled.saving: 0.0891612327753196 -> 0.08916123653224958, abs=3.75692999e-09 limit=1.89161233e-12
+FAIL prefix-final.rows[399].extra.leak.mse[2]: 0.00046518721761652847 -> 0.00046518723030580057, abs=1.26892721e-11 limit=1.46518722e-14
+FAIL prefix-final.rows[399].extra.leak.edit: 0.08783595874866115 -> 0.08783595873729329, abs=1.1367865e-11 limit=1.87835959e-12
+FAIL prefix-final.rows[399].extra.dcs.mse[4]: 0.0028933343424819564 -> 0.002893333958068998, abs=3.84412958e-10 limit=3.89333434e-14
+FAIL prefix-final.rows[426].extra.leak.mse[4]: 0.02573893332377027 -> 0.025738933166236534, abs=1.57533736e-10 limit=2.67389333e-13
+FAIL prefix-final.rows[454].full.coupled.mse[4]: 0.00048113419963243784 -> 0.0004811345837742605, abs=3.84141823e-10 limit=1.4811342e-14
+FAIL prefix-final.rows[454].full.coupled.bound: 0.29820778730246644 -> 0.2982077873645787, abs=6.21122598e-11 limit=3.98207787e-12
+FAIL prefix-final.rows[454].full.coupled.effort: 0.08892787919352683 -> 0.08892787923529993, abs=4.17730989e-11 limit=1.88927879e-12
+FAIL prefix-final.rows[454].full.coupled.saving: 0.08892788440783297 -> 0.08892788444487769, abs=3.70447145e-11 limit=1.88927884e-12
+FAIL prefix-final.rows[78].decisions.extra.dcs.rate: (503, 512) -> (2011, 2048)
+FAIL prefix-final.rows[78].decisions.extra.dcs.extra: (831, 1024) -> (1661, 2048)
+FAIL prefix-final.rows[78].decisions.extra.dcs.interior: (1093, 2048) -> (273, 512)
+FAIL prefix-final.rows[163].decisions.extra.dcs.rate: (1013, 1024) -> (2027, 2048)
+FAIL prefix-final.rows[163].decisions.extra.dcs.worse: (75, 1024) -> (151, 2048)
+FAIL prefix-final.rows[163].decisions.extra.dcs.extra: (1607, 2048) -> (201, 256)
+FAIL prefix-final.rows[163].decisions.extra.dcs.interior: (995, 2048) -> (249, 512)
+FAIL prefix-final.rows[219].decisions.extra.dcs.rate: (127, 128) -> (2035, 2048)
+FAIL prefix-final.rows[219].decisions.extra.dcs.extra: (1663, 2048) -> (833, 1024)
+FAIL prefix-final.rows[219].decisions.extra.dcs.interior: (993, 2048) -> (249, 512)
+FAIL prefix-final.rows[244].decisions.extra.dcs.rate: (1009, 1024) -> (2017, 2048)
+FAIL prefix-final.rows[244].decisions.extra.dcs.extra: (419, 512) -> (1675, 2048)
+FAIL prefix-final.rows[244].decisions.extra.dcs.interior: (1011, 2048) -> (505, 1024)
+FAIL prefix-final.rows[252].decisions.extra.dcs.rate: (2031, 2048) -> (127, 128)
+FAIL prefix-final.rows[252].decisions.extra.dcs.extra: (395, 512) -> (1581, 2048)
+FAIL prefix-final.rows[252].decisions.extra.dcs.interior: (285, 512) -> (1141, 2048)
+prefix-final.rows: scalars=311992 floats=107455 changed=82895 max_abs=0.00146484375 at [219].extra.dcs.rate max_rel=0.00662251655629 at [163].extra.dcs.worse failures=73
+Recomputed P metrics {'bad': 0.0, 'gain': 16.57343320527067, 'gain_lcb': 16.507379090367298, 'clip_lcb': 14.349370699700998, 'cap_lcb': 4.280657181520952, 'maximum': 0.050000000000000266, 'oracle': 0}
+Recomputed P gates {'bad': True, 'gain': True, 'clip': True, 'maximum': True, 'oracle': True, 'cap': True}
+headline.ordinary: scalars=14528 floats=8781 changed=6386 max_abs=2.84217094304e-14 at [0].path[107][7] max_rel=2.53509355308e-11 at [495].lost[3] failures=0
+headline.shared: scalars=88233 floats=5209 changed=3783 max_abs=2.48689957516e-14 at [100].integer.16.gain max_rel=6.56213548308e-13 at .metrics.quiet failures=0
+headline.gates: scalars=19 floats=6 changed=1 max_abs=3.5527136788e-15 at .clip_lcb max_rel=2.47586723707e-16 at .clip_lcb failures=0
+exact scalar identities 1800
+cofactor matrices 729
+exact latency, cutoff, prefix replay and completed-packet checks passed
+Verified 26 closed plans, including the archived failed loader.
+FULL PORTABLE FAIL (129 differences)
+HEADLINE PASS (original gates, ordinary P and shared checks reproduced)
+Auxiliary results differ. The complete prefix panel did NOT reproduce.

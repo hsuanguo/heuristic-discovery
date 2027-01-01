@@ -1,0 +1,38 @@
+[
+  {
+    "name": "direct@3/p0.5",
+    "mode": "candidate",
+    "params": {
+      "variant": "direct",
+      "scale": 3,
+      "power": 0.5
+    }
+  },
+  {
+    "name": "direct@5/p0.5",
+    "mode": "candidate",
+    "params": {
+      "variant": "direct",
+      "scale": 5,
+      "power": 0.5
+    }
+  },
+  {
+    "name": "direct@5/p1",
+    "mode": "candidate",
+    "params": {
+      "variant": "direct",
+      "scale": 5,
+      "power": 1
+    }
+  },
+  {
+    "name": "direct@8/p0.5",
+    "mode": "candidate",
+    "params": {
+      "variant": "direct",
+      "scale": 8,
+      "power": 0.5
+    }
+  }
+]

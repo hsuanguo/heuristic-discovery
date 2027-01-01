@@ -1,0 +1,19 @@
+{
+  "id": "switches",
+  "files": [
+    "probe.py",
+    "bench.mjs",
+    "switches.py",
+    "switch_dev.py"
+  ],
+  "command": "python -B -X utf8 switch_dev.py",
+  "groups": 64,
+  "hypothesis": "A sharp deterministic error-vs-changes envelope can survive the complete removal of the noise model.",
+  "mechanism": "Recheck grid fits near exact interpolation by SVD after a 1.38e-8 cancellation discrepancy. Keep the tolerance and original protocol.",
+  "prediction": "Enumeration within 1e-8, >.95 hits at K=1 and the K=2 lower envelope exceeds trimming by .01 on average.",
+  "falsifier": "Any small mismatch or failure to get the single-change rate or improvement.",
+  "adoption": "Keep a deterministic profile if enumeration holds and K=1 exceeds .95. Do not label it unconditional detection for general f.",
+  "seed": "audit-dev-jan-47",
+  "units": "groups 0..63",
+  "split": "development only"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "track-smoke",
+  "files": [
+    "LOCK.md",
+    "dynamic.py",
+    "track.mjs",
+    "paired.py",
+    "history.py",
+    "bridge.py",
+    "folds.py",
+    "direction.py",
+    "stack.py",
+    "switches.py",
+    "frontier.py",
+    "variation.py",
+    "delay.py"
+  ],
+  "command": "python -B -X utf8 dynamic.py",
+  "groups": 4,
+  "hypothesis": "The complete streaming and delayed evaluator runs on aligned and off-grid scenarios, including a true zero-error negative control.",
+  "mechanism": "A small engineering run of all reporting paths. No method selection.",
+  "prediction": "Finite outputs, zero false evidence under perfect tracking, no deterministic violation, archived paired structure.",
+  "falsifier": "Any runtime failure or deterministic error on this panel.",
+  "adoption": "Require all checks, then freeze without any gain-based change.",
+  "seed": "wiring-only-90492",
+  "units": "groups 0..3",
+  "split": "development only"
+}

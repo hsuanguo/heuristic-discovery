@@ -1,0 +1,69 @@
+[
+  {
+    "name": "eiv-pose-nestedTrue-balance0",
+    "mode": "eiv",
+    "params": {
+      "mode": "pose",
+      "nested": true,
+      "balance": 0
+    }
+  },
+  {
+    "name": "eiv-pose-nestedFalse-balance0",
+    "mode": "eiv",
+    "params": {
+      "mode": "pose",
+      "nested": false,
+      "balance": 0
+    }
+  },
+  {
+    "name": "R1-Graph-only",
+    "mode": "previous"
+  },
+  {
+    "name": "PoseLib@3",
+    "mode": "PoseLib",
+    "t": 3
+  },
+  {
+    "name": "PoseLib@5",
+    "mode": "PoseLib",
+    "t": 5
+  },
+  {
+    "name": "PoseLib@8",
+    "mode": "PoseLib",
+    "t": 8
+  },
+  {
+    "name": "PoseLib@12",
+    "mode": "PoseLib",
+    "t": 12
+  },
+  {
+    "name": "MAGSAC@3",
+    "mode": "USAC_MAGSAC",
+    "t": 3
+  },
+  {
+    "name": "MAGSAC@5",
+    "mode": "USAC_MAGSAC",
+    "t": 5
+  },
+  {
+    "name": "DEGENSAC@5",
+    "mode": "DEGENSAC",
+    "t": 5
+  },
+  {
+    "name": "PROSAC@8",
+    "mode": "USAC_PROSAC",
+    "t": 8
+  },
+  {
+    "name": "USAC_ACCURATE@12",
+    "mode": "USAC_ACCURATE",
+    "t": 12
+  }
+]

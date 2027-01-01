@@ -1,0 +1,4 @@
+N,n,old_hits,small_hits,old_mean,small_mean,sum_block_hit_diffs,sum_block_length_diffs
+48,300000,294759,294760,48.0,48.0,3,0
+55,550000,544993,544995,55.0,55.0,2,0
+64,250000,248251,248251,43.030144,43.030144,0,0

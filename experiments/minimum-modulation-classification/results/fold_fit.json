@@ -1,0 +1,18 @@
+{
+  "runs": [
+    {
+      "code": "from numpy import*\ndef f(x):\n m=mean;a=fft.fft(x**4,4096);k=argmax(abs(a))\n z=x*exp(-.25j*(angle(-a[k])+pi*k*r_[:x.size]/2048))/m(abs(x))\n b,d,e=m(-cos(outer([5,9.2,19],z.view('d'))),1)\n return argmax([abs(m(z[::2]**2))-.2,b-.13,-m(cos(4*abs(z))),d,e,.2])\n",
+      "fit_hits": 10499
+    },
+    {
+      "code": "from numpy import*\ndef f(x):\n m=mean;a=fft.fft(x**4,4096);k=argmax(abs(a))\n z=x*exp(-.25j*(angle(-a[k])+pi*k*r_[:x.size]/2048))/m(abs(x))\n b,d,e=m(-cos(outer([4,9,19],z.view('d'))),1)\n return argmax([abs(m(z[::2]**2))-.1,b-.06,-m(cos(4.1*abs(z))),d,e,.2])\n",
+      "fit_hits": 11009
+    },
+    {
+      "code": "from numpy import*\ndef f(x):\n m=mean;a=fft.fft(x**4,4096);k=argmax(abs(a))\n z=x*exp(-.25j*(angle(-a[k])+pi*k*r_[:x.size]/2048))/m(abs(x))\n b,d,e=m(-cos(outer([4,9,19],z.view('d'))),1)\n return argmax([abs(m(z[::2]**2))-.2,b-.2,-m(cos(4.1*abs(z))),d,e,.18])\n",
+      "fit_hits": 10975
+    }
+  ],
+  "tests": 511,
+  "seconds": 16.893
+}

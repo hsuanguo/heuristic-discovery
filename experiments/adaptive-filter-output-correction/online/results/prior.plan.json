@@ -1,0 +1,23 @@
+{
+  "id": "prior",
+  "files": [
+    "probe.py",
+    "history_io.mjs",
+    "history.py",
+    "hist_dev.py",
+    "folds.py",
+    "bridge.py",
+    "direction.py",
+    "bench.mjs"
+  ],
+  "command": "python -B -X utf8 hist_dev.py",
+  "groups": 96,
+  "hypothesis": "A forecast constructed solely from past frames can spend one directional cap, removing the finite-memory assumption for this report when only the past is exogenous to the new innovations.",
+  "mechanism": "Look for jumps in past residual energy, estimate direction changes from past observed data, apply row-orthogonal circular maps on new innovations. Include jittered shifts.",
+  "prediction": "At least .70 at .05 on motion; irregular timing will lose .3 or more.",
+  "falsifier": "No such rate or no sensitivity to timing offset.",
+  "adoption": "Retain if >=.65 and proof checks. A history forecast is not a distribution-free change detector.",
+  "seed": "audit-dev-jan-47",
+  "units": "groups 0..95",
+  "split": "development only"
+}

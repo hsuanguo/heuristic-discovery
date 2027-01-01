@@ -1,0 +1,75 @@
+{
+  "files": [
+    {
+      "path": "CONTRACT.md",
+      "sha256": "c06d2f15ac3f0fafee369dcdd9ad39d5ac8855ac38cddaa8d5ea57b50dc9fe99",
+      "size": 4700
+    },
+    {
+      "path": "src/avgn.py",
+      "sha256": "41d609a211d6aa1c63826cad377a8a52a925a8bded0b20124ad50732410607e8",
+      "size": 255
+    },
+    {
+      "path": "src/balanced.py",
+      "sha256": "819f5c4e7531c9f1a1af5d221edf5b4b6d19cf83d379b15bf499b376f595f9c4",
+      "size": 251
+    },
+    {
+      "path": "src/channel.py",
+      "sha256": "1d3fdb2ac89d2c3017f89fcbbb1361e1e69e7e131c58acf6e1d98d7338306a4c",
+      "size": 3532
+    },
+    {
+      "path": "src/common.py",
+      "sha256": "d8fcca255a40b958c2254915dc051677bfc9e01e307ef7127709bfae558b2cdd",
+      "size": 1540
+    },
+    {
+      "path": "src/evaluate.py",
+      "sha256": "d873b6c44aa70fc34487752e32e575f4cf8f97bedbb926e665a75310749f0c2f",
+      "size": 3641
+    },
+    {
+      "path": "src/lag.py",
+      "sha256": "97b773f791a431c434cd15361bbb14000f7806e50a543aff5f01b254ec8e7ebc",
+      "size": 211
+    },
+    {
+      "path": "src/radial.py",
+      "sha256": "112a76e2203fb8ef0d14eb785bac4c9daec88d602c950f10d303c99fffd35cad",
+      "size": 248
+    },
+    {
+      "path": "src/rmsfix.py",
+      "sha256": "63d4b07425a9c97aadff024a5e7a12181ecb494289961591d9207c94e786fd6e",
+      "size": 256
+    },
+    {
+      "path": "src/rmsn.py",
+      "sha256": "8768e091ad3f8dcfefbe5bfc6b80a89635d93f9813f147f79af30e3a6cd5a9ef",
+      "size": 256
+    },
+    {
+      "path": "src/select_model.py",
+      "sha256": "9df9c7eaf787cd4b5117a911c5b9609562db8089fb12f453f4cdac211660ebbb",
+      "size": 732
+    },
+    {
+      "path": "src/sinc.py",
+      "sha256": "213da5e8400dd8c0c1da771279df36daa15b45d089e003ea077e371d808ba976",
+      "size": 254
+    },
+    {
+      "path": "src/sine.py",
+      "sha256": "1b4985791fb000d90724ff22b7aa75fec5070676169b0e18dcec42ae5d9e2ca1",
+      "size": 247
+    },
+    {
+      "path": "src/tiny.py",
+      "sha256": "0ddd46dd7acee32255f926851e47d2af5bf5d7ad87cc1f0d74bd5f04c4dbcae8",
+      "size": 154
+    }
+  ],
+  "schema": 1
+}

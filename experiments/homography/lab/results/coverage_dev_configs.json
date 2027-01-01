@@ -1,0 +1,83 @@
+[
+  {
+    "name": "coverage@3/p0.25",
+    "mode": "candidate",
+    "params": {
+      "variant": "coverage",
+      "scale": 3,
+      "power": 0.25
+    }
+  },
+  {
+    "name": "coverage@3/p0.5",
+    "mode": "candidate",
+    "params": {
+      "variant": "coverage",
+      "scale": 3,
+      "power": 0.5
+    }
+  },
+  {
+    "name": "coverage@3/p1",
+    "mode": "candidate",
+    "params": {
+      "variant": "coverage",
+      "scale": 3,
+      "power": 1
+    }
+  },
+  {
+    "name": "coverage@5/p0.25",
+    "mode": "candidate",
+    "params": {
+      "variant": "coverage",
+      "scale": 5,
+      "power": 0.25
+    }
+  },
+  {
+    "name": "coverage@5/p0.5",
+    "mode": "candidate",
+    "params": {
+      "variant": "coverage",
+      "scale": 5,
+      "power": 0.5
+    }
+  },
+  {
+    "name": "coverage@5/p1",
+    "mode": "candidate",
+    "params": {
+      "variant": "coverage",
+      "scale": 5,
+      "power": 1
+    }
+  },
+  {
+    "name": "coverage@8/p0.25",
+    "mode": "candidate",
+    "params": {
+      "variant": "coverage",
+      "scale": 8,
+      "power": 0.25
+    }
+  },
+  {
+    "name": "coverage@8/p0.5",
+    "mode": "candidate",
+    "params": {
+      "variant": "coverage",
+      "scale": 8,
+      "power": 0.5
+    }
+  },
+  {
+    "name": "coverage@8/p1",
+    "mode": "candidate",
+    "params": {
+      "variant": "coverage",
+      "scale": 8,
+      "power": 1
+    }
+  }
+]

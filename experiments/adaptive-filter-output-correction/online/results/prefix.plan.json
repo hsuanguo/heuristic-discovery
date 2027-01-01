@@ -1,0 +1,24 @@
+{
+  "id": "prefix",
+  "files": [
+    "arena.py",
+    "arena.mjs",
+    "radius_dev.py",
+    "guard.mjs",
+    "guard.py",
+    "integer.py",
+    "direction.py",
+    "tube.py",
+    "closed.py"
+  ],
+  "command": "python -B -X utf8 arena.py",
+  "groups": 48,
+  "hypothesis": "Accumulating signed prediction differences against one fixed uncertainty vector can safely outperform clipping each sample to its own confidence interval.",
+  "mechanism": "NLMS .35 or frozen DCS controller with own unmodified state. Correct only the reported output with a cumulative cone and compare against pointwise projection, an unguarded center and a hostile proposal.",
+  "prediction": "On ordinary noisy NLMS a mean >1 dB advantage over clipping and corrections inside a pointwise interval. In-model group overshoot <=.07. A large undeclared change can violate dominance.",
+  "falsifier": "No signed advantage, no in-range moves, or high in-model violations.",
+  "adoption": "Adopt for confirmatory test if at least 1 dB over pointwise clipping with nonzero extra interventions, observed failures <=.07 and valid proof. Negative control is kept separate.",
+  "seed": "audit-dev-jan-47",
+  "units": "groups 0..47",
+  "split": "development only"
+}

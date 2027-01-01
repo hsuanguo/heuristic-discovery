@@ -1,0 +1,83 @@
+[
+  {
+    "name": "subset@3/p0.25",
+    "mode": "candidate",
+    "params": {
+      "variant": "subset",
+      "scale": 3,
+      "power": 0.25
+    }
+  },
+  {
+    "name": "subset@3/p0.5",
+    "mode": "candidate",
+    "params": {
+      "variant": "subset",
+      "scale": 3,
+      "power": 0.5
+    }
+  },
+  {
+    "name": "subset@3/p1",
+    "mode": "candidate",
+    "params": {
+      "variant": "subset",
+      "scale": 3,
+      "power": 1
+    }
+  },
+  {
+    "name": "subset@5/p0.25",
+    "mode": "candidate",
+    "params": {
+      "variant": "subset",
+      "scale": 5,
+      "power": 0.25
+    }
+  },
+  {
+    "name": "subset@5/p0.5",
+    "mode": "candidate",
+    "params": {
+      "variant": "subset",
+      "scale": 5,
+      "power": 0.5
+    }
+  },
+  {
+    "name": "subset@5/p1",
+    "mode": "candidate",
+    "params": {
+      "variant": "subset",
+      "scale": 5,
+      "power": 1
+    }
+  },
+  {
+    "name": "subset@8/p0.25",
+    "mode": "candidate",
+    "params": {
+      "variant": "subset",
+      "scale": 8,
+      "power": 0.25
+    }
+  },
+  {
+    "name": "subset@8/p0.5",
+    "mode": "candidate",
+    "params": {
+      "variant": "subset",
+      "scale": 8,
+      "power": 0.5
+    }
+  },
+  {
+    "name": "subset@8/p1",
+    "mode": "candidate",
+    "params": {
+      "variant": "subset",
+      "scale": 8,
+      "power": 1
+    }
+  }
+]

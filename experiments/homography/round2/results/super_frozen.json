@@ -1,0 +1,9 @@
+{
+  "thresholds": [
+    3,
+    5
+  ],
+  "dev_best": 5,
+  "source": "official example + old dev tuning",
+  "cap": 20000
+}

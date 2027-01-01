@@ -1,0 +1,21 @@
+{
+  "id": "exchange",
+  "files": [
+    "variation.py",
+    "variation_dev.py",
+    "switches.py",
+    "delay.py",
+    "probe.py",
+    "bench.mjs"
+  ],
+  "command": "python -B -X utf8 variation_dev.py",
+  "groups": 32,
+  "hypothesis": "An exchange of whole step functions can unlock the TV certificate that a fixed set of local directions missed.",
+  "mechanism": "Fully-corrective conditional gradient inside a fixed TV=2 budget. Recompute a dual residual and a legal output correction after each iteration.",
+  "prediction": "Power >=.65 by 128 exchanges, certified distance upper minus lower <=.03, all inequalities throughout.",
+  "falsifier": "Missed power, wide gap, or any arithmetic fail.",
+  "adoption": "Keep as delayed output method if the valid lower bound reaches .50. Use the smallest iteration count clearing both .7 power and .02 gap for further verification, otherwise 128.",
+  "seed": "audit-dev-jan-47",
+  "units": "groups 0..31",
+  "split": "development only"
+}

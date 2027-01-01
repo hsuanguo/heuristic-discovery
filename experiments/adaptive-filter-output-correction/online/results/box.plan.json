@@ -1,0 +1,28 @@
+{
+  "id": "box",
+  "files": [
+    "arena.py",
+    "arena.mjs",
+    "radius_dev.py",
+    "guard.mjs",
+    "guard.py",
+    "integer.py",
+    "direction.py",
+    "tube.py",
+    "closed.py",
+    "box_dev.py",
+    "prefix.py",
+    "competition.mjs",
+    "prefix.mjs"
+  ],
+  "command": "python -B -X utf8 box_dev.py",
+  "groups": 48,
+  "hypothesis": "A streaming bounding box over old prefix sums pays for change at its actual origin instead of paying twice from startup.",
+  "mechanism": "Compare the radial bound and the coordinatewise enclosure on identical histories, test the derived streaming mismatch bound, keep the invalid jump separate.",
+  "prediction": "More than .5 dB added under declared variation and at least .05 more moves; identical V=0 and group undercoverage <=.07.",
+  "falsifier": "Any missing gain or equality failure or violation above .07.",
+  "adoption": "Prefer the bounding box if V=0 unchanged, declared variation gain positive, all analytic and undercoverage checks pass.",
+  "seed": "audit-dev-jan-47",
+  "units": "groups 0..47",
+  "split": "development only"
+}

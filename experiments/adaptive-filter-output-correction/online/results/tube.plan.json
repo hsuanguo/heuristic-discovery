@@ -1,0 +1,19 @@
+{
+  "id": "tube",
+  "files": [
+    "tube.py",
+    "direction.py",
+    "two_dev.py"
+  ],
+  "command": "python -B -X utf8 two_dev.py",
+  "groups": 32,
+  "hypothesis": "Using the fitted residual to bound the covariance of the unknown noise closes a two-sided confidence radius.",
+  "mechanism": "Spherical projection plus an observed cross term, a Fourier gain and a scalar positive root. Compare trace-free norm radius, triangle and mixed control.",
+  "prediction": "At 16384 rows a fitted candidate can be certified within .05 in >=.8 of cases and none of the finite bounds systematically overshoot.",
+  "falsifier": "Safe below .8 or mean violation >.07.",
+  "adoption": "Keep the static FIR extension if both conditions hold. No use on a changing segment.",
+  "seed": "seed sequence [group,13971,regime]",
+  "units": "groups 0..31",
+  "split": "development only",
+  "parts": 1
+}

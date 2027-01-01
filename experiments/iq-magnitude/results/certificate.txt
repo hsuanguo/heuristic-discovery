@@ -1,0 +1,14 @@
+Upper certificate OK. Peak at (98,83), squared length 16493
+Lower certificate OK. 153 lines hit >=2 witnesses, max weight 6, 4*6 < 25. Max hits 10/11.
+Search candidates in the ordered positive max family:
+((128, 8), (124, 33), (114, 59), (98, 83))
+((128, 7), (124, 33), (114, 59), (98, 83))
+((128, 9), (124, 33), (114, 59), (98, 83))
+((128, 10), (124, 33), (114, 59), (98, 83))
+((128, 10), (123, 36), (114, 59), (98, 83))
+Rounded real optimum: ((128, 13), (123, 37), (113, 60), (99, 81))
+Book                    0.522497543692%
+Round                   0.563108895642%
+Optimal Q7              0.332090182117%
+Real-valued reference   0.241344736827%
+Relative reduction vs book: 36.44177162%

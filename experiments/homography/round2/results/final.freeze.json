@@ -1,0 +1,80 @@
+{
+  "files": [
+    {
+      "path": "lab/benchmark.py",
+      "sha256": "d6d2cb13a8006aa76bd4a8e167a6c9da5b1f8bbea2e3403c1e403e4429715ee4",
+      "size": 4447
+    },
+    {
+      "path": "lab/candidate.py",
+      "sha256": "d240eb6f01e3d89ac26711199be89238b034a8ed6131ccbc9f6e320d46e90c75",
+      "size": 15274
+    },
+    {
+      "path": "lab/extended.py",
+      "sha256": "2bba6dfa1025164dc2f17c3cbee6fd38761992a1a2d10f545d4809c3d74c1545",
+      "size": 772
+    },
+    {
+      "path": "round2/CONTRACT.md",
+      "sha256": "9a2b91be35faeb75ae3d5530e32357ed05b9ba7a34ff9506e86f788d30e52024",
+      "size": 3432
+    },
+    {
+      "path": "round2/adaptive.py",
+      "sha256": "bba8853c894443dad1f11db1335d35dd1f306415f9983d5ea7b1d1d9611d317c",
+      "size": 6129
+    },
+    {
+      "path": "round2/dataset.sha256",
+      "sha256": "c7de6117d5cc071c3a6582889d3f80f5baaf333361651ea5fe976ead9981414c",
+      "size": 104
+    },
+    {
+      "path": "round2/eiv.py",
+      "sha256": "f7eab9a672dde03194a0619aa66d1bca546c5eb82513f95a5993019e0c72bd67",
+      "size": 2525
+    },
+    {
+      "path": "round2/evaluate.py",
+      "sha256": "b13d8131e7c8904a7e56cd5f200875c00ab84f3b547a3bfe4494d28a6a1c3946",
+      "size": 4175
+    },
+    {
+      "path": "round2/prepare_hpatches.py",
+      "sha256": "b81b3b7e37d5b0ccdc0b1f060e07bc571c4c85f40c8c8acced4bc12176f72716",
+      "size": 3524
+    },
+    {
+      "path": "round2/results/final_configs.json",
+      "sha256": "d5a21f04caf2361f02fbae5bd55b776191340b095d0451cd8caa2389a23e94b3",
+      "size": 1018
+    },
+    {
+      "path": "round2/results/match_hashes.json",
+      "sha256": "ad9b38165415b6e1690f1c65bb382b537e9e3d5a0c5633985030fdebea395b1b",
+      "size": 72117
+    },
+    {
+      "path": "round2/results/match_manifest.json",
+      "sha256": "8f0d0229c276f55941d0cba4cc1a2e92d774b8cd207e52752d2b4b1b1c02a6b3",
+      "size": 38734
+    },
+    {
+      "path": "round2/results/super_frozen.json",
+      "sha256": "5020763e075e1ccc59b41882f78c323e3e31cbdcdd12a1b5da19f04d81f6b165",
+      "size": 120
+    },
+    {
+      "path": "round2/super_run.py",
+      "sha256": "3debef8fa2b12f8933e37b2baa6cf36da748bdacbd54fed4b0df0971d447f96b",
+      "size": 4293
+    },
+    {
+      "path": "round2/verify_matches.py",
+      "sha256": "5f1fca10c1f743e25b99d11e4348cd85443cd6e43893381c639c2e31af768ec4",
+      "size": 436
+    }
+  ],
+  "schema": 1
+}

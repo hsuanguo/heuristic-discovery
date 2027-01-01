@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+*.npz binary
+results/*.json linguist-generated=true
+# Preserve the exact Windows manifests and seed record from the original run.
+results/original/*.json -text !eol whitespace=cr-at-eol

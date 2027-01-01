@@ -1,0 +1,9 @@
+Completed 64 of 512
+Completed 128 of 512
+Completed 192 of 512
+Completed 256 of 512
+Completed 320 of 512
+Completed 384 of 512
+Completed 448 of 512
+Completed 512 of 512
+{"general": 0.10546875, "general_lo": 0.0817381468957351, "general_diff_lo": 0.080078125, "general_bad": 0.0, "tv": 0.90234375, "tv_lo": 0.8735560090639636, "tv_diff_lo": 0.853515625, "tv_bad": 0.0, "one": 1.0, "k4": 0.982421875, "action_db": 1.867789919271289}

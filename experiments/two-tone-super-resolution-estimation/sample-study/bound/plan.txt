@@ -1,0 +1,4 @@
+Fixed-grid one-sided lower bounds. Two independent samples.
+N=37 250000 seed 819271375, threshold 0.01050, lambda 1.2
+N=38 1600000 seed 819271386, threshold 0.01002, lambda 0.30
+Both use alpha=0.0005, log test cutoff log(2000).

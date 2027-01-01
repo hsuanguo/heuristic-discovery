@@ -1,0 +1,8 @@
+{
+  "eligible": 8641,
+  "tested": 14641,
+  "worst": 1464,
+  "qam_correct": 4407,
+  "code": "from numpy import*\ndef f(x):\n m=mean;r=abs(x);r/=sqrt(m(r*r))\n h=lambda k:abs(fft.fft(exp(k*angle(x))*r*r,512)).max()/len(x)\n return 0 if h(2j)>.5 else 1+(h(4j)<.29)if std(r*r)>2.7*std(r)-.256 else 3 if m(sinc(3.5*r))<-.0185 else 5-(m(sinc(6.9*r))<0)\n",
+  "seconds": 5.657
+}

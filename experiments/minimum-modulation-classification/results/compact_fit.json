@@ -1,0 +1,77 @@
+{
+  "lag": {
+    "fit_hits": 11001,
+    "code": "from numpy import*\ndef f(x):\n m=mean;r=abs(x);r/=m(r);v=exp(2j*diff(angle(x)))\n return 0 if abs(m(v))>.3 else 1+(abs(m(v*v))<.24)if m(cos(4.1*r))<-.2 else 3 if m(sinc(3.3*r))<-.015 else 5-(m(sinc(6.4*r))<-.004)\n",
+    "tests": 621
+  },
+  "tiny": {
+    "trials": [
+      {
+        "fit_hits": 10036,
+        "code": "from numpy import*\ndef f(x):\n m=mean;r=abs(x);v=exp(2j*diff(angle(x)))\n return argmax([abs(m(v)),abs(m(v*v)),*m(-sin(outer([5.5,10.2,20],r/m(r))),1),.1])\n"
+      },
+      {
+        "fit_hits": 10036,
+        "code": "from numpy import*\ndef f(x):\n m=mean;r=abs(x);v=exp(2j*diff(angle(x)))\n return argmax([abs(m(v)),abs(m(v*v)),*m(-sin(outer([5.5,10.2,20],r/m(r))),1),.1])\n"
+      },
+      {
+        "fit_hits": 9912,
+        "code": "from numpy import*\ndef f(x):\n m=mean;r=abs(x);v=exp(2j*diff(angle(x)))\n return argmax([abs(m(v)),abs(m(v*v)),*m(-sin(outer([5.3,10.4,20],r/m(r))),1),.2])\n"
+      },
+      {
+        "fit_hits": 10031,
+        "code": "from numpy import*\ndef f(x):\n m=mean;r=abs(x);v=exp(2j*diff(angle(x)))\n return argmax([abs(m(v)),abs(m(v*v)),*m(-sin(outer([5.6,10.1,20],r/m(r))),1),.1])\n"
+      },
+      {
+        "fit_hits": 10503,
+        "code": "from numpy import*\ndef f(x):\n m=mean;r=abs(x);v=exp(2j*diff(angle(x)))\n return argmax([abs(m(v)),abs(m(v*v)),*m(-cos(outer([4.2,8.3,18],r/m(r))),1),.16])\n"
+      },
+      {
+        "fit_hits": 10503,
+        "code": "from numpy import*\ndef f(x):\n m=mean;r=abs(x);v=exp(2j*diff(angle(x)))\n return argmax([abs(m(v)),abs(m(v*v)),*m(-cos(outer([4.2,8.3,18],r/m(r))),1),.16])\n"
+      },
+      {
+        "fit_hits": 10503,
+        "code": "from numpy import*\ndef f(x):\n m=mean;r=abs(x);v=exp(2j*diff(angle(x)))\n return argmax([abs(m(v)),abs(m(v*v)),*m(-cos(outer([4.2,8.3,18],r/m(r))),1),.16])\n"
+      },
+      {
+        "fit_hits": 10503,
+        "code": "from numpy import*\ndef f(x):\n m=mean;r=abs(x);v=exp(2j*diff(angle(x)))\n return argmax([abs(m(v)),abs(m(v*v)),*m(-cos(outer([4.2,8.3,18],r/m(r))),1),.16])\n"
+      },
+      {
+        "fit_hits": 8266,
+        "code": "from numpy import*\ndef f(x):\n m=mean;r=abs(x);v=exp(2j*diff(angle(x)))\n return argmax([abs(m(v)),abs(m(v*v)),*m(sin(outer([3,12.7,17.5],r/m(r))),1),.11])\n"
+      },
+      {
+        "fit_hits": 9036,
+        "code": "from numpy import*\ndef f(x):\n m=mean;r=abs(x);v=exp(2j*diff(angle(x)))\n return argmax([abs(m(v)),abs(m(v*v)),*m(sin(outer([2.7,13,22],r/m(r))),1),.26])\n"
+      },
+      {
+        "fit_hits": 8266,
+        "code": "from numpy import*\ndef f(x):\n m=mean;r=abs(x);v=exp(2j*diff(angle(x)))\n return argmax([abs(m(v)),abs(m(v*v)),*m(sin(outer([3,12.7,17.5],r/m(r))),1),.11])\n"
+      },
+      {
+        "fit_hits": 8266,
+        "code": "from numpy import*\ndef f(x):\n m=mean;r=abs(x);v=exp(2j*diff(angle(x)))\n return argmax([abs(m(v)),abs(m(v*v)),*m(sin(outer([3,12.7,17.5],r/m(r))),1),.11])\n"
+      },
+      {
+        "fit_hits": 9714,
+        "code": "from numpy import*\ndef f(x):\n m=mean;r=abs(x);v=exp(2j*diff(angle(x)))\n return argmax([abs(m(v)),abs(m(v*v)),*m(cos(outer([6,12.3,21.7],r/m(r))),1),.15])\n"
+      },
+      {
+        "fit_hits": 9714,
+        "code": "from numpy import*\ndef f(x):\n m=mean;r=abs(x);v=exp(2j*diff(angle(x)))\n return argmax([abs(m(v)),abs(m(v*v)),*m(cos(outer([6,12.3,21.7],r/m(r))),1),.15])\n"
+      },
+      {
+        "fit_hits": 9714,
+        "code": "from numpy import*\ndef f(x):\n m=mean;r=abs(x);v=exp(2j*diff(angle(x)))\n return argmax([abs(m(v)),abs(m(v*v)),*m(cos(outer([6,12.3,21.7],r/m(r))),1),.15])\n"
+      },
+      {
+        "fit_hits": 9714,
+        "code": "from numpy import*\ndef f(x):\n m=mean;r=abs(x);v=exp(2j*diff(angle(x)))\n return argmax([abs(m(v)),abs(m(v*v)),*m(cos(outer([6,12.3,21.7],r/m(r))),1),.15])\n"
+      }
+    ],
+    "tests": 6328
+  },
+  "seconds": 40.48
+}

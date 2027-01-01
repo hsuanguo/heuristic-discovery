@@ -1,0 +1,19 @@
+{
+  "leaders": {
+    "pure": {
+      "fit_hits": 2605,
+      "code": "from numpy import*\ndef f(x):\n m=mean;r=abs(x);r/=m(r)\n h=lambda k,v:abs(fft.fft(exp(k*angle(x))*v,512)).max()/len(x)\n return 0 if h(2j,r*r)>.5 else 1+(h(4j,r*r)<.32)if m(cos(4*r))<-.22 else 3 if m(sinc(3.3*r))<-.015 else 5-(h(4j,sin(17*r))>.16)\n"
+    },
+    "joint": {
+      "fit_hits": 2947,
+      "code": "from numpy import*\ndef f(x):\n m=mean;r=abs(x);r/=m(r)\n h=lambda k,v:abs(fft.fft(exp(k*angle(x))*v,512)).max()/len(x)\n return 0 if h(2j,r*r)>.5 else 1+(h(4j,r*r)<.32)if m(cos(4*r))<-.22 else 3 if m(sinc(3.3*r))<-.015 else 5-(h(4j,t:=cos(18*r))-2*m(t)>.28)\n"
+    },
+    "shift": {
+      "fit_hits": 2769,
+      "code": "from numpy import*\ndef f(x):\n m=mean;r=abs(x);r/=m(r)\n h=lambda k,v:abs(fft.fft(exp(k*angle(x))*v,512)).max()/len(x)\n return 0 if h(2j,r*r)>.5 else 1+(h(4j,r*r)<.32)if m(cos(4*r))<-.22 else 3 if m(sinc(3.3*r))<-.015 else 5-(h(4j,r+cos(18.75*r))>.33)\n"
+    }
+  },
+  "tests": 24000,
+  "n": 4436,
+  "seconds": 13.808
+}

@@ -1,0 +1,19 @@
+{
+  "id": "path",
+  "files": [
+    "probe.py",
+    "bench.mjs",
+    "path.py",
+    "path_dev.py"
+  ],
+  "command": "python -B -X utf8 path_dev.py",
+  "groups": 64,
+  "hypothesis": "A sharp deterministic error-vs-changes envelope can survive the complete removal of the noise model.",
+  "mechanism": "Fit the reported predictions to a common FIR, compute the exact single-switch minimum and bound additional switches by deleting the unknown transition cells only. Include block trimming and exact small enumeration.",
+  "prediction": "Enumeration within 1e-8, >.95 hits at K=1 and the K=2 lower envelope exceeds trimming by .01 on average.",
+  "falsifier": "Any small mismatch or failure to get the single-change rate or improvement.",
+  "adoption": "Keep a deterministic profile if enumeration holds and K=1 exceeds .95. Do not label it unconditional detection for general f.",
+  "seed": "audit-dev-jan-47",
+  "units": "groups 0..63",
+  "split": "development only"
+}

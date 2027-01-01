@@ -1,0 +1,323 @@
+{
+  "rmsfix": {
+    "size": 256,
+    "fit_hits": 11220,
+    "code": "from numpy import*\ndef f(x):\n m=mean;r=abs(x);r/=sqrt(m(r*r))\n h=lambda k:abs(fft.fft(exp(k*angle(x))*r*r,512)).max()/len(x)\n return 0 if h(2j)>.5 else 1+(h(4j)<.29)if std(r*r)-2.7*std(r)>-.256 else 3 if m(sinc(3.5*r))<-.015 else 5-(m(sinc(6.8*r))<-.0045)\n",
+    "tests": 140120,
+    "pairs": [
+      [
+        "3 if m(sinc(4*r))<0 else 5-(m(sinc(7*r))<0)",
+        4334
+      ],
+      [
+        "3 if m(sinc(3.9*r))<0 else 5-(m(sinc(7*r))<0)",
+        4374
+      ],
+      [
+        "3 if m(sinc(4*r))<-.01 else 5-(m(sinc(7*r))<0)",
+        4396
+      ],
+      [
+        "3 if m(sinc(4*r))<-.007 else 5-(m(sinc(7*r))<0)",
+        4450
+      ],
+      [
+        "3 if m(sinc(3.7*r))<-.01 else 5-(m(sinc(7*r))<0)",
+        4537
+      ],
+      [
+        "3 if m(sinc(3.5*r))<-.015 else 5-(m(sinc(7*r))<0)",
+        4542
+      ],
+      [
+        "3 if m(sinc(3.55*r))<-.015 else 5-(m(sinc(7*r))<0)",
+        4543
+      ],
+      [
+        "3 if m(sinc(3.7*r))<-.01 else 5-(m(sinc(7*r))<-.003)",
+        4614
+      ],
+      [
+        "3 if m(sinc(3.7*r))<-.01 else 5-(m(sinc(7*r))<-.0035)",
+        4630
+      ],
+      [
+        "3 if m(sinc(3.5*r))<-.015 else 5-(m(sinc(7*r))<-.0035)",
+        4637
+      ],
+      [
+        "3 if m(sinc(3.55*r))<-.015 else 5-(m(sinc(7*r))<-.0035)",
+        4638
+      ],
+      [
+        "3 if m(sinc(3.5*r))<-.015 else 5-(m(sinc(6.8*r))<-.0045)",
+        4641
+      ],
+      [
+        "3 if m(sinc(3.55*r))<-.015 else 5-(m(sinc(6.8*r))<-.0045)",
+        4642
+      ],
+      [
+        "3 if m(sinc(3.5*r))<-.015 else 5-(m(sin(21*r)/(r+.1))<-.08)",
+        4646
+      ],
+      [
+        "3 if m(sinc(3.7*r))<-.01 else 5-(m(sin(21.4*r)/(r+.1))<-.08)",
+        4647
+      ],
+      [
+        "3 if m(sinc(3.5*r))<-.015 else 5-(m(sin(21.4*r)/(r+.1))<-.08)",
+        4655
+      ],
+      [
+        "3 if m(sinc(3.55*r))<-.015 else 5-(m(sin(21.4*r)/(r+.1))<-.08)",
+        4656
+      ],
+      [
+        "3 if m(sin(11*r)/(r+.1))<-.14 else 5-(m(sin(21.4*r)/(r+.1))<-.08)",
+        4657
+      ],
+      [
+        "3 if m(sin(11.2*r)/(r+.1))<-.14 else 5-(m(sin(21.4*r)/(r+.1))<-.08)",
+        4661
+      ]
+    ]
+  },
+  "rmsn": {
+    "size": 256,
+    "fit_hits": 11215,
+    "code": "from numpy import*\ndef f(x):\n m=mean;r=abs(x);r/=sqrt(m(r*r))\n h=lambda k:abs(fft.fft(exp(k*angle(x))*r*r,512)).max()/len(x)**.5\n return 0 if h(2j)>6 else 1+(h(4j)<3.5)if std(r*r)-2.7*std(r)>-.256 else 3 if m(sinc(3.7*r))<-.01 else 5-(m(sinc(7*r))<-.0035)\n",
+    "tests": 140120,
+    "pairs": [
+      [
+        "3 if m(sinc(4*r))<0 else 5-(m(sinc(7*r))<0)",
+        4334
+      ],
+      [
+        "3 if m(sinc(3.9*r))<0 else 5-(m(sinc(7*r))<0)",
+        4374
+      ],
+      [
+        "3 if m(sinc(4*r))<-.01 else 5-(m(sinc(7*r))<0)",
+        4396
+      ],
+      [
+        "3 if m(sinc(4*r))<-.007 else 5-(m(sinc(7*r))<0)",
+        4450
+      ],
+      [
+        "3 if m(sinc(3.7*r))<-.01 else 5-(m(sinc(7*r))<0)",
+        4537
+      ],
+      [
+        "3 if m(sinc(3.5*r))<-.015 else 5-(m(sinc(7*r))<0)",
+        4542
+      ],
+      [
+        "3 if m(sinc(3.55*r))<-.015 else 5-(m(sinc(7*r))<0)",
+        4543
+      ],
+      [
+        "3 if m(sinc(3.7*r))<-.01 else 5-(m(sinc(7*r))<-.003)",
+        4614
+      ],
+      [
+        "3 if m(sinc(3.7*r))<-.01 else 5-(m(sinc(7*r))<-.0035)",
+        4630
+      ],
+      [
+        "3 if m(sinc(3.5*r))<-.015 else 5-(m(sinc(7*r))<-.0035)",
+        4637
+      ],
+      [
+        "3 if m(sinc(3.55*r))<-.015 else 5-(m(sinc(7*r))<-.0035)",
+        4638
+      ],
+      [
+        "3 if m(sinc(3.5*r))<-.015 else 5-(m(sinc(6.8*r))<-.0045)",
+        4641
+      ],
+      [
+        "3 if m(sinc(3.55*r))<-.015 else 5-(m(sinc(6.8*r))<-.0045)",
+        4642
+      ],
+      [
+        "3 if m(sinc(3.5*r))<-.015 else 5-(m(sin(21*r)/(r+.1))<-.08)",
+        4646
+      ],
+      [
+        "3 if m(sinc(3.7*r))<-.01 else 5-(m(sin(21.4*r)/(r+.1))<-.08)",
+        4647
+      ],
+      [
+        "3 if m(sinc(3.5*r))<-.015 else 5-(m(sin(21.4*r)/(r+.1))<-.08)",
+        4655
+      ],
+      [
+        "3 if m(sinc(3.55*r))<-.015 else 5-(m(sin(21.4*r)/(r+.1))<-.08)",
+        4656
+      ],
+      [
+        "3 if m(sin(11*r)/(r+.1))<-.14 else 5-(m(sin(21.4*r)/(r+.1))<-.08)",
+        4657
+      ],
+      [
+        "3 if m(sin(11.2*r)/(r+.1))<-.14 else 5-(m(sin(21.4*r)/(r+.1))<-.08)",
+        4661
+      ]
+    ]
+  },
+  "avgfix": {
+    "size": 255,
+    "fit_hits": 11219,
+    "code": "from numpy import*\ndef f(x):\n m=mean;r=abs(x);r/=m(r)\n h=lambda k:abs(fft.fft(exp(k*angle(x))*r*r,512)).max()/len(x)\n return 0 if h(2j)>.5 else 1+(h(4j)<.32)if std(r**1.5)-1.8*std(r)>-.11 else 3 if m(sinc(3.3*r))<-.015 else 5-(m(sin(19.8*r)/(r+.1))<-.08)\n",
+    "tests": 128858,
+    "pairs": [
+      [
+        "3 if m(sinc(3*r))<0 else 5-(m(sinc(6*r))<0)",
+        3988
+      ],
+      [
+        "3 if m(sinc(3.6*r))<0 else 5-(m(sinc(6*r))<0)",
+        4293
+      ],
+      [
+        "3 if m(sinc(3*r))<-.01 else 5-(m(sinc(6*r))<0)",
+        4353
+      ],
+      [
+        "3 if m(sinc(3*r))<-.015 else 5-(m(sinc(6*r))<0)",
+        4381
+      ],
+      [
+        "3 if m(sinc(3.4*r))<-.01 else 5-(m(sinc(6*r))<0)",
+        4450
+      ],
+      [
+        "3 if m(sinc(3.3*r))<-.015 else 5-(m(sinc(6*r))<0)",
+        4452
+      ],
+      [
+        "3 if m(sinc(3.4*r))<-.01 else 5-(m(sinc(6.5*r))<0)",
+        4523
+      ],
+      [
+        "3 if m(sinc(3.3*r))<-.015 else 5-(m(sinc(6.5*r))<0)",
+        4527
+      ],
+      [
+        "3 if m(sinc(3*r))<-.015 else 5-(m(sinc(6.4*r))<-.004)",
+        4562
+      ],
+      [
+        "3 if m(sinc(3.4*r))<-.01 else 5-(m(sinc(6.4*r))<-.004)",
+        4624
+      ],
+      [
+        "3 if m(sinc(3.3*r))<-.015 else 5-(m(sinc(6.4*r))<-.004)",
+        4638
+      ],
+      [
+        "3 if m(sinc(3.3*r))<-.015 else 5-(m(sinc(6.4*r))<-.0035)",
+        4641
+      ],
+      [
+        "3 if m(sinc(3.3*r))<-.015 else 5-(m(sinc(6.45*r))<-.0035)",
+        4644
+      ],
+      [
+        "3 if m(sinc(3.3*r))<-.015 else 5-(m(sin(19.8*r)/(r+.1))<-.08)",
+        4650
+      ],
+      [
+        "3 if m(sin(10.7*r)/(r+.1))<-.135 else 5-(m(sinc(6.45*r))<-.0035)",
+        4651
+      ],
+      [
+        "3 if m(sin(10.7*r)/(r+.1))<-.13 else 5-(m(sin(19.8*r)/(r+.1))<-.08)",
+        4655
+      ],
+      [
+        "3 if m(sin(10.7*r)/(r+.1))<-.135 else 5-(m(sin(19.8*r)/(r+.1))<-.08)",
+        4658
+      ]
+    ]
+  },
+  "avgn": {
+    "size": 255,
+    "fit_hits": 11219,
+    "code": "from numpy import*\ndef f(x):\n m=mean;r=abs(x);r/=m(r)\n h=lambda k:abs(fft.fft(exp(k*angle(x))*r*r,512)).max()/len(x)**.5\n return 0 if h(2j)>6.5 else 1+(h(4j)<4)if m(cos(4*r))<-.222 else 3 if m(sin(10.7*r)/(r+.1))<-.135 else 5-(m(sin(19.8*r)/(r+.1))<-.08)\n",
+    "tests": 128858,
+    "pairs": [
+      [
+        "3 if m(sinc(3*r))<0 else 5-(m(sinc(6*r))<0)",
+        3988
+      ],
+      [
+        "3 if m(sinc(3.6*r))<0 else 5-(m(sinc(6*r))<0)",
+        4293
+      ],
+      [
+        "3 if m(sinc(3*r))<-.01 else 5-(m(sinc(6*r))<0)",
+        4353
+      ],
+      [
+        "3 if m(sinc(3*r))<-.015 else 5-(m(sinc(6*r))<0)",
+        4381
+      ],
+      [
+        "3 if m(sinc(3.4*r))<-.01 else 5-(m(sinc(6*r))<0)",
+        4450
+      ],
+      [
+        "3 if m(sinc(3.3*r))<-.015 else 5-(m(sinc(6*r))<0)",
+        4452
+      ],
+      [
+        "3 if m(sinc(3.4*r))<-.01 else 5-(m(sinc(6.5*r))<0)",
+        4523
+      ],
+      [
+        "3 if m(sinc(3.3*r))<-.015 else 5-(m(sinc(6.5*r))<0)",
+        4527
+      ],
+      [
+        "3 if m(sinc(3*r))<-.015 else 5-(m(sinc(6.4*r))<-.004)",
+        4562
+      ],
+      [
+        "3 if m(sinc(3.4*r))<-.01 else 5-(m(sinc(6.4*r))<-.004)",
+        4624
+      ],
+      [
+        "3 if m(sinc(3.3*r))<-.015 else 5-(m(sinc(6.4*r))<-.004)",
+        4638
+      ],
+      [
+        "3 if m(sinc(3.3*r))<-.015 else 5-(m(sinc(6.4*r))<-.0035)",
+        4641
+      ],
+      [
+        "3 if m(sinc(3.3*r))<-.015 else 5-(m(sinc(6.45*r))<-.0035)",
+        4644
+      ],
+      [
+        "3 if m(sinc(3.3*r))<-.015 else 5-(m(sin(19.8*r)/(r+.1))<-.08)",
+        4650
+      ],
+      [
+        "3 if m(sin(10.7*r)/(r+.1))<-.135 else 5-(m(sinc(6.45*r))<-.0035)",
+        4651
+      ],
+      [
+        "3 if m(sin(10.7*r)/(r+.1))<-.13 else 5-(m(sin(19.8*r)/(r+.1))<-.08)",
+        4655
+      ],
+      [
+        "3 if m(sin(10.7*r)/(r+.1))<-.135 else 5-(m(sin(19.8*r)/(r+.1))<-.08)",
+        4658
+      ]
+    ]
+  },
+  "seconds": 68.777
+}

@@ -1,0 +1,7 @@
+python src/baselines.py
+moment 234 bytes, fit_qam_hits 3200
+rings 262 bytes, fit_qam_hits 3985
+radial 255 bytes, fit_qam_hits 4549
+evaluate.load raised ValueError: src/rings.py: 262 bytes
+Dev scoring did not start. Reconstruct the first source by replacing
+"else 1+(h(4)<={l(-v)})" with "else 1 if h(4)>{l(-v)} else 2" in baselines.py.

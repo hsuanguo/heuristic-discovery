@@ -1,0 +1,22 @@
+{
+  "moment": {
+    "fit_qam_hits": 3200,
+    "size": 227,
+    "trees": 780,
+    "code": "from numpy import*\ndef f(x):\n x=x/sqrt(mean(abs(x)**2));r=abs(x)\n h=lambda k:abs(fft.fft(x**k,512)).max()/len(x)\n if std(r)<.266:return 0 if h(2)>.37 else 1+(h(4)<=.47)\n m=mean(r**4)\n return 3 if m<1.36 else 4 if m<1.39 else 5\n"
+  },
+  "rings": {
+    "fit_qam_hits": 3985,
+    "size": 255,
+    "trees": 3721,
+    "code": "from numpy import*\ndef f(x):\n x=x/sqrt(mean(abs(x)**2));r=abs(x)\n h=lambda k:abs(fft.fft(x**k,512)).max()/len(x)\n if std(r)<.266:return 0 if h(2)>.37 else 1+(h(4)<=.47)\n return 3 if -mean(abs(r-.45)<.09)<-.125 else 4 if -mean(abs(r-.22)<.07)<-.045 else 5\n"
+  },
+  "radial": {
+    "fit_qam_hits": 4549,
+    "size": 248,
+    "trees": 961,
+    "code": "from numpy import*\ndef f(x):\n x=x/sqrt(mean(abs(x)**2));r=abs(x)\n h=lambda k:abs(fft.fft(x**k,512)).max()/len(x)\n if std(r)<.266:return 0 if h(2)>.37 else 1+(h(4)<=.47)\n return 3 if mean(cos(10*r-.8))<-.13 else 4 if mean(cos(20*r-.65))<-.07 else 5\n"
+  },
+  "primary": "radial",
+  "seconds": 3.676
+}

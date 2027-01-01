@@ -1,0 +1,15 @@
+{
+  "files": [
+    {
+      "path": "results/super_adapter_repair.md",
+      "sha256": "8afa9d45bc2b2952adc41df29c6659f26a8881a0d5b4f398fdbf3340fc401ec7",
+      "size": 524
+    },
+    {
+      "path": "super_run_fixed.py",
+      "sha256": "4b6b1fba2b3219eeccb630d000afd07713e17e79580bdb7f6a44e13dfdba7e73",
+      "size": 4212
+    }
+  ],
+  "schema": 1
+}

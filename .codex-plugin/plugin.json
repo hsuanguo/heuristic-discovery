@@ -1,0 +1,31 @@
+{
+  "name": "heuristic-discovery",
+  "version": "0.7.0",
+  "description": "Design algorithms under constraints, establish feasibility bounds, and compare methods through reproducible experiments.",
+  "author": {
+    "name": "Heuristic Discovery contributors",
+    "url": "https://github.com/hsuanguo/heuristic-discovery"
+  },
+  "homepage": "https://github.com/hsuanguo/heuristic-discovery",
+  "repository": "https://github.com/hsuanguo/heuristic-discovery",
+  "license": "MIT",
+  "keywords": [
+    "algorithm-discovery",
+    "research",
+    "heuristic-search",
+    "reproducibility",
+    "agent-skills"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Heuristic Discovery",
+    "shortDescription": "Design algorithms, prove bounds and test tradeoffs.",
+    "longDescription": "Explore algorithms under explicit constraints. Test feasibility with proofs and counterexamples, evaluate competing methods, and report each finding with its assumptions, evidence and limitations.",
+    "developerName": "Heuristic Discovery contributors",
+    "category": "Education & Research",
+    "websiteURL": "https://github.com/hsuanguo/heuristic-discovery",
+    "defaultPrompt": [
+      "Use Heuristic Discovery to design an algorithm, check its limits and compare it with the strongest relevant alternatives in a PDF and Markdown report."
+    ]
+  }
+}

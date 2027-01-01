@@ -1,0 +1,55 @@
+[
+  {
+    "name": "DEGENSAC@5",
+    "mode": "DEGENSAC",
+    "t": 5
+  },
+  {
+    "name": "PoseLib@12",
+    "mode": "PoseLib",
+    "t": 12
+  },
+  {
+    "name": "PoseLib-PROSAC@8",
+    "mode": "PoseLib-PROSAC",
+    "t": 8
+  },
+  {
+    "name": "RANSAC@3",
+    "mode": "RANSAC",
+    "t": 3
+  },
+  {
+    "name": "USAC_ACCURATE@12",
+    "mode": "USAC_ACCURATE",
+    "t": 12
+  },
+  {
+    "name": "USAC_DEFAULT@5",
+    "mode": "USAC_DEFAULT",
+    "t": 5
+  },
+  {
+    "name": "USAC_FAST@5",
+    "mode": "USAC_FAST",
+    "t": 5
+  },
+  {
+    "name": "USAC_MAGSAC@5",
+    "mode": "USAC_MAGSAC",
+    "t": 5
+  },
+  {
+    "name": "USAC_PROSAC@8",
+    "mode": "USAC_PROSAC",
+    "t": 8
+  },
+  {
+    "name": "graph-only@10",
+    "mode": "candidate",
+    "params": {
+      "variant": "graph-only",
+      "scale": 10
+    }
+  }
+]

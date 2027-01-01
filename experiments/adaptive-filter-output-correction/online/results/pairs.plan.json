@@ -1,0 +1,20 @@
+{
+  "id": "pairs",
+  "files": [
+    "probe.py",
+    "context.mjs",
+    "direction.py",
+    "stack.py",
+    "pair_try.py"
+  ],
+  "command": "python -B -X utf8 pair_try.py",
+  "groups": 64,
+  "hypothesis": "Retaining all causal lags and stacking opposite signed blocks can recover evidence under the original arbitrary-output conditions.",
+  "mechanism": "Transpose the full filter with zero-extended noise, use exact spherical rank bounds and a spectral projection. Two privileged starts for diagnosis, with grid-level multiplicity.",
+  "prediction": "A paired variant certifies at least one third and gains .015 mean RMS over the corresponding unpaired diagnostic.",
+  "falsifier": "No such paired setting.",
+  "adoption": "Explore a real scan if an assumed setting reaches .30. The diagnostics use alignment and must not be deployed or described as validation.",
+  "seed": "audit-dev-jan-47",
+  "units": "groups 0..63",
+  "split": "development only"
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "name": "pose-nestedTrue-balance0",
+    "mode": "adaptive",
+    "params": {
+      "mode": "pose",
+      "nested": true,
+      "balance": 0
+    }
+  },
+  {
+    "name": "pose-nestedTrue-balance0.5",
+    "mode": "adaptive",
+    "params": {
+      "mode": "pose",
+      "nested": true,
+      "balance": 0.5
+    }
+  },
+  {
+    "name": "pose-nestedFalse-balance0",
+    "mode": "adaptive",
+    "params": {
+      "mode": "pose",
+      "nested": false,
+      "balance": 0
+    }
+  },
+  {
+    "name": "pose-nestedFalse-balance0.5",
+    "mode": "adaptive",
+    "params": {
+      "mode": "pose",
+      "nested": false,
+      "balance": 0.5
+    }
+  },
+  {
+    "name": "hybrid-nestedTrue-balance0",
+    "mode": "adaptive",
+    "params": {
+      "mode": "hybrid",
+      "nested": true,
+      "balance": 0
+    }
+  },
+  {
+    "name": "hybrid-nestedTrue-balance0.5",
+    "mode": "adaptive",
+    "params": {
+      "mode": "hybrid",
+      "nested": true,
+      "balance": 0.5
+    }
+  },
+  {
+    "name": "hybrid-nestedFalse-balance0",
+    "mode": "adaptive",
+    "params": {
+      "mode": "hybrid",
+      "nested": false,
+      "balance": 0
+    }
+  },
+  {
+    "name": "hybrid-nestedFalse-balance0.5",
+    "mode": "adaptive",
+    "params": {
+      "mode": "hybrid",
+      "nested": false,
+      "balance": 0.5
+    }
+  },
+  {
+    "name": "fast-nestedTrue-balance0",
+    "mode": "adaptive",
+    "params": {
+      "mode": "fast",
+      "nested": true,
+      "balance": 0
+    }
+  },
+  {
+    "name": "fast-nestedTrue-balance0.5",
+    "mode": "adaptive",
+    "params": {
+      "mode": "fast",
+      "nested": true,
+      "balance": 0.5
+    }
+  },
+  {
+    "name": "fast-nestedFalse-balance0",
+    "mode": "adaptive",
+    "params": {
+      "mode": "fast",
+      "nested": false,
+      "balance": 0
+    }
+  },
+  {
+    "name": "fast-nestedFalse-balance0.5",
+    "mode": "adaptive",
+    "params": {
+      "mode": "fast",
+      "nested": false,
+      "balance": 0.5
+    }
+  }
+]

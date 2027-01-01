@@ -1,0 +1,9 @@
+{
+  "n": 512,
+  "lower": 5.11659707005593,
+  "upper": 7.032511948043124,
+  "mean_advantage_at_least": 9.540921257227547,
+  "smallest_advantage_at_least": 7.22425495690254,
+  "origin": "1fb590e373dc9673d1eb42115bab6141e502f53f365918dc1f709924bf46a319",
+  "scope": "After-the-fact norm envelopes, not confidence intervals or a newly measured candidate."
+}

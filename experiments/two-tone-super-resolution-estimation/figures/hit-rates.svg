@@ -1,0 +1,120 @@
+<svg width="1080" height="588" viewBox="0 0 1080 588" xmlns="http://www.w3.org/2000/svg">
+<title>Two-tone hit rates on the 320,000-record evaluation</title>
+<desc>The proposed rule clears the point targets on B and C. Only B clears the simultaneous lower limit. Eight rules are shown with separate scales.</desc>
+<rect width="1080" height="588" fill="white"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="24" y="39" font-size="26" fill="#102d42" font-weight="700" text-anchor="start">How often did both tones land within half their separation?</text>
+<text x="24" y="70" font-size="17" fill="#4b6272" font-weight="400" text-anchor="start">Hit rate (%)   /   Higher is better   /   Each column has its own scale</text>
+<rect x="12" y="481" width="1056" height="45" fill="#e2f4f1"/>
+<path d="M20 157 H1060" stroke="#cedadc"/>
+<path d="M20 295 H1060" stroke="#cedadc"/>
+<path d="M20 387 H1060" stroke="#cedadc"/>
+<path d="M20 479 H1060" stroke="#cedadc"/>
+<text x="24" y="143" font-size="16" fill="#4b6272" font-weight="400" text-anchor="start">Method</text>
+<text x="148" y="143" font-size="16" fill="#4b6272" font-weight="400" text-anchor="start">Role</text>
+<text x="24" y="187" font-size="18" fill="#102d42" font-weight="400" text-anchor="start">UE</text>
+<text x="148" y="187" font-size="15" fill="#4b6272" font-weight="400" text-anchor="start">Classical</text>
+<text x="24" y="233" font-size="18" fill="#102d42" font-weight="400" text-anchor="start">GridML</text>
+<text x="148" y="233" font-size="15" fill="#4b6272" font-weight="400" text-anchor="start">Classical</text>
+<text x="24" y="279" font-size="18" fill="#102d42" font-weight="400" text-anchor="start">CML</text>
+<text x="148" y="279" font-size="15" fill="#4b6272" font-weight="400" text-anchor="start">Classical</text>
+<text x="24" y="325" font-size="18" fill="#102d42" font-weight="400" text-anchor="start">Vote</text>
+<text x="148" y="325" font-size="15" fill="#4b6272" font-weight="400" text-anchor="start">Ours, prior</text>
+<text x="24" y="371" font-size="18" fill="#102d42" font-weight="400" text-anchor="start">Analytic</text>
+<text x="148" y="371" font-size="15" fill="#4b6272" font-weight="400" text-anchor="start">Ours, prior</text>
+<text x="24" y="417" font-size="18" fill="#102d42" font-weight="400" text-anchor="start">Original</text>
+<text x="148" y="417" font-size="15" fill="#4b6272" font-weight="400" text-anchor="start">Ours, 3:2:1</text>
+<text x="24" y="463" font-size="18" fill="#102d42" font-weight="400" text-anchor="start">EqualAB</text>
+<text x="148" y="463" font-size="15" fill="#4b6272" font-weight="400" text-anchor="start">Ours, variant</text>
+<text x="24" y="509" font-size="18" fill="#006858" font-weight="700" text-anchor="start">Primary</text>
+<text x="148" y="509" font-size="15" fill="#006858" font-weight="400" text-anchor="start">Ours, 9:8:4</text>
+<text x="264" y="112" font-size="18" fill="#102d42" font-weight="700" text-anchor="start">A · Wider</text>
+<text x="507" y="112" font-size="16" fill="#a34516" font-weight="700" text-anchor="end">≥84%</text>
+<text x="264" y="143" font-size="14" fill="#4b6272" font-weight="400" text-anchor="middle">68</text>
+<text x="424" y="143" font-size="14" fill="#4b6272" font-weight="400" text-anchor="middle">88</text>
+<path d="M264 181 h160" stroke="#d7e0e4" stroke-width="2"/>
+<circle cx="281.75" cy="181" r="6" fill="#4b6272"/>
+<text x="507" y="187" font-size="17" fill="#4b6272" font-weight="400" text-anchor="end">70.219</text>
+<path d="M264 227 h160" stroke="#d7e0e4" stroke-width="2"/>
+<circle cx="288.65" cy="227" r="6" fill="#4b6272"/>
+<text x="507" y="233" font-size="17" fill="#4b6272" font-weight="400" text-anchor="end">71.081</text>
+<path d="M264 273 h160" stroke="#d7e0e4" stroke-width="2"/>
+<circle cx="298.23" cy="273" r="6" fill="#4b6272"/>
+<text x="507" y="279" font-size="17" fill="#4b6272" font-weight="400" text-anchor="end">72.279</text>
+<path d="M264 319 h160" stroke="#d7e0e4" stroke-width="2"/>
+<circle cx="400.01" cy="319" r="6" fill="#4b6272"/>
+<text x="507" y="325" font-size="17" fill="#4b6272" font-weight="400" text-anchor="end">85.001</text>
+<path d="M264 365 h160" stroke="#d7e0e4" stroke-width="2"/>
+<circle cx="379.41" cy="365" r="6" fill="#4b6272"/>
+<text x="507" y="371" font-size="17" fill="#4b6272" font-weight="400" text-anchor="end">82.426</text>
+<path d="M264 411 h160" stroke="#d7e0e4" stroke-width="2"/>
+<circle cx="392.14" cy="411" r="6" fill="#4b6272"/>
+<text x="507" y="417" font-size="17" fill="#4b6272" font-weight="400" text-anchor="end">84.018</text>
+<path d="M264 457 h160" stroke="#d7e0e4" stroke-width="2"/>
+<circle cx="378.46" cy="457" r="6" fill="#4b6272"/>
+<text x="507" y="463" font-size="17" fill="#4b6272" font-weight="400" text-anchor="end">82.308</text>
+<path d="M264 503 h160" stroke="#d7e0e4" stroke-width="2"/>
+<circle cx="383.39" cy="503" r="6" fill="#006858"/>
+<text x="507" y="509" font-size="17" fill="#006858" font-weight="700" text-anchor="end">82.923</text>
+<path d="M392.0 157 V526" stroke="#a34516" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="531" y="112" font-size="18" fill="#102d42" font-weight="700" text-anchor="start">B · Narrow</text>
+<text x="774" y="112" font-size="16" fill="#a34516" font-weight="700" text-anchor="end">≥35%</text>
+<text x="531" y="143" font-size="14" fill="#4b6272" font-weight="400" text-anchor="middle">0</text>
+<text x="691" y="143" font-size="14" fill="#4b6272" font-weight="400" text-anchor="middle">40</text>
+<path d="M531 181 h160" stroke="#d7e0e4" stroke-width="2"/>
+<circle cx="556.73" cy="181" r="6" fill="#4b6272"/>
+<text x="774" y="187" font-size="17" fill="#4b6272" font-weight="400" text-anchor="end">6.432</text>
+<path d="M531 227 h160" stroke="#d7e0e4" stroke-width="2"/>
+<circle cx="581.04" cy="227" r="6" fill="#4b6272"/>
+<text x="774" y="233" font-size="17" fill="#4b6272" font-weight="400" text-anchor="end">12.511</text>
+<path d="M531 273 h160" stroke="#d7e0e4" stroke-width="2"/>
+<circle cx="560.15" cy="273" r="6" fill="#4b6272"/>
+<text x="774" y="279" font-size="17" fill="#4b6272" font-weight="400" text-anchor="end">7.287</text>
+<path d="M531 319 h160" stroke="#d7e0e4" stroke-width="2"/>
+<circle cx="555.48" cy="319" r="6" fill="#4b6272"/>
+<text x="774" y="325" font-size="17" fill="#4b6272" font-weight="400" text-anchor="end">6.119</text>
+<path d="M531 365 h160" stroke="#d7e0e4" stroke-width="2"/>
+<circle cx="674.4" cy="365" r="6" fill="#4b6272"/>
+<text x="774" y="371" font-size="17" fill="#4b6272" font-weight="400" text-anchor="end">35.851</text>
+<path d="M531 411 h160" stroke="#d7e0e4" stroke-width="2"/>
+<circle cx="657.7" cy="411" r="6" fill="#4b6272"/>
+<text x="774" y="417" font-size="17" fill="#4b6272" font-weight="400" text-anchor="end">31.674</text>
+<path d="M531 457 h160" stroke="#d7e0e4" stroke-width="2"/>
+<circle cx="681.25" cy="457" r="6" fill="#4b6272"/>
+<text x="774" y="463" font-size="17" fill="#4b6272" font-weight="400" text-anchor="end">37.563</text>
+<path d="M531 503 h160" stroke="#d7e0e4" stroke-width="2"/>
+<circle cx="673.21" cy="503" r="6" fill="#006858"/>
+<text x="774" y="509" font-size="17" fill="#006858" font-weight="700" text-anchor="end">35.552</text>
+<path d="M671.0 157 V526" stroke="#a34516" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="798" y="112" font-size="18" fill="#102d42" font-weight="700" text-anchor="start">C · All gaps</text>
+<text x="1041" y="112" font-size="16" fill="#a34516" font-weight="700" text-anchor="end">≥61%</text>
+<text x="798" y="143" font-size="14" fill="#4b6272" font-weight="400" text-anchor="middle">42</text>
+<text x="958" y="143" font-size="14" fill="#4b6272" font-weight="400" text-anchor="middle">64</text>
+<path d="M798 181 h160" stroke="#d7e0e4" stroke-width="2"/>
+<circle cx="810.93" cy="181" r="6" fill="#4b6272"/>
+<text x="1041" y="187" font-size="17" fill="#4b6272" font-weight="400" text-anchor="end">43.778</text>
+<path d="M798 227 h160" stroke="#d7e0e4" stroke-width="2"/>
+<circle cx="830.53" cy="227" r="6" fill="#4b6272"/>
+<text x="1041" y="233" font-size="17" fill="#4b6272" font-weight="400" text-anchor="end">46.472</text>
+<path d="M798 273 h160" stroke="#d7e0e4" stroke-width="2"/>
+<circle cx="821.36" cy="273" r="6" fill="#4b6272"/>
+<text x="1041" y="279" font-size="17" fill="#4b6272" font-weight="400" text-anchor="end">45.212</text>
+<path d="M798 319 h160" stroke="#d7e0e4" stroke-width="2"/>
+<circle cx="874.77" cy="319" r="6" fill="#4b6272"/>
+<text x="1041" y="325" font-size="17" fill="#4b6272" font-weight="400" text-anchor="end">52.556</text>
+<path d="M798 365 h160" stroke="#d7e0e4" stroke-width="2"/>
+<circle cx="937.19" cy="365" r="6" fill="#4b6272"/>
+<text x="1041" y="371" font-size="17" fill="#4b6272" font-weight="400" text-anchor="end">61.139</text>
+<path d="M798 411 h160" stroke="#d7e0e4" stroke-width="2"/>
+<circle cx="934.34" cy="411" r="6" fill="#4b6272"/>
+<text x="1041" y="417" font-size="17" fill="#4b6272" font-weight="400" text-anchor="end">60.746</text>
+<path d="M798 457 h160" stroke="#d7e0e4" stroke-width="2"/>
+<circle cx="937.06" cy="457" r="6" fill="#4b6272"/>
+<text x="1041" y="463" font-size="17" fill="#4b6272" font-weight="400" text-anchor="end">61.121</text>
+<path d="M798 503 h160" stroke="#d7e0e4" stroke-width="2"/>
+<circle cx="936.49" cy="503" r="6" fill="#006858"/>
+<text x="1041" y="509" font-size="17" fill="#006858" font-weight="700" text-anchor="end">61.043</text>
+<path d="M936.18 157 V526" stroke="#a34516" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="24" y="562" font-size="17" fill="#4b6272" font-weight="400" text-anchor="start">Dashed lines mark the targets. Only B clears its target after accounting for uncertainty.</text>
+</g>
+</svg>

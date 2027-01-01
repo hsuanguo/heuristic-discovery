@@ -1,0 +1,129 @@
+{
+  "sine": {
+    "pair": {
+      "a": "m(sin(11*r))<-.1",
+      "b": "m(sin(21*r))<-.06",
+      "fit_hits": 4540,
+      "count": 7776
+    },
+    "selected": {
+      "gate": "std(r*r)>2.7*std(r)-.256",
+      "q": 0.29,
+      "fit_hits": 11112
+    },
+    "leaders": [
+      {
+        "gate": "std(r*r)>2.7*std(r)-.256",
+        "q": 0.29,
+        "fit_hits": 11112
+      },
+      {
+        "gate": "std(r*r)>2.75*std(r)-.273",
+        "q": 0.29,
+        "fit_hits": 11111
+      },
+      {
+        "gate": "std(r*r)>2.65*std(r)-.239",
+        "q": 0.29,
+        "fit_hits": 11104
+      },
+      {
+        "gate": "std(r*r)>2.8*std(r)-.288",
+        "q": 0.29,
+        "fit_hits": 11103
+      },
+      {
+        "gate": "std(r*r)>2.65*std(r)-.241",
+        "q": 0.29,
+        "fit_hits": 11103
+      }
+    ],
+    "tests": 93276,
+    "code": "from numpy import*\ndef f(x):\n m=mean;r=abs(x);r/=sqrt(m(r*r))\n h=lambda k:abs(fft.fft(exp(k*angle(x))*r*r,512)).max()/len(x)\n return 0 if h(2j)>.5 else 1+(h(4j)<.29)if std(r*r)>2.7*std(r)-.256 else 3 if m(sin(11*r))<-.1 else 5-(m(sin(21*r))<-.06)\n"
+  },
+  "sinc": {
+    "pair": {
+      "a": "m(sinc(3.5*r))<-.015",
+      "b": "m(sinc(6.9*r))<-.004",
+      "fit_hits": 4637,
+      "count": 150528
+    },
+    "selected": {
+      "gate": "std(r*r)>2.7*std(r)-.256",
+      "q": 0.29,
+      "fit_hits": 11213
+    },
+    "leaders": [
+      {
+        "gate": "std(r*r)>2.7*std(r)-.256",
+        "q": 0.29,
+        "fit_hits": 11213
+      },
+      {
+        "gate": "std(r*r)>2.75*std(r)-.273",
+        "q": 0.29,
+        "fit_hits": 11210
+      },
+      {
+        "gate": "std(r*r)>2.65*std(r)-.239",
+        "q": 0.29,
+        "fit_hits": 11207
+      },
+      {
+        "gate": "std(r*r)>2.6*std(r)-.227",
+        "q": 0.29,
+        "fit_hits": 11205
+      },
+      {
+        "gate": "std(r*r)>2.8*std(r)-.288",
+        "q": 0.29,
+        "fit_hits": 11204
+      }
+    ],
+    "tests": 93276,
+    "code": "from numpy import*\ndef f(x):\n m=mean;r=abs(x);r/=sqrt(m(r*r))\n h=lambda k:abs(fft.fft(exp(k*angle(x))*r*r,512)).max()/len(x)\n return 0 if h(2j)>.5 else 1+(h(4j)<.29)if std(r*r)>2.7*std(r)-.256 else 3 if m(sinc(3.5*r))<-.015 else 5-(m(sinc(6.9*r))<-.004)\n"
+  },
+  "any": {
+    "pair": {
+      "a": "m(sinc(3.5*r))<-.015",
+      "b": "m(sinc(6.9*r))<-.004",
+      "fit_hits": 4637,
+      "count": 230880
+    },
+    "selected": {
+      "gate": "std(r*r)>2.7*std(r)-.256",
+      "q": 0.29,
+      "fit_hits": 11213
+    },
+    "leaders": [
+      {
+        "gate": "std(r*r)>2.7*std(r)-.256",
+        "q": 0.29,
+        "fit_hits": 11213
+      },
+      {
+        "gate": "std(r*r)>2.75*std(r)-.273",
+        "q": 0.29,
+        "fit_hits": 11210
+      },
+      {
+        "gate": "std(r*r)>2.65*std(r)-.239",
+        "q": 0.29,
+        "fit_hits": 11207
+      },
+      {
+        "gate": "std(r*r)>2.6*std(r)-.227",
+        "q": 0.29,
+        "fit_hits": 11205
+      },
+      {
+        "gate": "std(r*r)>2.8*std(r)-.288",
+        "q": 0.29,
+        "fit_hits": 11204
+      }
+    ],
+    "tests": 93276,
+    "code": "from numpy import*\ndef f(x):\n m=mean;r=abs(x);r/=sqrt(m(r*r))\n h=lambda k:abs(fft.fft(exp(k*angle(x))*r*r,512)).max()/len(x)\n return 0 if h(2j)>.5 else 1+(h(4j)<.29)if std(r*r)>2.7*std(r)-.256 else 3 if m(sinc(3.5*r))<-.015 else 5-(m(sinc(6.9*r))<-.004)\n"
+  },
+  "seconds": 12.208
+}

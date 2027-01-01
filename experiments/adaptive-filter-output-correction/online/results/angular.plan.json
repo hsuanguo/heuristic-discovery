@@ -1,0 +1,19 @@
+{
+  "id": "angular",
+  "files": [
+    "probe.py",
+    "bench.mjs",
+    "direction.py",
+    "angles.py"
+  ],
+  "command": "python -B -X utf8 angles.py",
+  "groups": 48,
+  "hypothesis": "Lag-whitened Gaussian projections can recover live transient errors from the full lag subspace.",
+  "mechanism": "Invert the exact beta angle of whitened inputs with unknown rho in a marginal confidence set; compare triangle and a quadratic dual.",
+  "prediction": "At least one length obtains 25% at .05 with the actual unknown rho.",
+  "falsifier": "All sizes have power below .25.",
+  "adoption": "Pursue as principal method only if at least one valid length has empirical power >=.25. Diagnostic check and rhoKnown are not deployable.",
+  "seed": "audit-dev-jan-47",
+  "units": "groups 0..47",
+  "split": "development only"
+}

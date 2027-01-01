@@ -1,0 +1,21 @@
+{
+  "id": "refine",
+  "files": [
+    "frontier.py",
+    "front_dev.py",
+    "probe.py",
+    "bench.mjs",
+    "switches.py",
+    "switch_dev.py"
+  ],
+  "command": "python -B -X utf8 front_dev.py",
+  "groups": 32,
+  "hypothesis": "Refining only cut bins used by relaxed optimal segmentations contracts the deterministic switch gap.",
+  "mechanism": "Nested between-row cells, optimize both core and feasible intervals then subdivide optimistic cells. Include exact brute force cases.",
+  "prediction": "No small error beyond 1e-8, average width at K=3 reduced by a factor two after seven refinements, necessary changes up by at least .5.",
+  "falsifier": "Any crossing or numerical error or failure of width and count gains.",
+  "adoption": "Adopt as the model-sensitivity tool if proof checks, 1e-8, and improvement. Avoid using upper curve as upper on actual RMS.",
+  "seed": "audit-dev-jan-47",
+  "units": "groups 0..31",
+  "split": "development only"
+}

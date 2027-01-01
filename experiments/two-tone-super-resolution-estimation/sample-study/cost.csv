@@ -1,0 +1,13 @@
+round,method,us_cpu
+1,previous,59.122
+1,blind,235.813
+1,calibrated,215.903
+1,variable,279.273
+2,blind,254.118
+2,calibrated,206.491
+2,variable,313.76
+2,previous,58.76
+3,calibrated,206.963
+3,variable,252.373
+3,previous,59.952
+3,blind,218.208

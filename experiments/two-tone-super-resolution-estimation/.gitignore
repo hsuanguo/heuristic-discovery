@@ -1,0 +1,9 @@
+*.so
+*.npz
+src/est/out/
+src/check/out/
+src/check/fine/*.csv
+src/check/fine/nested.cpp
+src/check/fine/shift.cpp
+src/check/swap.cpp
+src/check/test

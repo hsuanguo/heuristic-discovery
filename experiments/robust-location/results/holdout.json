@@ -1,0 +1,24 @@
+{
+  "split": "holdout",
+  "test_is_secret": false,
+  "trials_per_regime": 300,
+  "samples_per_trial": 41,
+  "metric": "mean_squared_error (lower is better)",
+  "results": {
+    "clean": {
+      "mean": 0.024417506746126295,
+      "median": 0.037625238326025594,
+      "clipped_mean": 0.024503529406979384
+    },
+    "mild": {
+      "mean": 0.2453009164190346,
+      "median": 0.03855143928541526,
+      "clipped_mean": 0.03541493812956381
+    },
+    "contaminated": {
+      "mean": 1.1250996213587379,
+      "median": 0.0573869701585788,
+      "clipped_mean": 0.1333156987284793
+    }
+  }
+}

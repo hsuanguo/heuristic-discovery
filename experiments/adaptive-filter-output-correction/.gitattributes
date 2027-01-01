@@ -1,0 +1,22 @@
+# Keep source identities unchanged across Windows and Unix checkouts.
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+*.gz binary
+
+# The ledger hashes the original CRLF manifest bytes.
+online/results/*.lock.json -text !eol whitespace=cr-at-eol
+
+# Three immutable inputs contain historical trailing spaces.
+online/CONTRACT.md whitespace=-blank-at-eol
+online/LOCK.md whitespace=-blank-at-eol
+online/results/closed.source.txt whitespace=-blank-at-eol
+
+# Keep measurement dumps collapsible in review. Plans and code remain visible.
+online/results/*.jsonl.gz linguist-generated=true
+online/results/*.json linguist-generated=true
+online/results/*.plan.json -linguist-generated
+online/results/dynamic.json -linguist-generated
+online/results/prefix-final.json -linguist-generated
+online/results/voice.accounting.json -linguist-generated
+online/results/*.log linguist-generated=true

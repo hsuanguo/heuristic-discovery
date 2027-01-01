@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+<title id="title">Accuracy and estimation time on HPatches</title><desc id="desc">Fixed RootSIFT matches  ·  560 pairs per configuration  ·  Higher and farther left is better</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="32.00" y="42.00" text-anchor="start" fill="#142d44" font-size="27" font-weight="700">Accuracy and estimation time on HPatches</text>
+<text x="32.00" y="74.00" text-anchor="start" fill="#4d657b" font-size="18" font-weight="400">Fixed RootSIFT matches  ·  560 pairs per configuration  ·  Higher and farther left is better</text>
+<text x="32.00" y="110.00" text-anchor="start" fill="#4d657b" font-size="16" font-weight="700">AUC@5 (%)</text>
+<text x="69.00" y="404.00" text-anchor="end" fill="#4d657b" font-size="17" font-weight="400">60</text>
+<path d="M85.00 398.00 L920.00 398.00" stroke="#dce5ec"/>
+<text x="69.00" y="350.00" text-anchor="end" fill="#4d657b" font-size="17" font-weight="400">63</text>
+<path d="M85.00 344.00 L920.00 344.00" stroke="#dce5ec"/>
+<text x="69.00" y="296.00" text-anchor="end" fill="#4d657b" font-size="17" font-weight="400">66</text>
+<path d="M85.00 290.00 L920.00 290.00" stroke="#dce5ec"/>
+<text x="69.00" y="242.00" text-anchor="end" fill="#4d657b" font-size="17" font-weight="400">69</text>
+<path d="M85.00 236.00 L920.00 236.00" stroke="#dce5ec"/>
+<text x="69.00" y="188.00" text-anchor="end" fill="#4d657b" font-size="17" font-weight="400">72</text>
+<path d="M85.00 182.00 L920.00 182.00" stroke="#dce5ec"/>
+<text x="69.00" y="134.00" text-anchor="end" fill="#4d657b" font-size="17" font-weight="400">75</text>
+<path d="M85.00 128.00 L920.00 128.00" stroke="#dce5ec"/>
+<path d="M85.00 434.00 L85.00 440.00" stroke="#627f98"/>
+<text x="85.00" y="463.00" text-anchor="middle" fill="#4d657b" font-size="17" font-weight="400">0.5</text>
+<path d="M181.60 434.00 L181.60 440.00" stroke="#627f98"/>
+<text x="181.60" y="463.00" text-anchor="middle" fill="#4d657b" font-size="17" font-weight="400">1</text>
+<path d="M278.20 434.00 L278.20 440.00" stroke="#627f98"/>
+<text x="278.20" y="463.00" text-anchor="middle" fill="#4d657b" font-size="17" font-weight="400">2</text>
+<path d="M405.90 434.00 L405.90 440.00" stroke="#627f98"/>
+<text x="405.90" y="463.00" text-anchor="middle" fill="#4d657b" font-size="17" font-weight="400">5</text>
+<path d="M502.50 434.00 L502.50 440.00" stroke="#627f98"/>
+<text x="502.50" y="463.00" text-anchor="middle" fill="#4d657b" font-size="17" font-weight="400">10</text>
+<path d="M599.10 434.00 L599.10 440.00" stroke="#627f98"/>
+<text x="599.10" y="463.00" text-anchor="middle" fill="#4d657b" font-size="17" font-weight="400">20</text>
+<path d="M726.80 434.00 L726.80 440.00" stroke="#627f98"/>
+<text x="726.80" y="463.00" text-anchor="middle" fill="#4d657b" font-size="17" font-weight="400">50</text>
+<path d="M823.40 434.00 L823.40 440.00" stroke="#627f98"/>
+<text x="823.40" y="463.00" text-anchor="middle" fill="#4d657b" font-size="17" font-weight="400">100</text>
+<path d="M920.00 434.00 L920.00 440.00" stroke="#627f98"/>
+<text x="920.00" y="463.00" text-anchor="middle" fill="#4d657b" font-size="17" font-weight="400">200</text>
+<path d="M85.00 434.00 L920.00 434.00" stroke="#627f98"/>
+<text x="503.00" y="497.00" text-anchor="middle" fill="#142d44" font-size="18" font-weight="400">Median time per pair (ms, log scale)</text>
+<circle cx="378.06" cy="272.21" r="6" fill="#627f98" stroke="white" stroke-width="1.5"/>
+<circle cx="358.79" cy="243.29" r="6" fill="#627f98" stroke="white" stroke-width="1.5"/>
+<circle cx="256.03" cy="267.19" r="6" fill="#627f98" stroke="white" stroke-width="1.5"/>
+<circle cx="225.73" cy="258.54" r="6" fill="#627f98" stroke="white" stroke-width="1.5"/>
+<circle cx="392.69" cy="288.50" r="6" fill="#627f98" stroke="white" stroke-width="1.5"/>
+<circle cx="579.96" cy="261.81" r="6" fill="#627f98" stroke="white" stroke-width="1.5"/>
+<path d="M843.93 163.32 L824.93 163.32" stroke="#627f98"/>
+<text x="824.93" y="156.32" text-anchor="end" fill="#00766b" font-size="17" font-weight="700">EIV hierarchy</text>
+<circle cx="843.93" cy="163.32" r="9" fill="#00766b" stroke="white" stroke-width="1.5"/>
+<path d="M752.48 230.69 L771.48 219.69" stroke="#627f98"/>
+<text x="771.48" y="212.69" text-anchor="start" fill="#b84818" font-size="17" font-weight="700">Projective EIV</text>
+<path d="M752.48 230.69 m0 -8 l8 8 -8 8 -8 -8 Z" fill="#b84818" stroke="white" stroke-width="1.5"/>
+<path d="M749.05 251.64 L765.05 295.64" stroke="#627f98"/>
+<text x="765.05" y="313.64" text-anchor="start" fill="#142d44" font-size="17" font-weight="400">Round 1 graph</text>
+<circle cx="749.05" cy="251.64" r="6" fill="#627f98" stroke="white" stroke-width="1.5"/>
+<path d="M343.06 235.14 L367.06 181.14" stroke="#627f98"/>
+<text x="367.06" y="174.14" text-anchor="start" fill="#142d44" font-size="17" font-weight="400">PoseLib@8</text>
+<circle cx="343.06" cy="235.14" r="6" fill="#627f98" stroke="white" stroke-width="1.5"/>
+<path d="M338.74 244.14 L303.74 295.14" stroke="#627f98"/>
+<text x="303.74" y="313.14" text-anchor="end" fill="#142d44" font-size="17" font-weight="400">PoseLib@12</text>
+<circle cx="338.74" cy="244.14" r="6" fill="#627f98" stroke="white" stroke-width="1.5"/>
+<path d="M251.80 408.89 L273.80 395.89" stroke="#627f98"/>
+<text x="273.80" y="388.89" text-anchor="start" fill="#142d44" font-size="17" font-weight="400">DEGENSAC@5</text>
+<circle cx="251.80" cy="408.89" r="6" fill="#627f98" stroke="white" stroke-width="1.5"/>
+<path d="M140.89 246.59 L128.89 217.59" stroke="#627f98"/>
+<text x="128.89" y="210.59" text-anchor="start" fill="#142d44" font-size="17" font-weight="400">PROSAC@8</text>
+<circle cx="140.89" cy="246.59" r="6" fill="#627f98" stroke="white" stroke-width="1.5"/>
+<path d="M614.89 239.84 L597.89 220.84" stroke="#627f98"/>
+<text x="597.89" y="213.84" text-anchor="end" fill="#142d44" font-size="17" font-weight="400">SupeRANSAC@5</text>
+<circle cx="614.89" cy="239.84" r="6" fill="#627f98" stroke="white" stroke-width="1.5"/>
+</g></svg>

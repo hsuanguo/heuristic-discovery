@@ -1,0 +1,21 @@
+{
+  "id": "folds",
+  "files": [
+    "probe.py",
+    "context.mjs",
+    "direction.py",
+    "bridge.py",
+    "folds.py",
+    "foldtest.py"
+  ],
+  "command": "python -B -X utf8 foldtest.py",
+  "groups": 64,
+  "hypothesis": "Sharing the same direction test across separated bridges avoids independent per-hit penalties. Orthogonalized impulse directions remove spectral penalties.",
+  "mechanism": "Use an orthogonal circulant, pool into classes and compare singletons plus summation with a shared conditional tail.",
+  "prediction": "A pooled rule exceeds .65 and its mean improves on the comparable sum of individual distances by .01.",
+  "falsifier": "No pooled gain of this size with at least .65 power.",
+  "adoption": "Retain a .5 or better finite-memory rule. Do not use for arbitrary nonlocal clean signals.",
+  "seed": "audit-dev-jan-47",
+  "units": "groups 0..63",
+  "split": "development only"
+}

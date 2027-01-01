@@ -1,0 +1,20 @@
+{
+  "id": "radius",
+  "files": [
+    "closed.py",
+    "tube.py",
+    "direction.py",
+    "radius_dev.py"
+  ],
+  "command": "python -B -X utf8 radius_dev.py",
+  "groups": 32,
+  "hypothesis": "A trace-sensitive self-normalized Gaussian pivot and mixed-term feedback close the short-record confidence radius more often.",
+  "mechanism": "Whiten at the population parameter, enclose that parameter, update the bound using the fitted residual spectrum and the observed reference subspace.",
+  "prediction": "At 4096 samples, finite in >=.8 and safe rate improves by >=.20 over .15. Unrefined trace radius certifies less often.",
+  "falsifier": "Short finite <.8, safe <.35 or the trace-only bound passes at the same rate.",
+  "adoption": "Prefer the sharper method if both empirical floors hold, no apparent undercoverage, and the support proof checks out.",
+  "seed": "seed sequence [group,13971,regime]",
+  "units": "groups 0..31",
+  "split": "development only",
+  "parts": 6
+}

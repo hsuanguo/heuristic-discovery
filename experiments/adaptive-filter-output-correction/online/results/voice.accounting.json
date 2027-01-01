@@ -1,0 +1,462 @@
+{
+  "metrics": {
+    "calibrations": 6,
+    "cases": 36,
+    "gain": 41.73929011168192,
+    "misses": 0,
+    "false": 0,
+    "largest": 0.05000000000000071,
+    "anchor": 0,
+    "tailFailures": 36,
+    "jumpFailures": 10
+  },
+  "cases": {
+    "fixed": {
+      "base": 0.0,
+      "clip": 30.77670686773955,
+      "center": 44.22338547273827,
+      "mix": 6.496578286451339,
+      "guard": 41.73929011168192,
+      "cap": 0.25970494295806135,
+      "weak": 44.1189549844526,
+      "worse": 0,
+      "negative": 0,
+      "maximum": 0.05000000000000071,
+      "extra": 0,
+      "bad": 0,
+      "single": 36,
+      "large": 36,
+      "overshoot": 0,
+      "typical": 0.6073835029395505,
+      "rms": 0.6650266809676721,
+      "hits": 36,
+      "caps": -0.011352731993243048
+    },
+    "jump": {
+      "base": 0.0,
+      "clip": 5.96850840165605,
+      "center": 5.770562620159082,
+      "mix": 4.011186984533946,
+      "guard": 5.8513664093683335,
+      "cap": 0.22692383383715592,
+      "weak": 5.770565252461299,
+      "worse": 10,
+      "negative": 3,
+      "maximum": 0.05000000000000071,
+      "extra": 0,
+      "bad": 36,
+      "single": 36,
+      "large": 36,
+      "overshoot": 0,
+      "typical": 0.6102824573392048,
+      "rms": 0.6667061251542811,
+      "hits": 36,
+      "caps": -0.008737946640554162
+    },
+    "declared": {
+      "base": 0.0,
+      "clip": 1.2335939562069118,
+      "center": 5.770562620159082,
+      "mix": 4.011186984533946,
+      "guard": 3.117439036280868,
+      "cap": 0.1369966201123916,
+      "worse": 0,
+      "negative": 0,
+      "maximum": 0.05000000000000071,
+      "extra": 0,
+      "bad": 0,
+      "single": 36,
+      "large": 36,
+      "overshoot": 0,
+      "typical": 0.6102824573392048,
+      "rms": 0.6667061251542811,
+      "hits": 36,
+      "caps": 0.0
+    },
+    "tail": {
+      "base": 0.0,
+      "clip": 3.3991651583807427,
+      "center": 3.1608019617275,
+      "mix": 3.2442060909752644,
+      "guard": 3.252707482052898,
+      "cap": 0.17972878932037858,
+      "weak": 3.160812211189962,
+      "worse": 36,
+      "negative": 6,
+      "maximum": 0.05000000000000071,
+      "extra": 0,
+      "bad": 36,
+      "single": 36,
+      "large": 36,
+      "overshoot": 12,
+      "typical": 0.7104325388584284,
+      "rms": 0.7305566199661392,
+      "hits": 36,
+      "caps": -0.010462438416619313
+    }
+  },
+  "restore": [
+    {
+      "room": "booth",
+      "speaker": "george",
+      "one_change": {
+        "fixed": 0.6281492662799671,
+        "jump": 0.6302574430246448,
+        "tail": 0.6325812933112482,
+        "declared": 0.6302574430246448
+      }
+    },
+    {
+      "room": "booth",
+      "speaker": "jackson",
+      "one_change": {
+        "fixed": 0.6530762605224115,
+        "jump": 0.6510981772759871,
+        "tail": 0.6745095793988759,
+        "declared": 0.6510981772759871
+      }
+    },
+    {
+      "room": "booth",
+      "speaker": "lucas",
+      "one_change": {
+        "fixed": 0.5224963010131315,
+        "jump": 0.524080475899582,
+        "tail": 0.5453216814006421,
+        "declared": 0.524080475899582
+      }
+    },
+    {
+      "room": "booth",
+      "speaker": "nicolas",
+      "one_change": {
+        "fixed": 0.4731081960781892,
+        "jump": 0.4759720551451106,
+        "tail": 0.6609050404205418,
+        "declared": 0.4759720551451106
+      }
+    },
+    {
+      "room": "booth",
+      "speaker": "theo",
+      "one_change": {
+        "fixed": 0.5851533060759514,
+        "jump": 0.5773523563817646,
+        "tail": 0.6280555604575885,
+        "declared": 0.5773523563817646
+      }
+    },
+    {
+      "room": "booth",
+      "speaker": "yweweler",
+      "one_change": {
+        "fixed": 1.249827354753593,
+        "jump": 1.2483723069198,
+        "tail": 1.3713256970342367,
+        "declared": 1.2483723069198
+      }
+    },
+    {
+      "room": "office",
+      "speaker": "george",
+      "one_change": {
+        "fixed": 0.6283974024512676,
+        "jump": 0.6305242768549141,
+        "tail": 0.7112456917148783,
+        "declared": 0.6305242768549141
+      }
+    },
+    {
+      "room": "office",
+      "speaker": "jackson",
+      "one_change": {
+        "fixed": 0.6531262139304007,
+        "jump": 0.6496176540944415,
+        "tail": 0.7984604238413826,
+        "declared": 0.6496176540944415
+      }
+    },
+    {
+      "room": "office",
+      "speaker": "lucas",
+      "one_change": {
+        "fixed": 0.5232795842332656,
+        "jump": 0.5242144976785542,
+        "tail": 0.5951662944306977,
+        "declared": 0.5242144976785542
+      }
+    },
+    {
+      "room": "office",
+      "speaker": "nicolas",
+      "one_change": {
+        "fixed": 0.4733954855168431,
+        "jump": 0.4767342116805322,
+        "tail": 0.9159092596440049,
+        "declared": 0.4767342116805322
+      }
+    },
+    {
+      "room": "office",
+      "speaker": "theo",
+      "one_change": {
+        "fixed": 0.5825661457102688,
+        "jump": 0.595177463123556,
+        "tail": 0.6733443387641367,
+        "declared": 0.595177463123556
+      }
+    },
+    {
+      "room": "office",
+      "speaker": "yweweler",
+      "one_change": {
+        "fixed": 1.257834333308152,
+        "jump": 1.2496605794417834,
+        "tail": 1.566496252166567,
+        "declared": 1.2496605794417834
+      }
+    },
+    {
+      "room": "meeting",
+      "speaker": "george",
+      "one_change": {
+        "fixed": 0.6272512249778864,
+        "jump": 0.6291051310933835,
+        "tail": 0.6515561908572277,
+        "declared": 0.6291051310933835
+      }
+    },
+    {
+      "room": "meeting",
+      "speaker": "jackson",
+      "one_change": {
+        "fixed": 0.6527404844377113,
+        "jump": 0.6519403182994907,
+        "tail": 0.7552387439321181,
+        "declared": 0.6519403182994907
+      }
+    },
+    {
+      "room": "meeting",
+      "speaker": "lucas",
+      "one_change": {
+        "fixed": 0.5197396649190743,
+        "jump": 0.5208176549089252,
+        "tail": 0.5717108992939621,
+        "declared": 0.5208176549089252
+      }
+    },
+    {
+      "room": "meeting",
+      "speaker": "nicolas",
+      "one_change": {
+        "fixed": 0.47311855448671886,
+        "jump": 0.47392309935208454,
+        "tail": 0.7830785975520045,
+        "declared": 0.47392309935208454
+      }
+    },
+    {
+      "room": "meeting",
+      "speaker": "theo",
+      "one_change": {
+        "fixed": 0.5850307082140163,
+        "jump": 0.5943598554757168,
+        "tail": 0.6699206607749201,
+        "declared": 0.5943598554757168
+      }
+    },
+    {
+      "room": "meeting",
+      "speaker": "yweweler",
+      "one_change": {
+        "fixed": 1.2670506235419057,
+        "jump": 1.2695112670687145,
+        "tail": 1.4808356026190135,
+        "declared": 1.2695112670687145
+      }
+    },
+    {
+      "room": "lecture",
+      "speaker": "george",
+      "one_change": {
+        "fixed": 0.6290053262185188,
+        "jump": 0.6317734853123274,
+        "tail": 0.6769352811725738,
+        "declared": 0.6317734853123274
+      }
+    },
+    {
+      "room": "lecture",
+      "speaker": "jackson",
+      "one_change": {
+        "fixed": 0.6536333554980686,
+        "jump": 0.656896880852778,
+        "tail": 0.7293263768620949,
+        "declared": 0.656896880852778
+      }
+    },
+    {
+      "room": "lecture",
+      "speaker": "lucas",
+      "one_change": {
+        "fixed": 0.519750655995982,
+        "jump": 0.521758139087754,
+        "tail": 0.609457191041768,
+        "declared": 0.521758139087754
+      }
+    },
+    {
+      "room": "lecture",
+      "speaker": "nicolas",
+      "one_change": {
+        "fixed": 0.47255998148809014,
+        "jump": 0.47797253647528753,
+        "tail": 0.9100186861607978,
+        "declared": 0.47797253647528753
+      }
+    },
+    {
+      "room": "lecture",
+      "speaker": "theo",
+      "one_change": {
+        "fixed": 0.5830121839100274,
+        "jump": 0.5864796055195339,
+        "tail": 0.7096193860019785,
+        "declared": 0.5864796055195339
+      }
+    },
+    {
+      "room": "lecture",
+      "speaker": "yweweler",
+      "one_change": {
+        "fixed": 1.2605325902671667,
+        "jump": 1.2653684784419224,
+        "tail": 1.520059963436689,
+        "declared": 1.2653684784419224
+      }
+    },
+    {
+      "room": "stairway",
+      "speaker": "george",
+      "one_change": {
+        "fixed": 0.6279376995287391,
+        "jump": 0.6242254969590165,
+        "tail": 0.732073426651996,
+        "declared": 0.6242254969590165
+      }
+    },
+    {
+      "room": "stairway",
+      "speaker": "jackson",
+      "one_change": {
+        "fixed": 0.6515072441701011,
+        "jump": 0.6504701056056118,
+        "tail": 0.8082400048739389,
+        "declared": 0.6504701056056118
+      }
+    },
+    {
+      "room": "stairway",
+      "speaker": "lucas",
+      "one_change": {
+        "fixed": 0.5225547990725014,
+        "jump": 0.5219772766846493,
+        "tail": 0.6545543689427507,
+        "declared": 0.5219772766846493
+      }
+    },
+    {
+      "room": "stairway",
+      "speaker": "nicolas",
+      "one_change": {
+        "fixed": 0.4734927337590987,
+        "jump": 0.47878783919822177,
+        "tail": 0.9718757889644526,
+        "declared": 0.47878783919822177
+      }
+    },
+    {
+      "room": "stairway",
+      "speaker": "theo",
+      "one_change": {
+        "fixed": 0.5875157809012146,
+        "jump": 0.5963394177193931,
+        "tail": 0.7190602206545866,
+        "declared": 0.5963394177193931
+      }
+    },
+    {
+      "room": "stairway",
+      "speaker": "yweweler",
+      "one_change": {
+        "fixed": 1.2705324092645656,
+        "jump": 1.2741550773490542,
+        "tail": 1.5259385867812543,
+        "declared": 1.2741550773490542
+      }
+    },
+    {
+      "room": "aula",
+      "speaker": "george",
+      "one_change": {
+        "fixed": 0.628676052630584,
+        "jump": 0.6289464490757786,
+        "tail": 0.6542008094110332,
+        "declared": 0.6289464490757786
+      }
+    },
+    {
+      "room": "aula",
+      "speaker": "jackson",
+      "one_change": {
+        "fixed": 0.6526291522074382,
+        "jump": 0.6515310338230107,
+        "tail": 0.731356618272342,
+        "declared": 0.6515310338230107
+      }
+    },
+    {
+      "room": "aula",
+      "speaker": "lucas",
+      "one_change": {
+        "fixed": 0.5221139759137464,
+        "jump": 0.519365854546133,
+        "tail": 0.6315891469235516,
+        "declared": 0.519365854546133
+      }
+    },
+    {
+      "room": "aula",
+      "speaker": "nicolas",
+      "one_change": {
+        "fixed": 0.4734359460051362,
+        "jump": 0.48225684159983967,
+        "tail": 0.7047212028681943,
+        "declared": 0.48225684159983967
+      }
+    },
+    {
+      "room": "aula",
+      "speaker": "theo",
+      "one_change": {
+        "fixed": 0.5855366626756581,
+        "jump": 0.5952303463961324,
+        "tail": 0.6754568166026574,
+        "declared": 0.5952303463961324
+      }
+    },
+    {
+      "room": "aula",
+      "speaker": "yweweler",
+      "one_change": {
+        "fixed": 1.2755860882877548,
+        "jump": 1.254648313893565,
+        "tail": 1.4060972805645657,
+        "declared": 1.254648313893565
+      }
+    }
+  ],
+  "origin": "c037a2bd587991ad4f869f886652f417fd507827f9cfc6d4449ffde3af397673",
+  "audit": "0743cb53a0149a8ff176becf9618ef66d4a9d8e6fa3baf4023bcd797a2f8963d"
+}

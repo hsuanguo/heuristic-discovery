@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+runs/
+*.freeze.json
+# Generated experiment data and isolated dependencies (never commit source imagery).
+magsac-reference/
+matches/
+super_dev/
+deps/
+deps311/
+py311/
+uv-cache/
+hpatches-sequences-release.zip
+reproduced*.json

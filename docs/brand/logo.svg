@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Heuristic Discovery</title>
+  <g fill="none" stroke="#D0390E" stroke-width="10"
+     transform="translate(24 57.951) scale(0.748196 0.791063) translate(-36.600 -197.131)">
+    <ellipse rx="275" ry="91" transform="translate(309 313.5) rotate(-14.3239)"/>
+    <ellipse rx="275" ry="91" transform="translate(327 330.5) rotate(-18.6211)"/>
+    <ellipse rx="275" ry="91" transform="translate(345 347.5) rotate(-22.9183)"/>
+    <ellipse rx="275" ry="91" transform="translate(363 364.5) rotate(-27.2155)"/>
+    <ellipse rx="275" ry="91" transform="translate(381 381.5) rotate(-31.5127)"/>
+    <ellipse rx="275" ry="91" transform="translate(399 398.5) rotate(-35.8099)"/>
+    <ellipse rx="275" ry="91" transform="translate(417 415.5) rotate(-40.1070)"/>
+    <ellipse rx="275" ry="91" transform="translate(435 432.5) rotate(-44.4042)"/>
+    <ellipse rx="275" ry="91" transform="translate(453 449.5) rotate(-48.7014)"/>
+    <ellipse rx="275" ry="91" transform="translate(471 466.5) rotate(-52.9986)"/>
+  </g>
+</svg>

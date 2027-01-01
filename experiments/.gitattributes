@@ -1,0 +1,13 @@
+*.pdf binary
+# Preserve the exact LF bytes used by the archived manifests on Windows.
+homography/*/*.py text eol=lf
+homography/*/CONTRACT.md text eol=lf
+homography/*/results/*.json text eol=lf
+homography/round2/dataset.sha256 text eol=lf
+homography/round2/results/super_adapter_repair.md text eol=lf
+iq-magnitude/src/** text eol=lf
+iq-magnitude/results/** text eol=lf
+two-tone-super-resolution-estimation/src/** text eol=lf
+two-tone-super-resolution-estimation/results/** text eol=lf
+two-tone-super-resolution-estimation/sample-study/** text eol=lf
+two-tone-super-resolution-estimation/paper-comparison/** text eol=lf

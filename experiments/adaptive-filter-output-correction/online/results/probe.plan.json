@@ -1,0 +1,17 @@
+{
+  "id": "probe",
+  "files": [
+    "probe.py",
+    "bench.mjs"
+  ],
+  "command": "python -B -X utf8 probe.py",
+  "groups": 96,
+  "hypothesis": "The failed whole-window signed statistic loses both concentration in time and sign.",
+  "mechanism": "Measure localized projection energy, phase cancellation and four separate clocks of the old certificate.",
+  "prediction": "The first 128 samples per half contain over half the error energy, 256-row correlations retain less than .70 directional coherence and prior checks rarely certify.",
+  "falsifier": "Any of early share <= .50, coherence >= .70, best C power > .25.",
+  "adoption": "Adopt the localization diagnosis only if all three observations hold. Never deploy privileged scores.",
+  "seed": "audit-dev-jan-47",
+  "units": "groups 0..95",
+  "split": "development only"
+}

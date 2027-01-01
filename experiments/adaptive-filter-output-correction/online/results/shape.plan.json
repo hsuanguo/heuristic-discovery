@@ -1,0 +1,19 @@
+{
+  "id": "shape",
+  "files": [
+    "adapt_probe.py",
+    "context.mjs",
+    "probe.py",
+    "bench.mjs"
+  ],
+  "command": "python -B -X utf8 adapt_probe.py",
+  "groups": 96,
+  "hypothesis": "Under independence, input-dependent subspaces modulated by the transient response of an LMS may be stronger than ordinary lag regression.",
+  "mechanism": "Privileged diagnostic on two fixed centers. Compare a true-AR Monte Carlo proxy maximum of 512 null draws, no valid deployed calibration.",
+  "prediction": "A template reaches at least .5 oracle power and improves over a plain design by .20.",
+  "falsifier": "All powers lower than .5 or gain under .2.",
+  "adoption": "Pursue full null randomization only if oracle diagnostic exceeds .5. No guarantees from this probe, especially with privileged starts and true rho.",
+  "seed": "audit-dev-jan-47",
+  "units": "groups 0..95",
+  "split": "development only"
+}

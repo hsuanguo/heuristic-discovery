@@ -1,0 +1,25 @@
+{
+  "id": "counts",
+  "files": [
+    "arena.py",
+    "arena.mjs",
+    "radius_dev.py",
+    "guard.mjs",
+    "guard.py",
+    "integer.py",
+    "direction.py",
+    "tube.py",
+    "closed.py",
+    "quant_dev.py"
+  ],
+  "command": "python -B -X utf8 quant_dev.py",
+  "groups": 32,
+  "hypothesis": "Conservative dyadic shape conversion still permits useful strictly integer interventions even with 8-bit I/O.",
+  "mechanism": "Integer data inputs and outputs with unbounded accumulators, float NLMS sensor side, fixed 32-tap ellipsoid with AR correlation approximant.",
+  "prediction": "All widths show at least .5 dB and no >.07 observed excessive losses; products will need more than 64 bits.",
+  "falsifier": "No gain at 8 bits, ordinary errors, or high precision unnecessary.",
+  "adoption": "Keep if exact properties passed and each width yields mean >.5 dB, violation <=.07. Never claim fixed accumulator hardware implementation.",
+  "seed": "quant-age-5837",
+  "units": "groups 0..31",
+  "split": "development only"
+}

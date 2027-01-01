@@ -1,0 +1,4 @@
+__pycache__/
+*.so
+/bound/check
+/bound/polygon

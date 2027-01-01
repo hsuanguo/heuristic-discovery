@@ -1,0 +1,33 @@
+{
+  "id": "stress",
+  "files": [
+    "arena.py",
+    "arena.mjs",
+    "radius_dev.py",
+    "guard.mjs",
+    "guard.py",
+    "integer.py",
+    "direction.py",
+    "tube.py",
+    "closed.py",
+    "box_dev.py",
+    "prefix.py",
+    "competition.mjs",
+    "prefix.mjs",
+    "compare.mjs",
+    "challenge.py",
+    "cap.py",
+    "cap.mjs",
+    "queries.py"
+  ],
+  "command": "python -B -X utf8 challenge.py",
+  "groups": 48,
+  "hypothesis": "Limited moves can give a deterministic protection against broken assumptions; the absolute benefit should depend on baseline quality.",
+  "mechanism": "Pair three update rules at identical observations. Point projection, fixed center, discounted two-predictor mixture, full, limited and zero-bonus controls. Sudden declared and undeclared jumps share the same data.",
+  "prediction": "No unconditional excess upper-bound failure beyond 1e-8. At least .5 dB with cap at mu=.35. Much less correction at .02.",
+  "falsifier": "Any limit violation, insufficient capped gain or comparable gains at both NLMS rates.",
+  "adoption": "Retain the cap if it controls all regimes with .05 displacement and ordinary benefit >=.5 dB. Preserve no-bonus and mixture as different objective comparisons.",
+  "seed": "stress-8068",
+  "units": "groups 0..47",
+  "split": "development only"
+}

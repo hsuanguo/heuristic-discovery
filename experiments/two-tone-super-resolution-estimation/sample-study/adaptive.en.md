@@ -1,0 +1,5 @@
+# Variable-length protocol
+
+English translation of the [frozen original protocol](adaptive.md). The original bytes and hash remain authoritative.
+
+An additional engineering assumption allows acquisition to continue based on the current prefix, with at most 64 consecutive IQ points. Fix six checkpoints at 24, 32, 40, 48, 56, and 64. At the first five, read only the current prefix of records for which acquisition has not stopped. At the final checkpoint, apply the new blind estimator to the remaining records. Schedule 250,000 new 200 kHz waveforms. Compare against the new blind estimator applied directly to the first 48 points of the same records. Use an exact one-sided lower confidence limit for the success rate and a Hoeffding one-sided upper confidence limit for the mean number of points, each with error probability 0.025, giving joint coverage of at least 95%. The target is a mean number of points of at most 48 and a mean success rate of at least 99%. Other gaps and stress conditions are auxiliary checks.

@@ -1,0 +1,1 @@
+1000 polygon checks, maximum relative discrepancy 1.64141e-11, arc boundary absolute error 2.54783e-14, prior Jacobian finite-difference absolute error 4.91428e-11

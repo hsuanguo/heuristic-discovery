@@ -1,0 +1,366 @@
+{
+  "128": {
+    "moment": {
+      "median_us": 29.568,
+      "max_traced_bytes": 15944,
+      "batch_us": [
+        58.022,
+        30.422,
+        29.568,
+        27.785,
+        28.422,
+        28.344,
+        42.268
+      ],
+      "batch_size": 432,
+      "peak_trials": 72
+    },
+    "rings": {
+      "median_us": 33.15,
+      "max_traced_bytes": 15944,
+      "batch_us": [
+        30.002,
+        29.805,
+        33.15,
+        56.035,
+        36.227,
+        36.413,
+        30.309
+      ],
+      "batch_size": 432,
+      "peak_trials": 72
+    },
+    "radial": {
+      "median_us": 45.062,
+      "max_traced_bytes": 15944,
+      "batch_us": [
+        51.77,
+        36.454,
+        82.149,
+        36.783,
+        31.508,
+        63.071,
+        45.062
+      ],
+      "batch_size": 432,
+      "peak_trials": 72
+    },
+    "tiny": {
+      "median_us": 55.808,
+      "max_traced_bytes": 15104,
+      "batch_us": [
+        65.832,
+        122.97,
+        37.479,
+        45.471,
+        54.968,
+        55.808,
+        122.537
+      ],
+      "batch_size": 432,
+      "peak_trials": 72
+    },
+    "lag": {
+      "median_us": 33.034,
+      "max_traced_bytes": 8904,
+      "batch_us": [
+        33.034,
+        33.63,
+        67.94,
+        35.924,
+        32.182,
+        32.093,
+        32.227
+      ],
+      "batch_size": 432,
+      "peak_trials": 72
+    },
+    "balanced": {
+      "median_us": 91.999,
+      "max_traced_bytes": 13840,
+      "batch_us": [
+        91.999,
+        155.497,
+        220.256,
+        61.619,
+        65.726,
+        55.774,
+        128.861
+      ],
+      "batch_size": 432,
+      "peak_trials": 72
+    },
+    "sine": {
+      "median_us": 61.642,
+      "max_traced_bytes": 13840,
+      "batch_us": [
+        54.144,
+        78.082,
+        61.525,
+        56.289,
+        61.642,
+        116.07,
+        66.248
+      ],
+      "batch_size": 432,
+      "peak_trials": 72
+    },
+    "sinc": {
+      "median_us": 60.322,
+      "max_traced_bytes": 13840,
+      "batch_us": [
+        60.322,
+        55.519,
+        60.797,
+        62.215,
+        55.78,
+        119.141,
+        57.49
+      ],
+      "batch_size": 432,
+      "peak_trials": 72
+    },
+    "rmsn": {
+      "median_us": 58.405,
+      "max_traced_bytes": 13840,
+      "batch_us": [
+        58.405,
+        46.112,
+        47.336,
+        38.75,
+        94.816,
+        83.132,
+        88.46
+      ],
+      "batch_size": 432,
+      "peak_trials": 72
+    },
+    "dc": {
+      "median_us": 96.516,
+      "max_traced_bytes": 7792,
+      "batch_us": [
+        211.089,
+        103.514,
+        96.516,
+        108.812,
+        83.967,
+        50.819,
+        90.923
+      ],
+      "batch_size": 432,
+      "peak_trials": 72
+    },
+    "spread": {
+      "median_us": 84.362,
+      "max_traced_bytes": 13840,
+      "batch_us": [
+        109.63,
+        47.575,
+        131.053,
+        48.733,
+        48.644,
+        120.018,
+        84.362
+      ],
+      "batch_size": 432,
+      "peak_trials": 72
+    },
+    "fixed": {
+      "median_us": 57.702,
+      "max_traced_bytes": 13840,
+      "batch_us": [
+        59.167,
+        55.845,
+        57.953,
+        63.013,
+        56.285,
+        55.946,
+        57.702
+      ],
+      "batch_size": 432,
+      "peak_trials": 72
+    }
+  },
+  "256": {
+    "moment": {
+      "median_us": 30.949,
+      "max_traced_bytes": 20320,
+      "batch_us": [
+        30.296,
+        30.949,
+        34.291,
+        51.495,
+        30.533,
+        30.84,
+        31.548
+      ],
+      "batch_size": 432,
+      "peak_trials": 72
+    },
+    "rings": {
+      "median_us": 34.766,
+      "max_traced_bytes": 20320,
+      "batch_us": [
+        49.641,
+        34.766,
+        42.084,
+        32.823,
+        32.837,
+        32.757,
+        36.591
+      ],
+      "batch_size": 432,
+      "peak_trials": 72
+    },
+    "radial": {
+      "median_us": 35.178,
+      "max_traced_bytes": 20320,
+      "batch_us": [
+        35.158,
+        38.069,
+        35.178,
+        35.215,
+        35.463,
+        34.19,
+        34.838
+      ],
+      "batch_size": 432,
+      "peak_trials": 72
+    },
+    "tiny": {
+      "median_us": 47.363,
+      "max_traced_bytes": 28416,
+      "batch_us": [
+        48.19,
+        48.456,
+        47.363,
+        47.133,
+        47.917,
+        47.263,
+        46.925
+      ],
+      "batch_size": 432,
+      "peak_trials": 72
+    },
+    "lag": {
+      "median_us": 45.204,
+      "max_traced_bytes": 17096,
+      "batch_us": [
+        41.124,
+        41.512,
+        45.204,
+        41.256,
+        76.681,
+        91.655,
+        72.516
+      ],
+      "batch_size": 432,
+      "peak_trials": 72
+    },
+    "balanced": {
+      "median_us": 65.268,
+      "max_traced_bytes": 16168,
+      "batch_us": [
+        65.268,
+        68.434,
+        65.324,
+        64.377,
+        65.053,
+        65.547,
+        63.974
+      ],
+      "batch_size": 432,
+      "peak_trials": 72
+    },
+    "sine": {
+      "median_us": 67.791,
+      "max_traced_bytes": 16168,
+      "batch_us": [
+        64.311,
+        103.209,
+        67.791,
+        62.074,
+        61.762,
+        81.972,
+        137.91
+      ],
+      "batch_size": 432,
+      "peak_trials": 72
+    },
+    "sinc": {
+      "median_us": 145.742,
+      "max_traced_bytes": 16168,
+      "batch_us": [
+        113.728,
+        246.006,
+        270.278,
+        251.268,
+        68.959,
+        105.677,
+        145.742
+      ],
+      "batch_size": 432,
+      "peak_trials": 72
+    },
+    "rmsn": {
+      "median_us": 233.419,
+      "max_traced_bytes": 16168,
+      "batch_us": [
+        233.419,
+        199.261,
+        237.266,
+        271.018,
+        161.593,
+        65.986,
+        241.976
+      ],
+      "batch_size": 432,
+      "peak_trials": 72
+    },
+    "dc": {
+      "median_us": 71.025,
+      "max_traced_bytes": 14960,
+      "batch_us": [
+        110.844,
+        84.706,
+        82.215,
+        65.109,
+        71.025,
+        70.807,
+        61.508
+      ],
+      "batch_size": 432,
+      "peak_trials": 72
+    },
+    "spread": {
+      "median_us": 58.662,
+      "max_traced_bytes": 16168,
+      "batch_us": [
+        57.163,
+        85.7,
+        59.018,
+        81.075,
+        58.662,
+        58.537,
+        57.384
+      ],
+      "batch_size": 432,
+      "peak_trials": 72
+    },
+    "fixed": {
+      "median_us": 72.007,
+      "max_traced_bytes": 16168,
+      "batch_us": [
+        72.007,
+        119.743,
+        60.796,
+        65.338,
+        66.94,
+        88.005,
+        84.895
+      ],
+      "batch_size": 432,
+      "peak_trials": 72
+    }
+  }
+}

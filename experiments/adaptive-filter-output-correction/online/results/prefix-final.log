@@ -1,0 +1,9 @@
+Completed 64 of 512
+Completed 128 of 512
+Completed 192 of 512
+Completed 256 of 512
+Completed 320 of 512
+Completed 384 of 512
+Completed 448 of 512
+Completed 512 of 512
+{"bad": 0.0, "gain": 16.57343320527067, "gain_lcb": 16.507379090367298, "clip_lcb": 14.349370699701002, "cap_lcb": 4.280657181520952, "maximum": 0.050000000000000266, "oracle": 0, "quiet": 2.869422989818675e-06, "failure": 1.0, "report_hit": 1.0}

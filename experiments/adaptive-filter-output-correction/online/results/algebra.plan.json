@@ -1,0 +1,24 @@
+{
+  "id": "algebra",
+  "files": [
+    "algebra.py",
+    "alg_fixture.mjs",
+    "queries.py",
+    "prefix.py",
+    "integer.py",
+    "closed.py",
+    "tube.py",
+    "direction.py",
+    "../mismatch/deploy/dcs.py"
+  ],
+  "command": "python -B -X utf8 algebra.py",
+  "groups": 1,
+  "hypothesis": "All guard, matrix and integer formulas represent the intended inequalities.",
+  "mechanism": "Direct full Toeplitz and extreme directions, tiny calibration supports, full raw stream suffix changes, both languages, exact integer neighbor checks, negative cases.",
+  "prediction": "Numeric gaps <=1e-8 where applicable, no invalid input accepted, directed exact integer limits met.",
+  "falsifier": "Any failed assertion.",
+  "adoption": "Require all assertions. Check support and reset semantics independently.",
+  "seed": "numpy 7759",
+  "units": "deterministic fixtures",
+  "split": "local algebra, causality and robustness only"
+}

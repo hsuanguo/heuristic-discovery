@@ -1,0 +1,20 @@
+{
+  "files": [
+    {
+      "path": "CONTRACT.md",
+      "sha256": "c06d2f15ac3f0fafee369dcdd9ad39d5ac8855ac38cddaa8d5ea57b50dc9fe99",
+      "size": 4700
+    },
+    {
+      "path": "src/channel.py",
+      "sha256": "1d3fdb2ac89d2c3017f89fcbbb1361e1e69e7e131c58acf6e1d98d7338306a4c",
+      "size": 3532
+    },
+    {
+      "path": "src/evaluate.py",
+      "sha256": "d873b6c44aa70fc34487752e32e575f4cf8f97bedbb926e665a75310749f0c2f",
+      "size": 3641
+    }
+  ],
+  "schema": 1
+}

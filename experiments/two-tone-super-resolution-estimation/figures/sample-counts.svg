@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="708" viewBox="0 0 1080 708" role="img" aria-labelledby="title desc">
+<title id="title">55 samples clear the 99% target. At 54, the result is uncertain.</title>
+<desc id="desc">Blind two-tone estimation on simulated records. The upper panel shows the original scan of 23 fixed lengths. The lower panel uses independent follow-ups at 53 and 54 samples and the scan at 55. The simultaneous confidence interval lies below 99% at 53, crosses 99% at 54 and lies above 99% at 55.</desc>
+<rect width="1080" height="708" fill="white"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="26.00" y="41.00" font-size="27" fill="#102d42" font-weight="700" text-anchor="start">55 samples clear the 99% target. At 54, the result is uncertain.</text>
+<text x="26.00" y="76.00" font-size="19" fill="#4b6272" font-weight="400" text-anchor="start">Blind DiskQ estimator   /   100 MHz sampling   /   200 kHz separation   /   Both errors below 100 kHz</text>
+<text x="26.00" y="123.00" font-size="22" fill="#102d42" font-weight="700" text-anchor="start">Two-tone hit rate in the original scan</text>
+<text x="1039.00" y="123.00" font-size="18" fill="#4b6272" font-weight="400" text-anchor="end">Fixed number of complex samples</text>
+<path d="M89.00 351.00 L1034.00 351.00" stroke="#d9e3e8" stroke-width="1"/>
+<text x="74.00" y="357.00" font-size="17" fill="#4b6272" font-weight="400" text-anchor="end">94%</text>
+<path d="M89.00 285.00 L1034.00 285.00" stroke="#d9e3e8" stroke-width="1"/>
+<text x="74.00" y="291.00" font-size="17" fill="#4b6272" font-weight="400" text-anchor="end">96%</text>
+<path d="M89.00 219.00 L1034.00 219.00" stroke="#d9e3e8" stroke-width="1"/>
+<text x="74.00" y="225.00" font-size="17" fill="#4b6272" font-weight="400" text-anchor="end">98%</text>
+<path d="M89.00 186.00 L1034.00 186.00" stroke="#a34516" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="74.00" y="192.00" font-size="17" fill="#a34516" font-weight="700" text-anchor="end">99%</text>
+<path d="M89.00 153.00 L1034.00 153.00" stroke="#d9e3e8" stroke-width="1"/>
+<text x="74.00" y="159.00" font-size="17" fill="#4b6272" font-weight="400" text-anchor="end">100%</text>
+<text x="89.00" y="381.00" font-size="18" fill="#4b6272" font-weight="400" text-anchor="middle">36</text>
+<text x="156.50" y="381.00" font-size="18" fill="#4b6272" font-weight="400" text-anchor="middle">38</text>
+<text x="224.00" y="381.00" font-size="18" fill="#4b6272" font-weight="400" text-anchor="middle">40</text>
+<text x="291.50" y="381.00" font-size="18" fill="#4b6272" font-weight="400" text-anchor="middle">42</text>
+<text x="359.00" y="381.00" font-size="18" fill="#4b6272" font-weight="400" text-anchor="middle">44</text>
+<text x="426.50" y="381.00" font-size="18" fill="#4b6272" font-weight="400" text-anchor="middle">46</text>
+<text x="494.00" y="381.00" font-size="18" fill="#4b6272" font-weight="400" text-anchor="middle">48</text>
+<text x="561.50" y="381.00" font-size="18" fill="#4b6272" font-weight="400" text-anchor="middle">50</text>
+<text x="629.00" y="381.00" font-size="18" fill="#4b6272" font-weight="400" text-anchor="middle">52</text>
+<text x="730.25" y="381.00" font-size="18" fill="#4b6272" font-weight="400" text-anchor="middle">55</text>
+<text x="797.75" y="381.00" font-size="18" fill="#4b6272" font-weight="400" text-anchor="middle">57</text>
+<text x="1034.00" y="381.00" font-size="18" fill="#4b6272" font-weight="400" text-anchor="middle">64</text>
+<text x="915.88" y="243.00" font-size="17" fill="#4b6272" font-weight="400" text-anchor="middle">58–63 samples</text>
+<text x="915.88" y="268.00" font-size="17" fill="#4b6272" font-weight="400" text-anchor="middle">not tested</text>
+<path d="M89.00 344.23 L122.75 324.27" stroke="#006858" stroke-width="3"/>
+<path d="M122.75 324.27 L156.50 308.10" stroke="#006858" stroke-width="3"/>
+<path d="M156.50 308.10 L190.25 292.59" stroke="#006858" stroke-width="3"/>
+<path d="M190.25 292.59 L224.00 270.97" stroke="#006858" stroke-width="3"/>
+<path d="M224.00 270.97 L257.75 269.65" stroke="#006858" stroke-width="3"/>
+<path d="M257.75 269.65 L291.50 259.42" stroke="#006858" stroke-width="3"/>
+<path d="M291.50 259.42 L325.25 251.84" stroke="#006858" stroke-width="3"/>
+<path d="M325.25 251.84 L359.00 237.98" stroke="#006858" stroke-width="3"/>
+<path d="M359.00 237.98 L392.75 226.42" stroke="#006858" stroke-width="3"/>
+<path d="M392.75 226.42 L426.50 221.48" stroke="#006858" stroke-width="3"/>
+<path d="M426.50 221.48 L460.25 213.23" stroke="#006858" stroke-width="3"/>
+<path d="M460.25 213.23 L494.00 210.65" stroke="#006858" stroke-width="3"/>
+<path d="M494.00 210.65 L527.75 208.44" stroke="#006858" stroke-width="3"/>
+<path d="M527.75 208.44 L561.50 196.51" stroke="#006858" stroke-width="3"/>
+<path d="M561.50 196.51 L595.25 199.53" stroke="#006858" stroke-width="3"/>
+<path d="M595.25 199.53 L629.00 193.73" stroke="#006858" stroke-width="3"/>
+<path d="M629.00 193.73 L662.75 188.01" stroke="#006858" stroke-width="3"/>
+<path d="M662.75 188.01 L696.50 185.53" stroke="#006858" stroke-width="3"/>
+<path d="M696.50 185.53 L730.25 183.04" stroke="#006858" stroke-width="3"/>
+<path d="M730.25 183.04 L764.00 179.47" stroke="#006858" stroke-width="3"/>
+<path d="M764.00 179.47 L797.75 177.21" stroke="#006858" stroke-width="3"/>
+<circle cx="89.00" cy="344.23" r="5.4" fill="#006858" stroke="white" stroke-width="1.5"/>
+<circle cx="122.75" cy="324.27" r="5.4" fill="#006858" stroke="white" stroke-width="1.5"/>
+<circle cx="156.50" cy="308.10" r="5.4" fill="#006858" stroke="white" stroke-width="1.5"/>
+<circle cx="190.25" cy="292.59" r="5.4" fill="#006858" stroke="white" stroke-width="1.5"/>
+<circle cx="224.00" cy="270.97" r="5.4" fill="#006858" stroke="white" stroke-width="1.5"/>
+<circle cx="257.75" cy="269.65" r="5.4" fill="#006858" stroke="white" stroke-width="1.5"/>
+<circle cx="291.50" cy="259.42" r="5.4" fill="#006858" stroke="white" stroke-width="1.5"/>
+<circle cx="325.25" cy="251.84" r="5.4" fill="#006858" stroke="white" stroke-width="1.5"/>
+<circle cx="359.00" cy="237.98" r="5.4" fill="#006858" stroke="white" stroke-width="1.5"/>
+<circle cx="392.75" cy="226.42" r="5.4" fill="#006858" stroke="white" stroke-width="1.5"/>
+<circle cx="426.50" cy="221.48" r="5.4" fill="#006858" stroke="white" stroke-width="1.5"/>
+<circle cx="460.25" cy="213.23" r="5.4" fill="#006858" stroke="white" stroke-width="1.5"/>
+<circle cx="494.00" cy="210.65" r="5.4" fill="#006858" stroke="white" stroke-width="1.5"/>
+<circle cx="527.75" cy="208.44" r="5.4" fill="#006858" stroke="white" stroke-width="1.5"/>
+<circle cx="561.50" cy="196.51" r="5.4" fill="#006858" stroke="white" stroke-width="1.5"/>
+<circle cx="595.25" cy="199.53" r="5.4" fill="#006858" stroke="white" stroke-width="1.5"/>
+<circle cx="629.00" cy="193.73" r="5.4" fill="#006858" stroke="white" stroke-width="1.5"/>
+<circle cx="662.75" cy="188.01" r="5.4" fill="#006858" stroke="white" stroke-width="1.5"/>
+<circle cx="696.50" cy="185.53" r="5.4" fill="#006858" stroke="white" stroke-width="1.5"/>
+<circle cx="730.25" cy="183.04" r="5.4" fill="#006858" stroke="white" stroke-width="1.5"/>
+<circle cx="764.00" cy="179.47" r="5.4" fill="#006858" stroke="white" stroke-width="1.5"/>
+<circle cx="797.75" cy="177.21" r="5.4" fill="#006858" stroke="white" stroke-width="1.5"/>
+<circle cx="1034.00" cy="165.71" r="5.4" fill="#006858" stroke="white" stroke-width="1.5"/>
+<path d="M26.00 402.00 L1054.00 402.00" stroke="#d9e3e8" stroke-width="1"/>
+<text x="26.00" y="439.00" font-size="22" fill="#102d42" font-weight="700" text-anchor="start">Near the target</text>
+<text x="1054.00" y="439.00" font-size="18" fill="#4b6272" font-weight="400" text-anchor="end">Simultaneous confidence intervals with at least 95% coverage</text>
+<rect x="16" y="592" width="1048" height="50" fill="#e2f4f1"/>
+<text x="26.00" y="480.00" font-size="17" fill="#4b6272" font-weight="400" text-anchor="start">Samples</text>
+<text x="116.00" y="480.00" font-size="17" fill="#4b6272" font-weight="400" text-anchor="start">Hit rate</text>
+<text x="940.00" y="480.00" font-size="17" fill="#4b6272" font-weight="400" text-anchor="start">Result</text>
+<text x="854.00" y="480.00" font-size="17" fill="#4b6272" font-weight="400" text-anchor="middle">Interval (%)</text>
+<path d="M369.00 491.00 L369.00 642.00" stroke="#d9e3e8" stroke-width="1"/>
+<text x="369.00" y="480.00" font-size="17" fill="#4b6272" font-weight="400" text-anchor="middle">98.9%</text>
+<path d="M542.00 491.00 L542.00 642.00" stroke="#a34516" stroke-width="1.6" stroke-dasharray="6 5"/>
+<text x="542.00" y="480.00" font-size="17" fill="#a34516" font-weight="700" text-anchor="middle">99.0%</text>
+<path d="M715.00 491.00 L715.00 642.00" stroke="#d9e3e8" stroke-width="1"/>
+<text x="715.00" y="480.00" font-size="17" fill="#4b6272" font-weight="400" text-anchor="middle">99.1%</text>
+<text x="26.00" y="520.00" font-size="21" fill="#4b6272" font-weight="700" text-anchor="start">53</text>
+<text x="116.00" y="520.00" font-size="19" fill="#4b6272" font-weight="700" text-anchor="start">98.9321%</text>
+<path d="M362.60 513.00 L485.19 513.00" stroke="#4b6272" stroke-width="3"/>
+<path d="M362.60 504.00 L362.60 522.00" stroke="#4b6272" stroke-width="2"/>
+<path d="M485.19 504.00 L485.19 522.00" stroke="#4b6272" stroke-width="2"/>
+<circle cx="424.61" cy="513.00" r="6.5" fill="#4b6272" stroke="white" stroke-width="1.5"/>
+<text x="854.00" y="519.00" font-size="16" fill="#4b6272" font-weight="400" text-anchor="middle">98.8963–98.9672</text>
+<text x="940.00" y="519.00" font-size="18" fill="#4b6272" font-weight="700" text-anchor="start">Below</text>
+<text x="26.00" y="572.00" font-size="21" fill="#a34516" font-weight="700" text-anchor="start">54</text>
+<text x="116.00" y="572.00" font-size="19" fill="#a34516" font-weight="700" text-anchor="start">99.0086%</text>
+<path d="M539.62 565.00 L574.01 565.00" stroke="#a34516" stroke-width="3"/>
+<path d="M539.62 556.00 L539.62 574.00" stroke="#a34516" stroke-width="2"/>
+<path d="M574.01 556.00 L574.01 574.00" stroke="#a34516" stroke-width="2"/>
+<circle cx="556.88" cy="565.00" r="6.5" fill="#a34516" stroke="white" stroke-width="1.5"/>
+<text x="854.00" y="571.00" font-size="16" fill="#a34516" font-weight="400" text-anchor="middle">98.9986–99.0185</text>
+<text x="940.00" y="571.00" font-size="18" fill="#a34516" font-weight="700" text-anchor="start">Uncertain</text>
+<text x="26.00" y="624.00" font-size="21" fill="#006858" font-weight="700" text-anchor="start">55</text>
+<text x="116.00" y="624.00" font-size="19" fill="#006858" font-weight="700" text-anchor="start">99.0896%</text>
+<path d="M621.94 617.00 L769.81 617.00" stroke="#006858" stroke-width="3"/>
+<path d="M621.94 608.00 L621.94 626.00" stroke="#006858" stroke-width="2"/>
+<path d="M769.81 608.00 L769.81 626.00" stroke="#006858" stroke-width="2"/>
+<circle cx="697.07" cy="617.00" r="6.5" fill="#006858" stroke="white" stroke-width="1.5"/>
+<text x="854.00" y="623.00" font-size="16" fill="#006858" font-weight="400" text-anchor="middle">99.0462–99.1317</text>
+<text x="940.00" y="623.00" font-size="18" fill="#006858" font-weight="700" text-anchor="start">Confirmed</text>
+<text x="26.00" y="681.00" font-size="18" fill="#4b6272" font-weight="400" text-anchor="start">The close-up uses independent follow-ups at 53 and 54 samples and the original scan at 55.</text>
+</g></svg>

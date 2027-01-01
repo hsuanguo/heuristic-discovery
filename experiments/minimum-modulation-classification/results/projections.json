@@ -1,0 +1,244 @@
+{
+  "high": {
+    "tests": 3672,
+    "front": [
+      {
+        "gain": 852,
+        "cond": "mean(1/(r+.2)*cos(21*r-1.2))<-.07",
+        "size": 33
+      },
+      {
+        "gain": 850,
+        "cond": "mean(1/(r+.2)*cos(20*r-.8))<-.07",
+        "size": 32
+      },
+      {
+        "gain": 831,
+        "cond": "mean(1/(r+.2)*sin(21*r))<-.07",
+        "size": 29
+      },
+      {
+        "gain": 797,
+        "cond": "mean(cos(20*r-.8))<-.07",
+        "size": 23
+      },
+      {
+        "gain": 776,
+        "cond": "mean(sin(21*r))<-.06",
+        "size": 20
+      },
+      {
+        "gain": 602,
+        "cond": "mean(cos(23*r))>.05",
+        "size": 19
+      }
+    ],
+    "top": [
+      {
+        "gain": 852,
+        "cond": "mean(1/(r+.2)*cos(21*r-1.2))<-.07",
+        "size": 33
+      },
+      {
+        "gain": 850,
+        "cond": "mean(1/(r+.2)*cos(20*r-.8))<-.07",
+        "size": 32
+      },
+      {
+        "gain": 843,
+        "cond": "mean(1/(r+.2)*cos(20*r-.4))<-.08",
+        "size": 32
+      },
+      {
+        "gain": 833,
+        "cond": "mean(1/(r+.2)*cos(23*r**.75-.4))>.07",
+        "size": 36
+      },
+      {
+        "gain": 831,
+        "cond": "mean(1/(r+.2)*sin(21*r))<-.07",
+        "size": 29
+      },
+      {
+        "gain": 822,
+        "cond": "mean(1/(r+.2)*cos(23*r**.75-.8))>.07",
+        "size": 36
+      }
+    ]
+  },
+  "short": {
+    "tests": 2700,
+    "front": [
+      {
+        "gain": 1509,
+        "cond": "mean(1/(r+.2)*cos(10*r**1.25-.4))<-.15",
+        "size": 38
+      },
+      {
+        "gain": 1507,
+        "cond": "mean(1/(r+.2)*cos(11*r-1.2))<-.13",
+        "size": 33
+      },
+      {
+        "gain": 1505,
+        "cond": "mean(1/(r+.2)*sin(11*r))<-.13",
+        "size": 29
+      },
+      {
+        "gain": 1485,
+        "cond": "mean(cos(9*r**1.5+.8))<-.12",
+        "size": 27
+      },
+      {
+        "gain": 1476,
+        "cond": "mean(cos(10*r**1.25))<-.12",
+        "size": 26
+      },
+      {
+        "gain": 1471,
+        "cond": "mean(cos(11*r-1.2))<-.08",
+        "size": 24
+      },
+      {
+        "gain": 1468,
+        "cond": "mean(cos(12*r+1.2))>.09",
+        "size": 23
+      },
+      {
+        "gain": 1461,
+        "cond": "mean(cos(13*r+.4))>.08",
+        "size": 22
+      },
+      {
+        "gain": 1460,
+        "cond": "mean(sin(11*r))<-.1",
+        "size": 19
+      },
+      {
+        "gain": 1219,
+        "cond": "mean(sin(7*r))>.22",
+        "size": 18
+      }
+    ],
+    "top": [
+      {
+        "gain": 1509,
+        "cond": "mean(1/(r+.2)*cos(10*r**1.25-.4))<-.15",
+        "size": 38
+      },
+      {
+        "gain": 1507,
+        "cond": "mean(1/(r+.2)*cos(11*r-1.2))<-.13",
+        "size": 33
+      },
+      {
+        "gain": 1507,
+        "cond": "mean(1/(r+.2)*cos(10*r**1.25))<-.16",
+        "size": 35
+      },
+      {
+        "gain": 1505,
+        "cond": "mean(1/(r+.2)*sin(11*r))<-.13",
+        "size": 29
+      },
+      {
+        "gain": 1504,
+        "cond": "mean(1/(r+.2)*cos(12*r**.75+.4))>.14",
+        "size": 36
+      },
+      {
+        "gain": 1502,
+        "cond": "mean(1/(r+.2)*cos(9*r**1.5+.4))<-.16",
+        "size": 36
+      }
+    ]
+  },
+  "long": {
+    "tests": 2700,
+    "front": [
+      {
+        "gain": 1508,
+        "cond": "mean(1/(r+.2)*cos(10*r**1.25))<-.15",
+        "size": 35
+      },
+      {
+        "gain": 1503,
+        "cond": "mean(1/(r+.2)*cos(11*r-1.2))<-.13",
+        "size": 33
+      },
+      {
+        "gain": 1502,
+        "cond": "mean(1/(r+.2)*sin(11*r))<-.13",
+        "size": 29
+      },
+      {
+        "gain": 1485,
+        "cond": "mean(cos(9*r**1.5+.8))<-.12",
+        "size": 27
+      },
+      {
+        "gain": 1475,
+        "cond": "mean(cos(10*r**1.25))<-.12",
+        "size": 26
+      },
+      {
+        "gain": 1474,
+        "cond": "mean(cos(11*r-1.2))<-.08",
+        "size": 24
+      },
+      {
+        "gain": 1470,
+        "cond": "mean(cos(12*r+1.2))>.09",
+        "size": 23
+      },
+      {
+        "gain": 1461,
+        "cond": "mean(cos(13*r+.4))>.08",
+        "size": 22
+      },
+      {
+        "gain": 1459,
+        "cond": "mean(sin(11*r))<-.1",
+        "size": 19
+      },
+      {
+        "gain": 1269,
+        "cond": "mean(cos(8*r))<-.2",
+        "size": 18
+      }
+    ],
+    "top": [
+      {
+        "gain": 1508,
+        "cond": "mean(1/(r+.2)*cos(10*r**1.25))<-.15",
+        "size": 35
+      },
+      {
+        "gain": 1504,
+        "cond": "mean(1/(r+.2)*cos(12*r**.75+.4))>.14",
+        "size": 36
+      },
+      {
+        "gain": 1504,
+        "cond": "mean(1/(r+.2)*cos(10*r**1.25-.4))<-.15",
+        "size": 38
+      },
+      {
+        "gain": 1503,
+        "cond": "mean(1/(r+.2)*cos(11*r-1.2))<-.13",
+        "size": 33
+      },
+      {
+        "gain": 1502,
+        "cond": "mean(1/(r+.2)*sin(11*r))<-.13",
+        "size": 29
+      },
+      {
+        "gain": 1500,
+        "cond": "mean(1/(r+.2)*cos(9*r**1.5+.8))<-.19",
+        "size": 36
+      }
+    ]
+  },
+  "seconds": 33.154
+}

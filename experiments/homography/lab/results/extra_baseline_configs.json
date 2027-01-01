@@ -1,0 +1,92 @@
+[
+  {
+    "name": "DEGENSAC@1",
+    "mode": "DEGENSAC",
+    "t": 1
+  },
+  {
+    "name": "DEGENSAC@2",
+    "mode": "DEGENSAC",
+    "t": 2
+  },
+  {
+    "name": "DEGENSAC@3",
+    "mode": "DEGENSAC",
+    "t": 3
+  },
+  {
+    "name": "DEGENSAC@5",
+    "mode": "DEGENSAC",
+    "t": 5
+  },
+  {
+    "name": "DEGENSAC@8",
+    "mode": "DEGENSAC",
+    "t": 8
+  },
+  {
+    "name": "DEGENSAC@12",
+    "mode": "DEGENSAC",
+    "t": 12
+  },
+  {
+    "name": "PoseLib@1",
+    "mode": "PoseLib",
+    "t": 1
+  },
+  {
+    "name": "PoseLib@2",
+    "mode": "PoseLib",
+    "t": 2
+  },
+  {
+    "name": "PoseLib@3",
+    "mode": "PoseLib",
+    "t": 3
+  },
+  {
+    "name": "PoseLib@5",
+    "mode": "PoseLib",
+    "t": 5
+  },
+  {
+    "name": "PoseLib@8",
+    "mode": "PoseLib",
+    "t": 8
+  },
+  {
+    "name": "PoseLib@12",
+    "mode": "PoseLib",
+    "t": 12
+  },
+  {
+    "name": "PoseLib-PROSAC@1",
+    "mode": "PoseLib-PROSAC",
+    "t": 1
+  },
+  {
+    "name": "PoseLib-PROSAC@2",
+    "mode": "PoseLib-PROSAC",
+    "t": 2
+  },
+  {
+    "name": "PoseLib-PROSAC@3",
+    "mode": "PoseLib-PROSAC",
+    "t": 3
+  },
+  {
+    "name": "PoseLib-PROSAC@5",
+    "mode": "PoseLib-PROSAC",
+    "t": 5
+  },
+  {
+    "name": "PoseLib-PROSAC@8",
+    "mode": "PoseLib-PROSAC",
+    "t": 8
+  },
+  {
+    "name": "PoseLib-PROSAC@12",
+    "mode": "PoseLib-PROSAC",
+    "t": 12
+  }
+]

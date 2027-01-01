@@ -1,0 +1,261 @@
+{
+  "upstream_commit": "d259f8b3a8925025e45667241fb68629b07603bb",
+  "files": [
+    {
+      "path": "BostonLib_model.txt",
+      "sha256": "e0e61bdb6352fff3c87ccdbf2a48bdf61c4652aa8f9336edf7c366c4bd5c4c7c"
+    },
+    {
+      "path": "BostonLib_pts.txt",
+      "sha256": "57c3c15c7dab7172e017e43a2ff22f34309fa60805f4d7abd0fb55a6eb88e449"
+    },
+    {
+      "path": "BostonLib_vpts.mat",
+      "sha256": "91745140f1b531f2741f117963839bf4cb5147965a287f684dd5b68659e31038"
+    },
+    {
+      "path": "Boston_model.txt",
+      "sha256": "a90cb63408f9ff23ddc2f4c37117e32a7aaa6691f39edda5c1502a5611940ad6"
+    },
+    {
+      "path": "Boston_pts.txt",
+      "sha256": "33add6bd012688c649afa1963a3023f327d1873792ee71c1f90aeab604f6a969"
+    },
+    {
+      "path": "Boston_vpts.mat",
+      "sha256": "599b660cf8bb5a32ba7195921a3bfb4990523fff8ea4c73476c08519747fa205"
+    },
+    {
+      "path": "BruggeSquare_model.txt",
+      "sha256": "d1f274f88fde4110f273c097c0f64fc87b3695b74e5d3dc372ec4febd8873611"
+    },
+    {
+      "path": "BruggeSquare_pts.txt",
+      "sha256": "8299b09257f91dfb8e4aadbcbdbfbe00d26f7fd0a8686a7bd2c72056d4e46490"
+    },
+    {
+      "path": "BruggeSquare_vpts.mat",
+      "sha256": "7d2c9e072f02c227a4032c228e343856551b7925e16b42a7a54398f2106b88ef"
+    },
+    {
+      "path": "BruggeTower_model.txt",
+      "sha256": "1784f8e0a0c8b2daa72fa175498709238870307cf41e88f301254eabede0f03a"
+    },
+    {
+      "path": "BruggeTower_pts.txt",
+      "sha256": "81e73f795ca96eae6c6c114d9aebc793ab97ad04657f0733f9e7f3a631c84de7"
+    },
+    {
+      "path": "BruggeTower_vpts.mat",
+      "sha256": "cfb02c7b1eaa16d30abc4d4f7eff63d87903bbbbe5535afc2a6dfa59c550841a"
+    },
+    {
+      "path": "Brussels_model.txt",
+      "sha256": "7ee419b81490ef835b745d082e13b0ca6378cdea279232845bc62db7e78bb64b"
+    },
+    {
+      "path": "Brussels_pts.txt",
+      "sha256": "b2dd8979881e701b291d846d00f20edfe4fff0615951f330eb85ebc7add7cff2"
+    },
+    {
+      "path": "Brussels_vpts.mat",
+      "sha256": "77d7a2142bbfee857ec4f895926c495f4c42d5ab648889a546ffe6ed6d1ddf86"
+    },
+    {
+      "path": "CapitalRegion_model.txt",
+      "sha256": "c780e650a11cdee732a25ec75ce4f7d9f09a1ddbc1dcd60a57fa3f902cdf9ed7"
+    },
+    {
+      "path": "CapitalRegion_pts.txt",
+      "sha256": "7421874bf88e13730b179e80d3a260f7383c2e0e0349d7ec526e5d4f87c575d0"
+    },
+    {
+      "path": "CapitalRegion_vpts.mat",
+      "sha256": "1648f8b82a876fa451ff807791313871b322f5cbf111877e914455253d13ffc0"
+    },
+    {
+      "path": "Eiffel_model.txt",
+      "sha256": "7abac3a4420c08614ae640a674259ec9e7936ed68da27bb0c3b4aa63a0d4b805"
+    },
+    {
+      "path": "Eiffel_pts.txt",
+      "sha256": "02c973cb39d79ded0cab5a7badbb156a7a5288e29aad89ff331750c35fda502b"
+    },
+    {
+      "path": "Eiffel_vpts.mat",
+      "sha256": "11e50f751d1c1c64c7bb5d1913ddc3b471e0f30d43f2383857f8304a97b8da16"
+    },
+    {
+      "path": "ExtremeZoom_model.txt",
+      "sha256": "baf79c8a49b2710b474e0b2d2d82e8070d39eb07c2382f274833355cce033736"
+    },
+    {
+      "path": "ExtremeZoom_pts.txt",
+      "sha256": "7b60fabdd9eba88dd137bf3491dc4449e997e23fbab5c774bc69b628a1c2f73c"
+    },
+    {
+      "path": "ExtremeZoom_vpts.mat",
+      "sha256": "ad79e513021b7aff895e32bbe1e14dc7233ac8915f037a02c283643e44db3c85"
+    },
+    {
+      "path": "LePoint1_model.txt",
+      "sha256": "010f95c5b2dce91f250dc25fb27646f4598c872308b07c8951bb85757cdfc002"
+    },
+    {
+      "path": "LePoint1_pts.txt",
+      "sha256": "02861ff56dd6266468e05f4fc62b0cfc95782693b611c64a3be404406c442d21"
+    },
+    {
+      "path": "LePoint1_vpts.mat",
+      "sha256": "1635aace0842a0500bf2f6712b5bb672e78d8e914de69f6d045927f1057b4fe4"
+    },
+    {
+      "path": "LePoint2_model.txt",
+      "sha256": "14d332b879e20851f6a22c645deea9bb73dd02f73d14fe79b6b6807a3197e758"
+    },
+    {
+      "path": "LePoint2_pts.txt",
+      "sha256": "b27cc57d8286b720d24d365de4090bfcb5d874538b02bd2fd1bcaf83e13f92de"
+    },
+    {
+      "path": "LePoint2_vpts.mat",
+      "sha256": "33d0e736225629a38c1e492212413d0c2ba1a08e188cb22284e01e34113bbc06"
+    },
+    {
+      "path": "LePoint3_model.txt",
+      "sha256": "6d5ba75904e13f80d03cec422ce87926acf777ecb4fc1fadd3365a06b03e8a50"
+    },
+    {
+      "path": "LePoint3_pts.txt",
+      "sha256": "f82cbdfe95fc0fff19912a050428fc6374687dbc0f24b782d3dabb8a86cddb75"
+    },
+    {
+      "path": "LePoint3_vpts.mat",
+      "sha256": "676a4f06084b07f12bb83f0aeed9b945282b481f6d785bcbc6fa081176f811d2"
+    },
+    {
+      "path": "README.txt",
+      "sha256": "f89b703c351eeb946dfc1ae90b6f7d541b836ef493ca90a2290360136bf20d8a"
+    },
+    {
+      "path": "WhiteBoard_model.txt",
+      "sha256": "269c6597048ddba4d18609c0d63df1c53569342d72f5a10b69340405225783cd"
+    },
+    {
+      "path": "WhiteBoard_pts.txt",
+      "sha256": "a90a2f271fd680974e4355f0c507d1d28001194ff0bbe4137f70a2c603d46fd3"
+    },
+    {
+      "path": "WhiteBoard_vpts.mat",
+      "sha256": "2c834c9232cc05776c9b0a5259da0220c7f69988d9da669cc37fad368d3243f8"
+    },
+    {
+      "path": "adam_model.txt",
+      "sha256": "50370652b2a4254d15f914c5060367923b2b8cb9b928cbdc88f7e1e7c8f94e4b"
+    },
+    {
+      "path": "adam_pts.txt",
+      "sha256": "41912a3216b768c97aa455b71abaec4c1ff699e5d0f7467c56a73e58fc3ece1f"
+    },
+    {
+      "path": "adam_vpts.mat",
+      "sha256": "e2150266dad7fbf9f3968a12f77cc3464da5f897b3c0a0d6d5a49179f15bb2da"
+    },
+    {
+      "path": "boat_model.txt",
+      "sha256": "9ae53c7d7afd738dc476bf3eddf09367cf000501b674c219bb9d6dac297b0271"
+    },
+    {
+      "path": "boat_pts.txt",
+      "sha256": "02252735132bfe5febb7f61cdf46b602821be1b0fb8e1f63848127d9422579ba"
+    },
+    {
+      "path": "boat_vpts.mat",
+      "sha256": "4f8a2256a59e3bd6dcc413f16371147d81637a06ff2f3e9a3219271370c1e0f4"
+    },
+    {
+      "path": "city_model.txt",
+      "sha256": "23a18955130193a009c3330d11687a41c358af0593ee33baff47a94dada1d015"
+    },
+    {
+      "path": "city_pts.txt",
+      "sha256": "162ce2df8731e8911714905f116a2cd92c3f7d9be53b874ac35e56e6660f751a"
+    },
+    {
+      "path": "city_vpts.mat",
+      "sha256": "7a238ae8b4740c8f9ccbbc04546dfb8da261fc3beae2dd1589fda279a041a506"
+    },
+    {
+      "path": "extremeview/adam_pts.txt",
+      "sha256": "e483b75e93d578616bab70ca1c00ea64f3808cd31f0e18c6ecefc15c0496abc6"
+    },
+    {
+      "path": "extremeview/cafe_pts.txt",
+      "sha256": "8876a37918b1e79f7d88da95ffb0786c64fa4d4f8311ae4e46cdf104dd49785b"
+    },
+    {
+      "path": "extremeview/cat_pts.txt",
+      "sha256": "065c27fcdda43816154d7129886b4349c2d18bd5f2c71d9fd80c8eac08e69504"
+    },
+    {
+      "path": "extremeview/dum_pts.txt",
+      "sha256": "a593453666402f5c40a8f01bc97fb87e37efa5f92a2811057d91d85337c85fa4"
+    },
+    {
+      "path": "extremeview/face_pts.txt",
+      "sha256": "1b209cf02c8b59dd0ac01c3b15c72ffe07825934aa70f9092f0adb96996e70b1"
+    },
+    {
+      "path": "extremeview/fox_pts.txt",
+      "sha256": "38f724178180233532f5c11368f321db41a2799d3a8857bac180e613e049387f"
+    },
+    {
+      "path": "extremeview/girl_pts.txt",
+      "sha256": "81c2a1ce8c638e9f8cca9a238ae895a24cd4c304b877ef19fd8db89af7b86749"
+    },
+    {
+      "path": "extremeview/graf_pts.txt",
+      "sha256": "4480c1780bda81650998b4bb0c5a01004e5929c525805597cb2cdefdb46506be"
+    },
+    {
+      "path": "extremeview/grand_pts.txt",
+      "sha256": "9a09bf02feee6b2737f450829659f32d1638698239932b197b1e1a33ec649f0c"
+    },
+    {
+      "path": "extremeview/index_pts.txt",
+      "sha256": "a3226ec56bcecee5d9ef3d49d8ecb469b7668bc15a86a583d0b4eb0cf79fefc9"
+    },
+    {
+      "path": "extremeview/mag_pts.txt",
+      "sha256": "d1fea1dacb945952b0d831f2fcfd96cd7477dd06f6feef0ec9c4282f138bd31a"
+    },
+    {
+      "path": "extremeview/pkk_pts.txt",
+      "sha256": "05ee2997fe7bad3eebbbfdec3b21914a9e70f73abf4c83077196b8e65e28ede5"
+    },
+    {
+      "path": "extremeview/shop_pts.txt",
+      "sha256": "43dbf8c0982f5c6bebc55a31becd27c0aeffd70d8c5abd8daef1845c9b24290c"
+    },
+    {
+      "path": "extremeview/there_pts.txt",
+      "sha256": "2d3ea02a287816775305275b0a32e2dc490e97d58d0d55d1c4530027831f3f3b"
+    },
+    {
+      "path": "extremeview/vin_pts.txt",
+      "sha256": "41eb5ee0f63303530563f43567210f9ecf228c61e1cd297fa51d7c1ae19ade81"
+    },
+    {
+      "path": "graf_model.txt",
+      "sha256": "de04236ed15b082a8a102877c004c74434b2975bf8eb04d5f1f85102c048b6ca"
+    },
+    {
+      "path": "graf_pts.txt",
+      "sha256": "971570685a3714a3a3370b67615c249a440c0c0cefcd9c576a3789c7f6fa79b0"
+    },
+    {
+      "path": "graf_vpts.mat",
+      "sha256": "e4fc8b55aa0aaf18361dfc0d3bccfb9305e8b9e08f7baee66b0a4cdb702905ba"
+    }
+  ]
+}

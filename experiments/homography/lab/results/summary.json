@@ -1,0 +1,105 @@
+{
+  "protocol": "8 EVD held-out scenes; 20 trials each; local fixed-match comparison",
+  "results": {
+    "DEGENSAC@5": {
+      "n": 160,
+      "scenes": 8,
+      "mean_log1p": 1.3301873041628507,
+      "median_rmse": 3.411182123069967,
+      "mean_capped_rmse": 2.9631508485325435,
+      "lt5": 1.0,
+      "lt10": 1.0,
+      "median_ms": 3.768955500049742
+    },
+    "PoseLib@12": {
+      "n": 160,
+      "scenes": 8,
+      "mean_log1p": 1.2109140446154467,
+      "median_rmse": 2.4619675305803277,
+      "mean_capped_rmse": 2.501356466727702,
+      "lt5": 1.0,
+      "lt10": 1.0,
+      "median_ms": 7.028069999989839
+    },
+    "PoseLib-PROSAC@8": {
+      "n": 160,
+      "scenes": 8,
+      "mean_log1p": 1.2657901772726237,
+      "median_rmse": 2.418825915685085,
+      "mean_capped_rmse": 2.7878326211862228,
+      "lt5": 0.875,
+      "lt10": 1.0,
+      "median_ms": 8.572421500048222
+    },
+    "RANSAC@3": {
+      "n": 160,
+      "scenes": 8,
+      "mean_log1p": 1.6494576933481029,
+      "median_rmse": 4.865449724316898,
+      "mean_capped_rmse": 4.9650179178919345,
+      "lt5": 0.5,
+      "lt10": 1.0,
+      "median_ms": 497.14434050002865
+    },
+    "USAC_ACCURATE@12": {
+      "n": 160,
+      "scenes": 8,
+      "mean_log1p": 1.2833020842442486,
+      "median_rmse": 2.80809904490241,
+      "mean_capped_rmse": 2.7795783649746157,
+      "lt5": 1.0,
+      "lt10": 1.0,
+      "median_ms": 4.7070685000107915
+    },
+    "USAC_DEFAULT@5": {
+      "n": 160,
+      "scenes": 8,
+      "mean_log1p": 1.381295296054656,
+      "median_rmse": 3.2749438900159675,
+      "mean_capped_rmse": 3.2835637987919677,
+      "lt5": 0.875,
+      "lt10": 1.0,
+      "median_ms": 5.902430499986622
+    },
+    "USAC_FAST@5": {
+      "n": 160,
+      "scenes": 8,
+      "mean_log1p": 1.6170711533138487,
+      "median_rmse": 3.2573648960332164,
+      "mean_capped_rmse": 7.1309771135006175,
+      "lt5": 0.75,
+      "lt10": 0.875,
+      "median_ms": 1.2119219999817687
+    },
+    "USAC_MAGSAC@5": {
+      "n": 160,
+      "scenes": 8,
+      "mean_log1p": 1.3084556095651114,
+      "median_rmse": 2.867372604535822,
+      "mean_capped_rmse": 2.898902031320632,
+      "lt5": 1.0,
+      "lt10": 1.0,
+      "median_ms": 2.758171000039056
+    },
+    "USAC_PROSAC@8": {
+      "n": 160,
+      "scenes": 8,
+      "mean_log1p": 1.3144683164241524,
+      "median_rmse": 2.604853954974971,
+      "mean_capped_rmse": 2.9562746395157107,
+      "lt5": 1.0,
+      "lt10": 1.0,
+      "median_ms": 1.7095150000159265
+    },
+    "graph-only@10": {
+      "n": 160,
+      "scenes": 8,
+      "mean_log1p": 1.2824119244303773,
+      "median_rmse": 2.461775106765195,
+      "mean_capped_rmse": 2.8287211996882062,
+      "lt5": 1.0,
+      "lt10": 1.0,
+      "median_ms": 38.81577150002613
+    }
+  }
+}

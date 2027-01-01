@@ -1,0 +1,20 @@
+{
+  "metrics": {
+    "matrixGap": 9.637496673104702e-16,
+    "envelopeExcess": 0.0,
+    "enclosures": 144,
+    "queryGap": 3.483946673659103e-15,
+    "queryExcess": 0.0,
+    "queryChecks": 1200,
+    "ticks": 2880,
+    "prefixCases": 16,
+    "jsNegatives": 8,
+    "pythonJsGap": 2.92309491268544e-16,
+    "supportExcess": 1.4210854715202004e-13,
+    "integerChecks": 3072,
+    "maximalInteger": 1404,
+    "changedInteger": 2951,
+    "ellipsoidRatio": 0.9998319275342955,
+    "pythonNegatives": 12
+  }
+}

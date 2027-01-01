@@ -1,0 +1,20 @@
+{
+  "id": "neighbor",
+  "files": [
+    "probe.py",
+    "context.mjs",
+    "bridge.py",
+    "direction.py",
+    "adjacent.py"
+  ],
+  "command": "python -B -X utf8 adjacent.py",
+  "groups": 64,
+  "hypothesis": "A single direction formed entirely from disjoint training taps can avoid the 32-dimensional angular penalty if the unknown response has finite input memory.",
+  "mechanism": "Condition on outside input and the full disturbance. Score an interior Gaussian bridge. Compare unshaped and fixed spectral weights, triangle and dual distances.",
+  "prediction": "At least one exact rule passes on half the groups and the cheaper bound retains at least .7 of its mean level.",
+  "falsifier": "Best power below .5 or corresponding closed mean below .7 of the sharp mean.",
+  "adoption": "If either bound shows >=.50 consider further testing under the finite-memory contract. Keep original and strengthened assumptions separate.",
+  "seed": "audit-dev-jan-47",
+  "units": "groups 0..63",
+  "split": "development only"
+}
