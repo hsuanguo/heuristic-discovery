@@ -118,7 +118,7 @@ Agent 会在比较算法之前创建 `CONTRACT.md`。默认自动生成两种报
 
 ### 从失败的实验中学习
 
-当进展停滞时，[定位失败发生的环节](skills/heuristic-discovery/references/bottleneck-diagnosis.md)，并[挑战已有的设计选择](skills/heuristic-discovery/references/escaping-local-optima.md)。多轮实验可以从复制[研究笔记模板](skills/heuristic-discovery/assets/knowledge.md) 开始，持续更新任务自己的 `knowledge.md`。
+在高成本探索前，以及出现有启发性的失败后，[审查关键假设并挑战已有的设计选择](skills/heuristic-discovery/references/escaping-local-optima.md)，但不改变冻结的评估协议。[定位失败发生的环节](skills/heuristic-discovery/references/bottleneck-diagnosis.md)，保留失败证据，而不只是成功结果。多轮实验可以从复制[研究笔记模板](skills/heuristic-discovery/assets/knowledge.md) 开始，持续更新任务自己的 `knowledge.md`。
 
 将「是否采用候选方案」与「提出的机制是否有效」分开判断。在[实验记录示例](skills/heuristic-discovery/assets/experiments.jsonl.example) 中，面对较严重的离群点污染，截断策略比均值法降低了开发集误差，但中位数法依然更好，因此示例中的采用规则拒绝了该候选方案。该记录是对已发布演示结果的回溯整理。
 

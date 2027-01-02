@@ -19,7 +19,7 @@ measured comparisons freeze the applicable protocol before execution.
 - Discovery mode (open / code-only / compact / strict online / continual):
 - Input and output API, available information and timing
 - Strongest relevant published or deployed alternative, planned comparator and feasible controls. Include versions, sources, selection rule and any differences in information, cost or objective.
-- Inherited design choices open to replacement:
+- Consequential assumptions and inherited design choices: origin/rationale, fixed requirement vs evaluation rule vs world assumption vs replaceable design choice, expected impact, evidence or planned development check. See [assumption audit](../references/escaping-local-optima.md).
 - Data/simulator provenance and preprocessing:
 - Fit/development/independent evaluation isolation and independent units:
 - Hard feasibility constraints and thresholds (quality, correctness, robustness, deployment limits; required regimes):

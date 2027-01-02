@@ -66,6 +66,11 @@ information leakage are absent.
 - For hardware or engineering conclusions, include the relevant target
   correctness, arithmetic/overflow and resource measurements; distinguish
   simulation, synthesis and measured deployment.
+- Independently check consequential assumed defaults (such as algorithm thresholds,
+  data exclusions and noise models), their provenance and claim scope. Distinguish
+  replaceable choices from frozen scoring and hard constraints. Examine failed and
+  excluded runs after the blind measurements; flag unsupported diagnoses and
+  post-hoc changes to the evaluation or acceptance rules.
 - Look for unsupported novelty/optimality claims and unmeasured costs. Verify
   proofs' assumptions and domain rather than extrapolating a restricted
   optimum.

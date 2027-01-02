@@ -3,7 +3,7 @@ name: heuristic-discovery
 description: Discover and evaluate algorithms, architectures, mathematical rules and heuristics under user constraints. Use for open-ended design, improving or simplifying a baseline, and proving or refuting algorithmic guarantees, feasibility limits and tradeoffs. Skip routine implementation of a prescribed method.
 license: MIT
 metadata:
-  version: "0.7.0"
+  version: "0.7.1"
 ---
 # Heuristic Discovery
 
@@ -13,7 +13,7 @@ Deliver an executable solution, a scoped mathematical result, or both, according
 
 Use one task directory in the user's workspace. Community submissions go in `experiments/<short-name>/` with `src/` for new code and `results/` for measurements. Keep the installed skill and templates unchanged. Record human and agent contributions, assumptions and the observations that changed the search.
 
-Before the first comparison, write `CONTRACT.md` from [task.md](assets/task.md). State the deliverable, observation and action API, timing, allowed methods and data, hard constraints, objectives, budget, adoption and stopping rules. Fix units, aggregation, tolerances, uncertainty and failure handling. Keep separate claims for distinct assumptions or delivery times. Infer reversible defaults. Ask only about constraints that materially affect the task or authorized cost.
+Before the first comparison, write `CONTRACT.md` from [task.md](assets/task.md). State the deliverable, observation and action API, timing, allowed methods and data, hard constraints, objectives, budget, adoption and stopping rules. Fix units, aggregation, tolerances, uncertainty and failure handling. Keep separate claims for distinct assumptions or delivery times. Infer reversible defaults and mark consequential defaults as assumptions. Ask only about constraints that materially affect the task or authorized cost.
 
 For multiple objectives use agreed priorities, a scalar rule or a Pareto comparison. Preserve all hard constraints. Never invent weights. A simpler or more robust feasible rule can better serve the user than a leaderboard winner. Define the deployment boundary including code, fitted parameters, tables, assets, dependencies and exclusions. Separate discovery costs from use. Code-only, compact, online and continual constraints can be combined.
 
@@ -33,6 +33,8 @@ Identify the strongest relevant methods from primary sources within the permitte
 
 Freeze evaluator and protocol before comparisons. Protect independent data and labels from selection. For split design, negative controls and logging read [experiment integrity](references/experiment-integrity.md). The [domain examples](examples/domain-checks.md) illustrate choices without imposing defaults.
 
+Before an expensive search, [audit consequential assumptions](references/escaping-local-optima.md): identify inherited thresholds, representations, preprocessing and model assumptions, their rationale and whether they are requirements or replaceable choices. Prioritize inexpensive discriminating checks; do not relax the evaluation contract.
+
 When hardware implementation is an objective, read [FPGA optimization](references/fpga-optimization.md) or [GPU optimization](references/gpu-optimization.md) for the target. Explore algorithm, representation and architecture together when allowed. Include fixed-point precision on applicable FPGA tasks. Verify correctness before accepting speed or cost gains.
 
 [Diagnose the bottleneck](references/bottleneck-diagnosis.md) on development failures. Estimate how much it can move the final metric. Try structurally distinct hypotheses and controlled ablations. Look for invariants, priors and sufficient statistics. Numerical, symbolic, state-based, search, learned and hybrid methods are options under the contract. See [search strategies](references/search-strategies.md) when useful.
@@ -46,7 +48,7 @@ Repeat within the agreed budget.
 3. Evaluate with matched inputs and budgets. Keep method, window, unit and denominator attached to each measurement. [Reject colliding fields before merging](references/claims.md#protect-metrics-before-merging). Preserve commands, revisions, costs, raw evidence and failed runs.
 4. Judge the hypothesis separately from adoption. Record exposure and observed effects. Apply each claim's own criteria. Retain meaningful non-dominated feasible alternatives, keep uncertain comparisons open and identify infeasible diagnostics. Append the result and next discriminating test. Preserve real failures as regressions.
 
-Maintain a simple tested incumbent when available. Try [simplification](references/algorithm-simplification.md) when it could improve the user's objectives. When progress stalls, [challenge inherited choices](references/escaping-local-optima.md) and revisit feasibility. For multi-round searches keep task-local [research notes](assets/knowledge.md) with trial IDs, scope, limits, open questions and split exposure history. Stop at the agreed budget or target, a persistent stall or a real blocker. Never extend costly runs or publish results without authorization.
+Maintain a simple tested incumbent when available. Try [simplification](references/algorithm-simplification.md) when it could improve the user's objectives. Revisit the [assumption audit](references/escaping-local-optima.md) after informative failures, repeated plateaus or unexplained wins. Separate design failure from setup or measurement failure; record the evidence and the next discriminating test, not just the failed score. Revisit feasibility. For multi-round searches keep task-local [research notes](assets/knowledge.md) with trial IDs, scope, limits, open questions and split exposure history. Stop at the agreed budget or target, a persistent stall or a real blocker. Never extend costly runs or publish results without authorization.
 
 ## 5. Challenge the result and its reproducibility
 
@@ -62,7 +64,7 @@ Reserve an audit budget in the contract for claims of a breakthrough, SOTA, a pr
 
 Read [independent audit](references/independent-audit.md) for the two-stage handoff. Freeze the candidate, evaluator, protocol and selection; give the reviewer only the task contract, necessary executable artifacts and authorized data, without the discovery conversation, expected scores or persuasive conclusions. Have the reviewer commit their initial measurements and findings before revealing the original report for reconciliation. Use a separate workspace; keep frozen evidence read-only. A different model is optional, not a substitute for context and data isolation.
 
-Require the auditor to independently reproduce the relevant claims, challenge baselines, leakage, correctness and constraints, and record verified scope, discrepancies and limitations. Save the audit record (such as `AUDIT.md`) and link it from the task report. The discovery agent cannot silently override an adverse or incomplete audit. Correct and freeze a new revision, then seek an independent recheck; if new findings influence selection, use a fresh holdout. Record any unavailable reviewer, execution or budget as blocked or not run and qualify the claim instead of inventing an audit. An internal isolated agent audit is not third-party reproduction.
+Require the auditor to independently reproduce the relevant claims, challenge baselines, leakage, correctness, assumptions and constraints, and record verified scope, discrepancies and limitations. Save the audit record (such as `AUDIT.md`) and link it from the task report. The discovery agent cannot silently override an adverse or incomplete audit. Correct and freeze a new revision, then seek an independent recheck; if new findings influence selection, use a fresh holdout. Record any unavailable reviewer, execution or budget as blocked or not run and qualify the claim instead of inventing an audit. An internal isolated agent audit is not third-party reproduction.
 
 ## 7. Automatically produce the task report
 

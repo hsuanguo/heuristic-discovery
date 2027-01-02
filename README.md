@@ -166,7 +166,7 @@ When optimizing for a particular implementation target, use algorithm–architec
 
 ### Learning from a failed experiment
 
-When progress stalls, [trace where the failure occurs](skills/heuristic-discovery/references/bottleneck-diagnosis.md) and [challenge an inherited design choice](skills/heuristic-discovery/references/escaping-local-optima.md). For multi-round work, start with a copy of the [research notes template](skills/heuristic-discovery/assets/knowledge.md) and keep updating the task's own `knowledge.md`.
+Before a costly search and after informative failures, [audit consequential assumptions and challenge inherited design choices](skills/heuristic-discovery/references/escaping-local-optima.md) without changing the frozen evaluation. [Trace where the failure occurs](skills/heuristic-discovery/references/bottleneck-diagnosis.md) and preserve the evidence, not just the winning runs. For multi-round work, start with a copy of the [research notes template](skills/heuristic-discovery/assets/knowledge.md) and keep updating the task's own `knowledge.md`.
 
 Decide separately whether to use a candidate and whether the proposed mechanism worked. In the [example ledger](skills/heuristic-discovery/assets/experiments.jsonl.example), clipping lowers development error compared with the mean under heavy contamination. The median still wins, so the illustrative adoption rule rejects the candidate. The ledger reconstructs published demo results.
 

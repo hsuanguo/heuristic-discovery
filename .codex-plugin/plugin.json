@@ -1,6 +1,6 @@
 {
   "name": "heuristic-discovery",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "description": "Design algorithms under constraints, establish feasibility bounds, and compare methods through reproducible experiments.",
   "author": {
     "name": "Heuristic Discovery contributors",

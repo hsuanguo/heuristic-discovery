@@ -76,7 +76,8 @@ Identify exposure, uncertainty, weak controls, failed cases, unmeasured constrai
 ## Discovery Process
 
 Trace the hypotheses and decisions to trial IDs or records. Include failed
-branches, changes of direction and the stop reason. Distinguish retrospective
+branches, consequential assumptions challenged or retained, the evidence behind
+failure diagnoses and changes of direction, and the stop reason. Distinguish retrospective
 interpretations from plans recorded before a run.
 
 ## Human–AI Collaboration

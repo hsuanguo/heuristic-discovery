@@ -14,8 +14,9 @@ Retain the original ledger and link superseded conclusions to new evidence.
 ## Rejected or untested explanations
 - What was ruled out? What never ran? What evidence would reopen a branch?
 
-## Open bottleneck
-- Which observation remains unexplained? Which assumption came from the implementation?
+## Assumptions and open bottleneck
+- Which consequential assumption is a hard requirement, evaluation rule, world assumption or replaceable design choice? Record its source, evidence and the trial that could challenge it.
+- Which failed or unexplained result suggests a design, setup or evaluator problem? Link the evidence and distinguish hypotheses from confirmed causes. Preserve earlier conclusions and label retrospective explanations.
 
 ## Next decision
 - Which affordable comparison would change the decision? What would make us stop?

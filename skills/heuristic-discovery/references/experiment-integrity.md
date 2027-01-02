@@ -9,7 +9,8 @@ files and its archived evidence, see [clean-copy verification](portability.md).
 - Keep the final split/labels/seeds in an independent evaluator or with a reviewer. If the same agent can see them, label the test as exposed, not sealed. Do not infer independence from a different seed alone.
 - The candidate may inspect development errors; never optimize based on held-out labels or scores. A previous final split becomes development data if it steers subsequent search.
 - Lock evaluator, splits, dependency/checkpoint hashes, data preparation and candidate code. Run the baseline and candidate under the same protocol. Use the freeze helper with an explicit, complete relative file list; external assets need their own hashes. Code hashes do not enforce isolation.
-- If the evaluator has a real bug, save the original evidence, document the rationale and rerun every candidate and baseline under the new version. Do not select only favorable results.
+- If the evaluator has a real bug, save the original evidence, document the correction independently of candidate rankings and rerun every candidate and baseline under the new version. Do not select only favorable results. Mark any final split used to diagnose or select the correction as exposed; use fresh independent evaluation or qualify the claim.
+- Keep an algorithm's tunable parameters distinct from evaluation thresholds, exclusions and acceptance rules. Test sensitivity to replaceable design choices on development data; never redefine success based on observed candidate results. See [assumption audit](escaping-local-optima.md).
 
 ## Comparable measurement
 - Record all training data and precomputed-cache provenance, box/feature definitions, missing-data rules, I/O boundary and permitted observations. Record sample count and failure modes. Match tuning/compute budgets or disclose differences.
